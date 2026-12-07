@@ -35,8 +35,8 @@ public class PinTerminalInteractionListener implements Listener {
         BankingConfiguration bankingConfiguration = bankingModule.getConfiguration();
 
         if (!bankingConfiguration.getPinTerminalMaterials().contains(material)) return;
-        event.setCancelled(true);
         if (event.getAction() == Action.RIGHT_CLICK_BLOCK) {
+            event.setCancelled(true);
             if (bankingModule.getPinTerminalManager().isSenderInTransaction(player)) {
                 BankAccountModel senderAccount = bankingModule.getAccountById(player.getUniqueId());
                 if (senderAccount == null) return;
@@ -83,6 +83,7 @@ public class PinTerminalInteractionListener implements Listener {
                     .filter(t -> t.recipient().equals(player) || t.sender().equals(player))
                     .findFirst().orElse(null);
             if (transaction == null) return;
+            event.setCancelled(true);
             bankingModule.getPinTerminalManager().cancelTransaction(transaction);
         }
     }
