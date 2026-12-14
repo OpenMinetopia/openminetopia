@@ -27,7 +27,7 @@ public class LongTypeAdapter extends StormTypeAdapter<Long> {
 
     @Override
     public String getSqlBaseType() {
-        return "INTEGER"; // SQLite gebruikt 64-bit integer = prima voor long
+        return "BIGINT";
     }
 
     @Override

@@ -3,6 +3,8 @@ package nl.openminetopia.modules.data.adapters;
 import com.craftmend.storm.Storm;
 import com.craftmend.storm.api.StormModel;
 import com.craftmend.storm.connection.hikaricp.HikariDriver;
+import com.craftmend.storm.parser.ModelParser;
+import com.craftmend.storm.parser.objects.ParsedField;
 import com.craftmend.storm.parser.types.TypeRegistry;
 import com.zaxxer.hikari.HikariConfig;
 import nl.openminetopia.OpenMinetopia;
@@ -29,7 +31,12 @@ import nl.openminetopia.modules.transactions.adapter.TransactionTypeAdapter;
 import nl.openminetopia.modules.transactions.enums.TransactionType;
 import nl.openminetopia.modules.transactions.objects.TransactionModel;
 
+import java.util.ArrayList;
+import java.util.List;
+
 public class MySQLAdapter implements DatabaseAdapter {
+
+    private final List<StormModel> models = new ArrayList<>();
 
     @Override
     public void connect() {
@@ -52,6 +59,7 @@ public class MySQLAdapter implements DatabaseAdapter {
 
             StormDatabase.getInstance().setStorm(new Storm(new HikariDriver(config)));
             registerStormModels();
+            widenLongColumns();
         } catch (Exception e) {
             OpenMinetopia.getInstance().getLogger().severe("Failed to connect to MySQL database: " + e.getMessage());
             OpenMinetopia.getInstance().getLogger().severe("Disabling the plugin...");
@@ -89,6 +97,42 @@ public class MySQLAdapter implements DatabaseAdapter {
     }
 
     private void registerStormModel(StormModel model) {
+        models.add(model);
         StormDatabase.getInstance().registerModel(model);
+    }
+
+    private void widenLongColumns() {
+        Storm storm = StormDatabase.getInstance().getStorm();
+        for (StormModel model : models) {
+            ModelParser<? extends StormModel> parser = model.parsed(storm);
+            for (ParsedField<?> field : parser.getParsedFields()) {
+                if (field.getType() != Long.class) continue;
+                String table = parser.getTableName();
+                String column = field.getColumnName();
+                try {
+                    String[] found = new String[3];
+                    storm.getDriver().executeQuery("SELECT DATA_TYPE, COLUMN_DEFAULT, IS_NULLABLE FROM information_schema.COLUMNS "
+                            + "WHERE TABLE_SCHEMA = DATABASE() AND TABLE_NAME = ? AND COLUMN_NAME = ?", resultSet -> {
+                        if (resultSet.next()) {
+                            found[0] = resultSet.getString("DATA_TYPE");
+                            found[1] = resultSet.getString("COLUMN_DEFAULT");
+                            found[2] = resultSet.getString("IS_NULLABLE");
+                        }
+                    }, table, column);
+                    if (found[0] == null || found[0].equalsIgnoreCase("bigint")) continue;
+                    if (!found[0].equalsIgnoreCase("int") && !found[0].equalsIgnoreCase("integer")
+                            && !found[0].equalsIgnoreCase("mediumint") && !found[0].equalsIgnoreCase("smallint")
+                            && !found[0].equalsIgnoreCase("tinyint")) continue;
+
+                    StringBuilder definition = new StringBuilder("BIGINT");
+                    if ("NO".equalsIgnoreCase(found[2])) definition.append(" NOT NULL");
+                    if (found[1] != null && found[1].matches("-?\\d+")) definition.append(" DEFAULT ").append(found[1]);
+                    storm.getDriver().execute("ALTER TABLE `" + table + "` MODIFY `" + column + "` " + definition + ";");
+                    OpenMinetopia.getInstance().getLogger().info("Widened " + table + "." + column + " from " + found[0] + " to BIGINT.");
+                } catch (Exception exception) {
+                    OpenMinetopia.getInstance().getLogger().severe("Could not widen " + table + "." + column + " to BIGINT: " + exception.getMessage());
+                }
+            }
+        }
     }
 }

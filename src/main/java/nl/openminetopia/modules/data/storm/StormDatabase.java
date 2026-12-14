@@ -5,8 +5,8 @@ import com.craftmend.storm.api.StormModel;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.SneakyThrows;
+import nl.openminetopia.OpenMinetopia;
 
-import java.sql.SQLException;
 import java.util.concurrent.CompletableFuture;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
@@ -40,7 +40,9 @@ public class StormDatabase {
         executorService.submit(() -> {
             try {
                 completableFuture.complete(storm.save(stormModel));
-            } catch (SQLException exception) {
+            } catch (Exception exception) {
+                OpenMinetopia.getInstance().getLogger().severe("Failed to save " + stormModel.getClass().getSimpleName()
+                        + " (id " + stormModel.getId() + "): " + exception.getMessage());
                 completableFuture.completeExceptionally(exception);
             }
         });
