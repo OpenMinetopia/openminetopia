@@ -350,6 +350,7 @@ backpack_received: "<gold>Je hebt een rugzak ontvangen: <name> <gray>(<rows> rij
 backpack_no_item_in_hand: "<red>Je moet een item in je hand hebben om er een rugzak van te maken."
 backpack_already_backpack: "<red>Dit item is al een rugzak."
 backpack_must_be_single: "<red>Een rugzak moet uit één item bestaan. Splits de stack eerst."
+backpack_already_open: "<red>Deze rugzak is al open."
 backpack_made: "<gold>Je item is omgetoverd tot een rugzak <gray>(<rows> rijen)"
 backpack_corrupt: "<red>Deze rugzak is corrupt en kan niet geopend worden."
 backpack_invalid_row_count: "<red>Deze rugzak heeft een ongeldig aantal rijen."

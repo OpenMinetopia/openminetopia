@@ -25,6 +25,6 @@ public class BackpackInteractListener implements Listener {
         event.setCancelled(true);
 
         BackpackModule module = OpenMinetopia.getModuleManager().get(BackpackModule.class);
-        module.getSessionManager().open(event.getPlayer(), item);
+        module.getSessionManager().open(event.getPlayer(), event.getPlayer(), event.getPlayer().getInventory().getHeldItemSlot());
     }
 }

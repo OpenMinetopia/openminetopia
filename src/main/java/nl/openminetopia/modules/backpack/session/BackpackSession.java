@@ -3,7 +3,6 @@ package nl.openminetopia.modules.backpack.session;
 import lombok.Getter;
 import lombok.RequiredArgsConstructor;
 import nl.openminetopia.modules.backpack.menus.BackpackMenu;
-import org.bukkit.inventory.ItemStack;
 
 import java.util.UUID;
 
@@ -12,8 +11,9 @@ import java.util.UUID;
 public class BackpackSession {
 
     private final UUID viewer;
+    private final UUID owner;
     private final UUID backpackId;
-    private final ItemStack stackRef;
+    private final String title;
     private final int rows;
     private BackpackMenu menu;
 
