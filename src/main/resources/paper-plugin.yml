@@ -1,7 +1,7 @@
 name: OpenMinetopia
-version: '1.5.0'
+version: '${version}'
 main: nl.openminetopia.OpenMinetopia
-api-version: '26.3'
+api-version: '${apiVersion}'
 loader: nl.openminetopia.OpenMinetopiaLoader
 authors: [ 'KaasPlakje', 'OmeJan', 'TheBathDuck' ]
 dependencies:

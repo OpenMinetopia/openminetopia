@@ -12,6 +12,8 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: read
+    env:
+      BUILD_NUMBER: ${{ github.run_number }}
 
     steps:
     - uses: actions/checkout@v4
@@ -28,6 +30,16 @@ jobs:
 
     - name: Build with Gradle Wrapper
       run: ./gradlew build
+
+    - name: Publish to Modrinth
+      if: github.event_name == 'push'
+      run: ./gradlew modrinth
+      env:
+        MODRINTH_TOKEN: ${{ secrets.MODRINTH_TOKEN }}
+        CHANGELOG: |
+          ${{ github.event.head_commit.message }}
+
+          [Alle wijzigingen](${{ github.event.compare }})
 
     - name: Rename JAR file with version and commit hash
       run: |

@@ -5,10 +5,14 @@ plugins {
     id("io.papermc.paperweight.userdev") version "2.0.0-beta.21"
     id("maven-publish")
     id("xyz.jpenilla.run-paper") version "3.0.2"
+    id("com.modrinth.minotaur") version "2.10.0"
 }
 
+val minecraftVersions = listOf("26.3", "26.4", "26.4.1")
+val buildNumber: String? = System.getenv("BUILD_NUMBER")
+
 group = "nl.openminetopia"
-version = "1.5.0"
+version = "1.6.0" + (buildNumber?.let { "-SNAPSHOT-$it" } ?: "")
 
 repositories {
     mavenCentral()
@@ -28,11 +32,10 @@ repositories {
 
 dependencies {
     /* Paper */
-    paperweight.paperDevBundle("26.3.build.+")
+    paperweight.paperDevBundle("${minecraftVersions.first()}.build.+")
 
     /* Configuration */
-    compileOnly("org.spongepowered:configurate-yaml:4.2.0")
-    compileOnly("org.spongepowered:configurate-core:4.2.0")
+    implementation("org.spongepowered:configurate-yaml:4.2.0")
 
     /* Database */
     compileOnly("com.zaxxer:HikariCP:7.0.2")
@@ -121,7 +124,7 @@ java {
 
 tasks {
     runServer {
-        minecraftVersion("26.3")
+        minecraftVersion(minecraftVersions.first())
         jvmArgs("-Dcom.mojang.eula.agree=true", "-Dfile.encoding=UTF-8")
         downloadPlugins {
             github("MilkBowl", "Vault", "1.7.3", "Vault.jar")
@@ -148,7 +151,7 @@ tasks {
     }
 
     processResources {
-        val props = mapOf("version" to version)
+        val props = mapOf("version" to version, "apiVersion" to minecraftVersions.first())
         inputs.properties(props)
         filteringCharset = "UTF-8"
         filesMatching("paper-plugin.yml") {
@@ -159,6 +162,8 @@ tasks {
     shadowJar {
         archiveFileName.set(rootProject.name + "-" + rootProject.version + ".jar")
 
+        relocate("org.spongepowered.configurate", "nl.openminetopia.shaded.configurate")
+        relocate("io.leangen.geantyref", "nl.openminetopia.shaded.geantyref")
         relocate("co.aikar.commands", "nl.openminetopia.shaded.acf")
         relocate("co.aikar.locales", "nl.openminetopia.shaded.locales")
         relocate("net.megavex.scoreboardlibrary", "nl.openminetopia.shaded.scoreboard")
@@ -171,6 +176,24 @@ tasks {
     build {
         dependsOn("publishToMavenLocal")
         dependsOn(shadowJar)
+    }
+}
+
+modrinth {
+    projectId = "openminetopia"
+    versionName = "OpenMinetopia ${project.version}"
+    versionType = if (buildNumber != null) "alpha" else "release"
+    changelog = System.getenv("CHANGELOG").orEmpty()
+    uploadFile.set(tasks.shadowJar)
+    gameVersions = minecraftVersions
+    loaders = listOf("paper")
+    dependencies {
+        required.project("worldedit")
+        required.project("worldguard")
+        optional.project("placeholderapi")
+        optional.project("skript")
+        optional.project("fancynpcs")
+        optional.project("qualityarmory")
     }
 }
 
