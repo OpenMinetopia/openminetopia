@@ -86,8 +86,8 @@ public class BankContentsMenu extends Menu {
 
         gui.setDefaultClickAction(event -> {
             event.setCancelled(true);
-            if (event.getCurrentItem() == null) return;
-            if (event.getCurrentItem().getType() == Material.AIR) return;
+            if (!player.getInventory().equals(event.getClickedInventory())) return;
+            if (event.getCurrentItem() == null || event.getCurrentItem().getType() == Material.AIR) return;
             ItemStack item = event.getCurrentItem();
 
             if (!PersistentDataUtil.contains(item, "bank_note_value")) return;
@@ -108,6 +108,8 @@ public class BankContentsMenu extends Menu {
 
             item.setAmount(0);
             accountModel.setBalance(accountModel.getBalance() + totalValue);
+            player.saveData();
+            accountModel.save();
             ChatUtils.sendFormattedMessage(minetopiaPlayer, MessageConfiguration.message("banking_deposit_message")
                     .replace("<deposit_value>", bankingModule.format(totalValue)));
 
@@ -143,8 +145,11 @@ public class BankContentsMenu extends Menu {
         if (EventUtils.callCancellable(transactionUpdateEvent)) return;
 
         accountModel.setBalance(balance - totalValue);
+        accountModel.save();
 
-        player.getInventory().addItem(note.toNote(amount));
+        player.getInventory().addItem(note.toNote(amount)).values()
+                .forEach(left -> player.getWorld().dropItemNaturally(player.getLocation(), left));
+        player.saveData();
         ChatUtils.sendFormattedMessage(minetopiaPlayer, MessageConfiguration.message("banking_withdraw_message")
                 .replace("<withdraw_value>", bankingModule.format(totalValue)));
 

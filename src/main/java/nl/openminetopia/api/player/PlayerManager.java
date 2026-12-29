@@ -74,20 +74,24 @@ public class PlayerManager {
             CompletableFuture<MinetopiaPlayer> future = new CompletableFuture<>();
 
             this.playerModule.getPlayerModel(uuid).whenComplete((playerModel, throwable) -> {
-                if (throwable != null) {
-                    future.completeExceptionally(throwable);
+                try {
+                    if (throwable != null) {
+                        future.completeExceptionally(throwable);
+                        return;
+                    }
+
+                    MinetopiaPlayer minetopiaPlayer = new MinetopiaPlayer(uuid, playerModel);
+                    minetopiaPlayer.load().join();
+                    if (player.isOnline()) {
+                        onlinePlayers.put(uuid, minetopiaPlayer);
+                    }
+
+                    future.complete(minetopiaPlayer);
+                } catch (Throwable exception) {
+                    future.completeExceptionally(exception);
+                } finally {
                     loadingPlayers.remove(uuid);
-                    return;
                 }
-
-                MinetopiaPlayer minetopiaPlayer = new MinetopiaPlayer(uuid, playerModel);
-                minetopiaPlayer.load().join();
-                if (player.isOnline()) {
-                    onlinePlayers.put(uuid, minetopiaPlayer);
-                }
-
-                future.complete(minetopiaPlayer);
-                loadingPlayers.remove(uuid);
             });
 
             return future;

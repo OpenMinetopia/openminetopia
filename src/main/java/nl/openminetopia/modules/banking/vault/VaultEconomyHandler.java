@@ -18,6 +18,8 @@ import java.util.UUID;
 
 public class VaultEconomyHandler implements Economy {
 
+    private static final double ROUNDING = 1e-6;
+
     private final BankingModule bankingModule = OpenMinetopia.getModuleManager().get(BankingModule.class);
     private final TransactionsModule transactionsModule = OpenMinetopia.getModuleManager().get(TransactionsModule.class);
 
@@ -82,7 +84,7 @@ public class VaultEconomyHandler implements Economy {
     public double getBalance(String playerName) {
         Player player = Bukkit.getPlayer(playerName);
         if (player == null) return -1;
-        return bankingModule.getAccountById(player.getUniqueId()).getBalance();
+        return getBalance((OfflinePlayer) player);
     }
 
     @Override
@@ -132,30 +134,24 @@ public class VaultEconomyHandler implements Economy {
 
     @Override
     public EconomyResponse withdrawPlayer(OfflinePlayer offlinePlayer, double amount) {
+        if (!isEnabled()) return failure("Economy is not enabled.");
+        if (!isValid(amount)) return failure("Invalid amount.");
+
         BankAccountModel accountModel = bankingModule.getAccountById(offlinePlayer.getUniqueId());
-        if (accountModel != null) {
-            TransactionUpdateEvent event = new TransactionUpdateEvent(new UUID(0, 0), "Server", TransactionType.WITHDRAW, amount, accountModel, "Vault Interaction", System.currentTimeMillis());
-            if (EventUtils.callCancellable(event))
-                return new EconomyResponse(0, 0, EconomyResponse.ResponseType.FAILURE, "Transaction cancelled by plugin.");
+        if (accountModel == null) return failure("Account not found.");
+        if (accountModel.getBalance() + ROUNDING < amount) return failure("Insufficient funds.");
 
-            accountModel.setBalance(accountModel.getBalance() - amount);
-            transactionsModule.createTransactionLog(System.currentTimeMillis(), new UUID(0, 0), "Server", TransactionType.WITHDRAW, amount, accountModel.getUniqueId(), "Vault Interaction");
-            return new EconomyResponse(amount, accountModel.getBalance(), EconomyResponse.ResponseType.SUCCESS, "");
+        TransactionUpdateEvent event = new TransactionUpdateEvent(new UUID(0, 0), "Server", TransactionType.WITHDRAW, amount, accountModel, "Vault Interaction", System.currentTimeMillis());
+        if (EventUtils.callCancellable(event)) return failure("Transaction cancelled by plugin.");
+
+        synchronized (accountModel) {
+            double balance = accountModel.getBalance();
+            if (balance + ROUNDING < amount) return failure("Insufficient funds.");
+            accountModel.setBalance(Math.max(0, balance - amount));
         }
-
-        bankingModule.getAccountByIdAsync(offlinePlayer.getUniqueId()).thenAccept(model -> {
-            if (model != null) {
-                TransactionUpdateEvent event = new TransactionUpdateEvent(new UUID(0, 0), "Server", TransactionType.WITHDRAW, amount, model, "Vault Interaction", System.currentTimeMillis());
-                if (EventUtils.callCancellable(event))
-                    return;
-
-                model.setBalance(model.getBalance() - amount);
-                model.save();
-                transactionsModule.createTransactionLog(System.currentTimeMillis(), new UUID(0, 0), "Server", TransactionType.WITHDRAW, amount, model.getUniqueId(), "Vault Interaction");
-            }
-        });
-
-        return new EconomyResponse(0, 0, EconomyResponse.ResponseType.FAILURE, "Account not found.");
+        accountModel.save();
+        transactionsModule.createTransactionLog(System.currentTimeMillis(), new UUID(0, 0), "Server", TransactionType.WITHDRAW, amount, accountModel.getUniqueId(), "Vault Interaction");
+        return new EconomyResponse(amount, accountModel.getBalance(), EconomyResponse.ResponseType.SUCCESS, "");
     }
 
     @Override
@@ -178,30 +174,33 @@ public class VaultEconomyHandler implements Economy {
 
     @Override
     public EconomyResponse depositPlayer(OfflinePlayer offlinePlayer, double amount) {
-        BankAccountModel accountModel = bankingModule.getAccountById(offlinePlayer.getUniqueId());
-        if (accountModel != null) {
-            TransactionUpdateEvent event = new TransactionUpdateEvent(new UUID(0, 0), "Server", TransactionType.DEPOSIT, amount, accountModel, "Vault Interaction", System.currentTimeMillis());
-            if (EventUtils.callCancellable(event))
-                return new EconomyResponse(0, 0, EconomyResponse.ResponseType.FAILURE, "Transaction cancelled by plugin.");
+        if (!isEnabled()) return failure("Economy is not enabled.");
+        if (!isValid(amount)) return failure("Invalid amount.");
 
-            accountModel.setBalance(accountModel.getBalance() + amount);
-            transactionsModule.createTransactionLog(System.currentTimeMillis(), new UUID(0, 0), "Server", TransactionType.DEPOSIT, amount, accountModel.getUniqueId(), "Vault Interaction");
-            return new EconomyResponse(amount, accountModel.getBalance(), EconomyResponse.ResponseType.SUCCESS, "");
+        BankAccountModel accountModel = bankingModule.getAccountById(offlinePlayer.getUniqueId());
+        if (accountModel == null) {
+            if (!offlinePlayer.isOnline() && !offlinePlayer.hasPlayedBefore()) return failure("Account not found");
+            bankingModule.getOfflineDeposits().add(offlinePlayer.getUniqueId(), amount);
+            return new EconomyResponse(amount, 0, EconomyResponse.ResponseType.SUCCESS, "");
         }
 
-        bankingModule.getAccountByIdAsync(offlinePlayer.getUniqueId()).thenAccept(model -> {
-            if (model != null) {
-                TransactionUpdateEvent event = new TransactionUpdateEvent(new UUID(0, 0), "Server", TransactionType.DEPOSIT, amount, model, "Vault Interaction", System.currentTimeMillis());
-                if (EventUtils.callCancellable(event))
-                    return;
+        TransactionUpdateEvent event = new TransactionUpdateEvent(new UUID(0, 0), "Server", TransactionType.DEPOSIT, amount, accountModel, "Vault Interaction", System.currentTimeMillis());
+        if (EventUtils.callCancellable(event)) return failure("Transaction cancelled by plugin.");
 
-                model.setBalance(model.getBalance() + amount);
-                model.save();
-                transactionsModule.createTransactionLog(System.currentTimeMillis(), new UUID(0, 0), "Server", TransactionType.DEPOSIT, amount, model.getUniqueId(), "Vault Interaction");
-            }
-        });
+        synchronized (accountModel) {
+            accountModel.setBalance(accountModel.getBalance() + amount);
+        }
+        accountModel.save();
+        transactionsModule.createTransactionLog(System.currentTimeMillis(), new UUID(0, 0), "Server", TransactionType.DEPOSIT, amount, accountModel.getUniqueId(), "Vault Interaction");
+        return new EconomyResponse(amount, accountModel.getBalance(), EconomyResponse.ResponseType.SUCCESS, "");
+    }
 
-        return new EconomyResponse(0, 0, EconomyResponse.ResponseType.FAILURE, "Account not found");
+    private boolean isValid(double amount) {
+        return Double.isFinite(amount) && amount >= 0;
+    }
+
+    private EconomyResponse failure(String message) {
+        return new EconomyResponse(0, 0, EconomyResponse.ResponseType.FAILURE, message);
     }
 
     @Override

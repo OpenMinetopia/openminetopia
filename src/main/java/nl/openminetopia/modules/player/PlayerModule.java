@@ -101,7 +101,12 @@ public class PlayerModule extends ExtendedSpigotModule {
     public CompletableFuture<PlayerModel> getPlayerModel(UUID uuid) {
         CompletableFuture<PlayerModel> future = new CompletableFuture<>();
 
-        findPlayerModel(uuid).thenAccept(playerModel -> {
+        findPlayerModel(uuid).whenComplete((playerModel, throwable) -> {
+            if (throwable != null) {
+                future.completeExceptionally(throwable);
+                return;
+            }
+
             if (playerModel.isEmpty()) {
                 PlayerModel createdModel = new PlayerModel();
                 createdModel.setUniqueId(uuid);

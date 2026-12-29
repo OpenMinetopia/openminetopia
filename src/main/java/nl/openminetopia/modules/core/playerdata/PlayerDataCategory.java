@@ -38,11 +38,12 @@ public enum PlayerDataCategory {
     BALANCE(BankingModule.class) {
         @Override
         public void reset(MinetopiaPlayer player) {
-            OpenMinetopia.getModuleManager().get(BankingModule.class).getAccountByIdAsync(player.getUuid()).thenAccept(account -> {
+            BankingModule bankingModule = OpenMinetopia.getModuleManager().get(BankingModule.class);
+            bankingModule.getAccountByIdAsync(player.getUuid()).thenAccept(account -> bankingModule.onMain(() -> {
                 if (account == null) return;
                 account.setBalance(0.0);
                 account.save();
-            });
+            }));
         }
     },
     FITNESS(FitnessModule.class) {

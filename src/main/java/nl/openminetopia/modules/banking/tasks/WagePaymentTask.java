@@ -45,6 +45,7 @@ public class WagePaymentTask extends AbstractDirtyRunnable<UUID > {
         if (playerWageTime + wageTime <= totalPlayTime) {
             giveWage(minetopiaPlayer);
             minetopiaPlayer.setWageTime(totalPlayTime);
+            minetopiaPlayer.save();
         }
     }
 
@@ -66,6 +67,7 @@ public class WagePaymentTask extends AbstractDirtyRunnable<UUID > {
         if (EventUtils.callCancellable(transactionUpdateEvent)) return;
 
         bankAccountModel.setBalance(bankAccountModel.getBalance() + wage);
+        bankAccountModel.save();
         ChatUtils.sendFormattedMessage(minetopiaPlayer, MessageConfiguration.message("levelcheck_wage")
                 .replace("<amount>", String.valueOf(wage)));
     }

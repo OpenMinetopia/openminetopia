@@ -64,9 +64,8 @@ public class LevelcheckNpcListener implements Listener {
             BankingModule bankingModule = OpenMinetopia.getModuleManager().get(BankingModule.class);
             if (bankingModule == null) return;
 
-            // Check if the player has enough money
             BankAccountModel bankAccountModel = bankingModule.getAccountById(minetopiaPlayer.getUuid());
-            boolean canAfford = bankAccountModel.getBalance() >= cost;
+            if (bankAccountModel == null) return;
 
             // Akkoord-knop
             GuiItem acceptItem = new GuiItem(new ItemBuilder(Material.GREEN_WOOL)
@@ -76,7 +75,7 @@ public class LevelcheckNpcListener implements Listener {
                     .addLoreLine("<dark_green>Deze upgrade kost <green>" + (cost == 0 ? "niks" : "€" + cost))
                     .toItemStack());
             acceptItem.setAction(event -> {
-                if (!canAfford) {
+                if (bankAccountModel.getBalance() < cost) {
                     ChatUtils.sendFormattedMessage(minetopiaPlayer, MessageConfiguration.message("levelcheck_not_enough_money"));
                     return;
                 }
@@ -85,6 +84,7 @@ public class LevelcheckNpcListener implements Listener {
                 if (EventUtils.callCancellable(levelChangeEvent)) return;
 
                 bankAccountModel.setBalance(bankAccountModel.getBalance() - cost);
+                bankAccountModel.save();
                 minetopiaPlayer.setLevel(newLevel);
                 ChatUtils.sendFormattedMessage(minetopiaPlayer, MessageConfiguration.message("levelcheck_success")
                         .replace("<level>", String.valueOf(newLevel)));

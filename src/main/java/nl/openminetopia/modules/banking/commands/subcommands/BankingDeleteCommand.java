@@ -28,7 +28,7 @@ public class BankingDeleteCommand extends BaseCommand {
                 return;
             }
 
-            bankingModule.deleteBankAccount(accountModel.getUniqueId()).whenComplete((v, throwable) -> {
+            bankingModule.deleteBankAccount(accountModel.getUniqueId()).whenComplete((v, throwable) -> bankingModule.onMain(() -> {
                 if (throwable != null) {
                     ChatUtils.sendFormattedMessage(minetopiaPlayer, MessageConfiguration.message("banking_account_deletion_error"));
                     return;
@@ -36,8 +36,8 @@ public class BankingDeleteCommand extends BaseCommand {
 
                 ChatUtils.sendFormattedMessage(minetopiaPlayer, MessageConfiguration.message("banking_account_deleted")
                         .replace("<account_name>", accountModel.getName()));
-                bankingModule.getBankAccountModels().remove(accountModel);
-            });
+                bankingModule.unregisterAccount(accountModel.getUniqueId());
+            }));
         });
     }
 }

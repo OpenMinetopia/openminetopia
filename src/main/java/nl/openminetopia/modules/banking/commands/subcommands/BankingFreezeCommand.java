@@ -23,7 +23,7 @@ public class BankingFreezeCommand extends BaseCommand {
     @CommandPermission("openminetopia.banking.freeze")
     public void freezeAccount(CommandSender sender, String accountName) {
         BankingModule bankingModule = OpenMinetopia.getModuleManager().get(BankingModule.class);
-        bankingModule.getAccountByNameAsync(accountName).thenAccept(accountModel -> {
+        bankingModule.getAccountByNameAsync(accountName).thenAccept(accountModel -> bankingModule.onMain(() -> {
             if (accountModel == null) {
                 ChatUtils.sendMessage(sender, MessageConfiguration.message("banking_account_not_found"));
                 return;
@@ -41,6 +41,6 @@ public class BankingFreezeCommand extends BaseCommand {
             }
             ChatUtils.sendMessage(sender, MessageConfiguration.message("banking_account_unfrozen")
                     .replace("<account_name>", accountModel.getName()));
-        });
+        }));
     }
 }

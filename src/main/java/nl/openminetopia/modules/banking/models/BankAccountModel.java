@@ -5,21 +5,24 @@ import com.craftmend.storm.api.markers.Column;
 import com.craftmend.storm.api.markers.Table;
 import lombok.Data;
 import lombok.EqualsAndHashCode;
+import lombok.ToString;
 import nl.openminetopia.OpenMinetopia;
 import nl.openminetopia.modules.banking.enums.AccountPermission;
 import nl.openminetopia.modules.banking.enums.AccountType;
+import nl.openminetopia.modules.banking.manager.AccountSaver;
 import nl.openminetopia.modules.banking.tasks.AccountSavingTask;
-import nl.openminetopia.modules.data.storm.StormDatabase;
 
 import java.util.HashMap;
 import java.util.Map;
 import java.util.UUID;
+import java.util.concurrent.CompletableFuture;
 
 @Data
-@EqualsAndHashCode(callSuper = false)
+@EqualsAndHashCode(callSuper = false, onlyExplicitlyIncluded = true)
 @Table(name = "banking_accounts")
 public class BankAccountModel extends StormModel {
 
+    @EqualsAndHashCode.Include
     @Column(name = "uuid", unique = true)
     private UUID uniqueId;
 
@@ -38,6 +41,9 @@ public class BankAccountModel extends StormModel {
     private Map<UUID, AccountPermission> users = new HashMap<>();
     private AccountSavingTask savingTask;
 
+    @ToString.Exclude
+    private final AccountSaver saver = new AccountSaver(this);
+
     public boolean hasPermission(UUID uuid, AccountPermission accountPermission) {
         if (!users.containsKey(uuid)) return false;
         AccountPermission currentPermission = users.get(uuid);
@@ -45,11 +51,22 @@ public class BankAccountModel extends StormModel {
     }
 
     public void initSavingTask() {
+        stopSavingTask();
         this.savingTask = new AccountSavingTask(this);
         this.savingTask.runTaskTimer(OpenMinetopia.getInstance(), (20 * 60 * 2), (20 * 60 * 3));
     }
 
+    public void stopSavingTask() {
+        if (savingTask == null) return;
+        savingTask.cancel();
+        savingTask = null;
+    }
+
     public void save() {
-        StormDatabase.getInstance().saveStormModel(this);
+        saveAsync();
+    }
+
+    public CompletableFuture<Void> saveAsync() {
+        return saver.save();
     }
 }

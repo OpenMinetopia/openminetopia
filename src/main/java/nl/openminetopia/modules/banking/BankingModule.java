@@ -4,12 +4,14 @@ import nl.openminetopia.api.stattop.StatTopTypes;
 import nl.openminetopia.modules.banking.stattop.BalanceStatTopType;
 import com.craftmend.storm.api.enums.Where;
 import nl.openminetopia.modules.banking.listeners.PinTerminalInteractionListener;
+import nl.openminetopia.modules.banking.manager.AccountSaver;
+import nl.openminetopia.modules.banking.manager.LoadedAccounts;
+import nl.openminetopia.modules.banking.manager.OfflineDeposits;
 import nl.openminetopia.modules.banking.manager.PinTerminalManager;
 import nl.openminetopia.utils.modules.ExtendedSpigotModule;
 import com.jazzkuh.modulemanager.spigot.SpigotModuleManager;
 import lombok.Getter;
 import lombok.Setter;
-import lombok.SneakyThrows;
 import net.milkbowl.vault.economy.Economy;
 import nl.openminetopia.OpenMinetopia;
 import nl.openminetopia.api.player.PlayerManager;
@@ -31,6 +33,7 @@ import nl.openminetopia.modules.player.PlayerModule;
 import nl.openminetopia.modules.transactions.TransactionsModule;
 import org.bukkit.Bukkit;
 import org.bukkit.plugin.ServicePriority;
+import org.bukkit.scheduler.BukkitTask;
 import org.jetbrains.annotations.NotNull;
 
 import java.sql.SQLException;
@@ -38,6 +41,7 @@ import java.text.DecimalFormat;
 import java.text.DecimalFormatSymbols;
 import java.util.*;
 import java.util.concurrent.CompletableFuture;
+import java.util.concurrent.CopyOnWriteArrayList;
 import java.util.stream.Collectors;
 
 @Getter
@@ -48,7 +52,10 @@ public class BankingModule extends ExtendedSpigotModule {
     }
 
     private DecimalFormat decimalFormat;
-    private Collection<BankAccountModel> bankAccountModels;
+    private final Collection<BankAccountModel> bankAccountModels = new CopyOnWriteArrayList<>();
+    private final LoadedAccounts loadedAccounts = new LoadedAccounts();
+    private final OfflineDeposits offlineDeposits = new OfflineDeposits(this);
+    private BukkitTask accountUpkeepTask;
     private @Getter @Setter BankingConfiguration configuration;
     private WagePaymentTask wagePaymentTask;
     private PinTerminalManager pinTerminalManager;
@@ -61,8 +68,6 @@ public class BankingModule extends ExtendedSpigotModule {
         decimalFormat = new DecimalFormat(configuration.getEconomyFormat());
         decimalFormat.setDecimalFormatSymbols(DecimalFormatSymbols.getInstance(Locale.GERMAN));
 
-        this.bankAccountModels = new ArrayList<>();
-
         OpenMinetopia.getInstance().getLogger().info("Loading bank accounts..");
         this.getBankAccounts().whenComplete((accounts, accountThrowable) -> {
             if (accountThrowable != null) {
@@ -70,8 +75,9 @@ public class BankingModule extends ExtendedSpigotModule {
                 return;
             }
 
-            bankAccountModels = accounts;
-            bankAccountModels.forEach(BankAccountModel::initSavingTask);
+            List<BankAccountModel> loaded = accounts.stream().filter(account -> getAccountById(account.getUniqueId()) == null).toList();
+            bankAccountModels.addAll(loaded);
+            loaded.forEach(BankAccountModel::initSavingTask);
 
             OpenMinetopia.getInstance().getLogger().info("Loaded a total of " + bankAccountModels.size() + " accounts.");
 
@@ -119,6 +125,12 @@ public class BankingModule extends ExtendedSpigotModule {
 
         pinTerminalManager = new PinTerminalManager();
 
+        accountUpkeepTask = Bukkit.getScheduler().runTaskTimer(OpenMinetopia.getInstance(), () -> {
+            AccountSaver.retryUnsaved();
+            offlineDeposits.retry();
+            loadedAccounts.releaseIdle();
+        }, 20L * 30, 20L * 30);
+
         if (Bukkit.getPluginManager().isPluginEnabled("Vault")) {
             Bukkit.getServicesManager().register(Economy.class, new VaultEconomyHandler(), OpenMinetopia.getInstance(), ServicePriority.Normal);
             OpenMinetopia.getInstance().getLogger().info("Registered Vault economy handler.");
@@ -127,12 +139,15 @@ public class BankingModule extends ExtendedSpigotModule {
 
     @Override
     public void onDisable() {
+        if (accountUpkeepTask != null) accountUpkeepTask.cancel();
+        offlineDeposits.finishAll();
         bankAccountModels.forEach(accountModel -> {
-            if (accountModel.getSavingTask() != null) {
-                accountModel.save();
-                accountModel.getSavingTask().cancel();
-            }
+            accountModel.stopSavingTask();
+            accountModel.save();
         });
+        loadedAccounts.all().stream()
+                .filter(accountModel -> getAccountById(accountModel.getUniqueId()) == null)
+                .forEach(BankAccountModel::save);
         OpenMinetopia.getInstance().unregisterDirtyPlayerRunnable(wagePaymentTask);
     }
 
@@ -157,7 +172,7 @@ public class BankingModule extends ExtendedSpigotModule {
                 Collection<BankAccountModel> accountModels = StormDatabase.getInstance().getStorm().buildQuery(BankAccountModel.class)
                         .where("name", Where.EQUAL, name)
                         .execute().join();
-                completableFuture.complete(accountModels.stream().findFirst().orElse(null));
+                completableFuture.complete(accountModels.stream().findFirst().map(loadedAccounts::canonical).orElse(null));
             } catch (Exception e) {
                 completableFuture.completeExceptionally(e);
             }
@@ -171,25 +186,46 @@ public class BankingModule extends ExtendedSpigotModule {
     }
 
     public CompletableFuture<BankAccountModel> getAccountByIdAsync(UUID uuid) {
-        CompletableFuture<BankAccountModel> completableFuture = new CompletableFuture<>();
+        BankAccountModel online = getAccountById(uuid);
+        if (online != null) return CompletableFuture.completedFuture(online);
 
-        if (this.getAccountById(uuid) != null) {
-            completableFuture.complete(this.getAccountById(uuid));
-            return completableFuture;
-        }
+        return loadedAccounts.load(uuid, () -> StormDatabase.getInstance().getStorm().buildQuery(BankAccountModel.class)
+                .where("uuid", Where.EQUAL, uuid.toString())
+                .execute().join().stream().findFirst().orElse(null));
+    }
 
-        StormDatabase.getExecutorService().submit(() -> {
-            try {
-                Collection<BankAccountModel> accountModels = StormDatabase.getInstance().getStorm().buildQuery(BankAccountModel.class)
-                        .where("uuid", Where.EQUAL, uuid.toString())
-                        .execute().join();
-                completableFuture.complete(accountModels.stream().findFirst().orElse(null));
-            } catch (Exception e) {
-                completableFuture.completeExceptionally(e);
-            }
+    public CompletableFuture<BankAccountModel> getOrCreatePrivateAccount(UUID owner, String name) {
+        return getAccountByIdAsync(owner).thenCompose(stored -> {
+            if (stored != null) return CompletableFuture.completedFuture(stored);
+            return loadedAccounts.load(owner, () -> {
+                BankAccountModel accountModel = newAccount(owner, AccountType.PRIVATE, configuration.getStartingBalance(), name, false);
+                StormDatabase.getInstance().getStorm().save(accountModel);
+                return accountModel;
+            });
         });
+    }
 
-        return completableFuture;
+    public void registerPrivateAccount(UUID owner, BankAccountModel accountModel) {
+        if (getAccountById(accountModel.getUniqueId()) != null) return;
+        accountModel.getUsers().put(owner, AccountPermission.ADMIN);
+        accountModel.initSavingTask();
+        bankAccountModels.add(accountModel);
+    }
+
+    public BankAccountModel unregisterAccount(UUID uuid) {
+        BankAccountModel accountModel = getAccountById(uuid);
+        if (accountModel == null) return null;
+        bankAccountModels.removeIf(account -> account.getUniqueId().equals(uuid));
+        accountModel.stopSavingTask();
+        return accountModel;
+    }
+
+    public void onMain(Runnable task) {
+        if (Bukkit.isPrimaryThread()) {
+            task.run();
+            return;
+        }
+        if (OpenMinetopia.getInstance().isEnabled()) Bukkit.getScheduler().runTask(OpenMinetopia.getInstance(), task);
     }
 
     public CompletableFuture<Collection<BankAccountModel>> getBankAccounts() {
@@ -200,7 +236,7 @@ public class BankingModule extends ExtendedSpigotModule {
                 Collection<BankAccountModel> accountModels = StormDatabase.getInstance().getStorm().buildQuery(BankAccountModel.class)
                         .where("type", Where.NOT_EQUAL, AccountType.PRIVATE.toString())
                         .execute().join();
-                completableFuture.complete(accountModels);
+                completableFuture.complete(accountModels.stream().map(loadedAccounts::canonical).toList());
             } catch (Exception e) {
                 completableFuture.completeExceptionally(e);
             }
@@ -226,39 +262,28 @@ public class BankingModule extends ExtendedSpigotModule {
     }
 
     public CompletableFuture<BankAccountModel> createBankAccount(UUID uuid, AccountType type, double balance, String name, boolean frozen) {
-        CompletableFuture<BankAccountModel> completableFuture = new CompletableFuture<>();
+        BankAccountModel accountModel = newAccount(uuid, type, balance, name, frozen);
+        return StormDatabase.getInstance().saveStormModel(accountModel).thenApply(id -> loadedAccounts.canonical(accountModel));
+    }
 
-        StormDatabase.getExecutorService().submit(() -> {
-            BankAccountModel accountModel = new BankAccountModel();
-            accountModel.setUniqueId(uuid);
-            accountModel.setType(type);
-            accountModel.setBalance(balance);
-            accountModel.setName(name);
-            accountModel.setFrozen(frozen);
-
-            StormDatabase.getInstance().saveStormModel(accountModel);
-            completableFuture.complete(accountModel);
-        });
-
-        return completableFuture;
+    private BankAccountModel newAccount(UUID uuid, AccountType type, double balance, String name, boolean frozen) {
+        BankAccountModel accountModel = new BankAccountModel();
+        accountModel.setUniqueId(uuid);
+        accountModel.setType(type);
+        accountModel.setBalance(balance);
+        accountModel.setName(name);
+        accountModel.setFrozen(frozen);
+        return accountModel;
     }
 
     public CompletableFuture<Void> deleteBankAccount(UUID accountUuid) {
-        CompletableFuture<Void> completableFuture = new CompletableFuture<>();
-
-        StormDatabase.getExecutorService().submit(() -> {
-            StormUtils.deleteModelData(BankAccountModel.class,
-                    query -> query.where("uuid", Where.EQUAL, accountUuid.toString())
-            ).join();
-
-            StormUtils.deleteModelData(BankPermissionModel.class,
-                    query -> query.where("account", Where.EQUAL, accountUuid.toString())
-            ).join();
-
-            completableFuture.complete(null);
+        return StormUtils.deleteModelData(BankAccountModel.class,
+                query -> query.where("uuid", Where.EQUAL, accountUuid.toString())
+        ).thenCompose(unused -> {
+            loadedAccounts.forget(accountUuid);
+            return StormUtils.deleteModelData(BankPermissionModel.class,
+                    query -> query.where("account", Where.EQUAL, accountUuid.toString()));
         });
-
-        return completableFuture;
     }
 
     public CompletableFuture<BankPermissionModel> createBankPermission(UUID player, UUID accountId, AccountPermission permission) {
@@ -284,18 +309,8 @@ public class BankingModule extends ExtendedSpigotModule {
         });
     }
 
-    @SneakyThrows
     public CompletableFuture<BankAccountModel> getAccountModel(UUID accountId) {
-        CompletableFuture<BankAccountModel> accountModelFuture = new CompletableFuture<>();
-
-        Collection<BankAccountModel> collectionFuture = StormDatabase.getInstance().getStorm()
-                .buildQuery(BankAccountModel.class)
-                .where("uuid", Where.EQUAL, accountId.toString())
-                .execute().join();
-
-        accountModelFuture.complete(collectionFuture.stream().findFirst().orElse(null));
-
-        return accountModelFuture;
+        return getAccountByIdAsync(accountId);
     }
 
     public void createPermissions(BankPermissionModel permissionModel) throws SQLException {

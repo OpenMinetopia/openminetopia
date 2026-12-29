@@ -27,7 +27,7 @@ public class BankingBalanceCommand extends BaseCommand {
     @CommandPermission("openminetopia.banking.setbalance")
     public void setBalance(CommandSender sender, String accountName, double balance) {
         BankingModule bankingModule = OpenMinetopia.getModuleManager().get(BankingModule.class);
-        bankingModule.getAccountByNameAsync(accountName).whenComplete((accountModel, throwable) -> {
+        bankingModule.getAccountByNameAsync(accountName).whenComplete((accountModel, throwable) -> bankingModule.onMain(() -> {
             if (accountModel == null) {
                 sender.sendMessage(MessageConfiguration.component("banking_account_not_found"));
                 return;
@@ -51,6 +51,6 @@ public class BankingBalanceCommand extends BaseCommand {
             sender.sendMessage(ChatUtils.color(MessageConfiguration.message("banking_balance_set")
                     .replace("<account_name>", accountModel.getName())
                     .replace("<balance>", bankingModule.format(balance))));
-        });
+        }));
     }
 }

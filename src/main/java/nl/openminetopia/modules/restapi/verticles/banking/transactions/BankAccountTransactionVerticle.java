@@ -4,7 +4,6 @@ import io.vertx.core.Promise;
 import io.vertx.ext.web.RoutingContext;
 import nl.openminetopia.OpenMinetopia;
 import nl.openminetopia.modules.banking.BankingModule;
-import nl.openminetopia.modules.data.storm.StormDatabase;
 import nl.openminetopia.modules.restapi.base.BaseVerticle;
 import org.json.simple.JSONObject;
 
@@ -45,7 +44,7 @@ public class BankAccountTransactionVerticle extends BaseVerticle {
 
         BankingModule bankingModule = OpenMinetopia.getModuleManager().get(BankingModule.class);
 
-        bankingModule.getAccountByIdAsync(accountUuid).whenComplete((account, throwable) -> {
+        bankingModule.getAccountByIdAsync(accountUuid).whenComplete((account, throwable) -> bankingModule.onMain(() -> {
             if (throwable != null) {
                 handleError(context, responseJson, "Internal server error.", 500);
                 return;
@@ -66,12 +65,12 @@ public class BankAccountTransactionVerticle extends BaseVerticle {
                     : account.getBalance() + amount;
 
             account.setBalance(updatedBalance);
-            StormDatabase.getInstance().saveStormModel(account);
+            account.save();
 
             responseJson.put("success", true);
             responseJson.put("newBalance", updatedBalance);
             context.response().setStatusCode(200).end(responseJson.toJSONString());
-        });
+        }));
     }
 
     private UUID parseUuid(RoutingContext context, JSONObject responseJson) {
@@ -87,7 +86,7 @@ public class BankAccountTransactionVerticle extends BaseVerticle {
     private Double parseAmount(RoutingContext context, JSONObject responseJson) {
         try {
             double amount = Double.parseDouble(context.body().asJsonObject().getString("amount"));
-            if (amount <= 0) {
+            if (!Double.isFinite(amount) || amount <= 0) {
                 throw new IllegalArgumentException("Amount must be positive.");
             }
             return amount;

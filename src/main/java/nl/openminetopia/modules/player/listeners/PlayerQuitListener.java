@@ -34,11 +34,7 @@ public class PlayerQuitListener implements Listener {
     @EventHandler(priority = EventPriority.MONITOR)
     public void unloadBankAccount(PlayerQuitEvent event) {
         BankingModule bankingModule = OpenMinetopia.getModuleManager().get(BankingModule.class);
-        BankAccountModel accountModel = bankingModule.getAccountById(event.getPlayer().getUniqueId());
-        if (accountModel == null) return;
-
-        bankingModule.getBankAccountModels().remove(accountModel);
-        accountModel.getSavingTask().cancel();
-        accountModel.save();
+        BankAccountModel accountModel = bankingModule.unregisterAccount(event.getPlayer().getUniqueId());
+        if (accountModel != null) accountModel.save();
     }
 }

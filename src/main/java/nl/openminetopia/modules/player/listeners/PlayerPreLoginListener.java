@@ -17,7 +17,7 @@ public class PlayerPreLoginListener implements Listener {
 
     @EventHandler(priority = EventPriority.LOWEST)
     public void playerPreLogin(final AsyncPlayerPreLoginEvent event) {
-        PlayerManager.getInstance().getOnlinePlayers().remove(event.getUniqueId());
+        if (Bukkit.getPlayer(event.getUniqueId()) == null) PlayerManager.getInstance().getOnlinePlayers().remove(event.getUniqueId());
 
         if (Bukkit.isPrimaryThread()) {
             OpenMinetopia.getInstance().getLogger().severe("PlayerPreLoginEvent is called on the main thread! This is not allowed!");
