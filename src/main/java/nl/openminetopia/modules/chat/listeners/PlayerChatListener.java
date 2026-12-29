@@ -80,15 +80,13 @@ public class PlayerChatListener implements Listener {
 
         int messageIndex = formattedMessage.indexOf("<message>");
         String formatBeforeMessage = messageIndex >= 0
-                ? formattedMessage.substring(0, messageIndex + "<message>".length())
+                ? formattedMessage.substring(0, messageIndex)
                 : formattedMessage;
         String formatAfterMessage = messageIndex >= 0 && messageIndex + "<message>".length() < formattedMessage.length()
                 ? formattedMessage.substring(messageIndex + "<message>".length())
                 : "";
 
-        Component baseComponent = ChatUtils.format(minetopiaPlayer, formatBeforeMessage).replaceText(
-                builder -> builder.matchLiteral("<message>").replacement(Component.empty())
-        );
+        Component baseComponent = ChatUtils.format(minetopiaPlayer, formatBeforeMessage);
         Component afterMessageComponent = formatAfterMessage.isEmpty()
                 ? Component.empty()
                 : ChatUtils.format(minetopiaPlayer, formatAfterMessage);
