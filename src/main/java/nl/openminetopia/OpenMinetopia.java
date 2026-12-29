@@ -15,6 +15,7 @@ import nl.openminetopia.configuration.DefaultConfiguration;
 import nl.openminetopia.configuration.MessageConfiguration;
 import nl.openminetopia.framework.runnables.AbstractDirtyRunnable;
 import nl.openminetopia.framework.runnables.listeners.PlayerLifecycleListener;
+import nl.openminetopia.modules.data.DataModule;
 import nl.openminetopia.modules.portal.PortalModule;
 import nl.openminetopia.registry.CommandComponentRegistry;
 import nl.openminetopia.utils.input.ChatInputHandler;
@@ -123,7 +124,11 @@ public final class OpenMinetopia extends JavaPlugin {
 
     @Override
     public void onDisable() {
-        moduleManager.disable();
+        try {
+            moduleManager.disable();
+        } finally {
+            moduleManager.get(DataModule.class).close();
+        }
     }
 
     @Override

@@ -10,6 +10,8 @@ import nl.openminetopia.OpenMinetopia;
 import java.util.concurrent.CompletableFuture;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
+import java.util.concurrent.RejectedExecutionException;
+import java.util.concurrent.TimeUnit;
 
 @Setter
 public class StormDatabase {
@@ -37,7 +39,7 @@ public class StormDatabase {
     public CompletableFuture<Integer> saveStormModel(StormModel stormModel) {
         CompletableFuture<Integer> completableFuture = new CompletableFuture<>();
 
-        executorService.submit(() -> {
+        Runnable task = () -> {
             try {
                 completableFuture.complete(storm.save(stormModel));
             } catch (Exception exception) {
@@ -45,8 +47,31 @@ public class StormDatabase {
                         + " (id " + stormModel.getId() + "): " + exception.getMessage());
                 completableFuture.completeExceptionally(exception);
             }
-        });
+        };
+
+        execute(task);
 
         return completableFuture;
+    }
+
+    public void execute(Runnable task) {
+        try {
+            executorService.submit(task);
+        } catch (RejectedExecutionException exception) {
+            task.run();
+        }
+    }
+
+    public void drain(long timeout, TimeUnit unit) {
+        executorService.shutdown();
+        try {
+            if (!executorService.awaitTermination(timeout, unit)) {
+                int dropped = executorService.shutdownNow().size();
+                OpenMinetopia.getInstance().getLogger().severe("Database queue did not finish within " + timeout + " "
+                        + unit.name().toLowerCase() + "; " + dropped + " queued tasks were dropped.");
+            }
+        } catch (InterruptedException exception) {
+            Thread.currentThread().interrupt();
+        }
     }
 }
