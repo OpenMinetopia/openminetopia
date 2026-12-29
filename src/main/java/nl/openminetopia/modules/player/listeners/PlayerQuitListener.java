@@ -16,15 +16,6 @@ public class PlayerQuitListener implements Listener {
     public void playerQuit(PlayerQuitEvent event) {
         Player player = event.getPlayer();
 
-        BankingModule bankingModule = OpenMinetopia.getModuleManager().get(BankingModule.class);
-        BankAccountModel accountModel = bankingModule.getAccountById(player.getUniqueId());
-
-        if(accountModel != null) {
-            bankingModule.getBankAccountModels().remove(accountModel);
-            accountModel.save();
-            accountModel.getSavingTask().cancel();
-        }
-
         PlayerManager.getInstance().getMinetopiaPlayer(player).whenComplete((minetopiaPlayer, throwable) -> {
             if (minetopiaPlayer == null) return;
             minetopiaPlayer.updatePlaytime();
@@ -38,5 +29,16 @@ public class PlayerQuitListener implements Listener {
 
             PlayerManager.getInstance().getOnlinePlayers().remove(player.getUniqueId());
         });
+    }
+
+    @EventHandler(priority = EventPriority.MONITOR)
+    public void unloadBankAccount(PlayerQuitEvent event) {
+        BankingModule bankingModule = OpenMinetopia.getModuleManager().get(BankingModule.class);
+        BankAccountModel accountModel = bankingModule.getAccountById(event.getPlayer().getUniqueId());
+        if (accountModel == null) return;
+
+        bankingModule.getBankAccountModels().remove(accountModel);
+        accountModel.getSavingTask().cancel();
+        accountModel.save();
     }
 }
