@@ -22,9 +22,13 @@ public class HeadCommand extends BaseCommand {
             return;
         }
 
+        item.setAmount(1);
         // only remove 1 item from the stack
         player.getInventory().getItemInMainHand().setAmount(player.getInventory().getItemInMainHand().getAmount() - 1);
-        if (player.getInventory().getHelmet() != null) player.getInventory().addItem(player.getInventory().getHelmet());
+        if (player.getInventory().getHelmet() != null) {
+            player.getInventory().addItem(player.getInventory().getHelmet()).values()
+                    .forEach(left -> player.getWorld().dropItemNaturally(player.getLocation(), left));
+        }
         player.getInventory().setHelmet(item);
 
         player.sendMessage(MessageConfiguration.component("head_item_equipped"));
