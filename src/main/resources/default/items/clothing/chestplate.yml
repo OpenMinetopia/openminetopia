@@ -1,0 +1,6 @@
+namespace: clothing
+items:
+  eurovisie_pet:
+    material: PAPER
+    item_model: minecraft:armor/chestplate/eurovisie/eurovisie_pet
+    name: Eurovisie Pet

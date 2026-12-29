@@ -1,0 +1,23 @@
+namespace: clothing
+items:
+  fortunasittard_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/fortunasittard/boots
+    name: Fortunasittard Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:fortunasittard
+  fortunasittard_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/fortunasittard/chestplate
+    name: Fortunasittard Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:fortunasittard
+  fortunasittard_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/fortunasittard/leggings
+    name: Fortunasittard Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:fortunasittard

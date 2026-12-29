@@ -28,3 +28,10 @@ items:
     equippable:
       slot: FEET
       asset_id: minecraft:pinkstone
+  pinkstone_leggings_2:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/pinkstone/pinkstone_leggings
+    name: Pinkstone Leggings 2
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:pinkstonemtn

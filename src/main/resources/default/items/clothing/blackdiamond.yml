@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  blackdiamond_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/blackdiamond/boots
+    name: Blackdiamond Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:blackdiamond
+  blackdiamond_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/blackdiamond/chestplate
+    name: Blackdiamond Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:blackdiamond
+  blackdiamond_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/blackdiamond/helmet
+    name: Blackdiamond Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:blackdiamond
+  blackdiamond_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/blackdiamond/leggings
+    name: Blackdiamond Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:blackdiamond

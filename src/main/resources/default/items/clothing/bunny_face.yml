@@ -1,0 +1,9 @@
+namespace: clothing
+items:
+  bunny_face_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/bunny_face/helmet
+    name: Bunny Face Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:bunny_face

@@ -1,0 +1,114 @@
+namespace: clothing
+items:
+  dragonball_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/dragonball/gohan/boots
+    name: Dragonball Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:dragon_ball_gohan
+  dragonball_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/dragonball/gohan/chestplate
+    name: Dragonball Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:dragon_ball_gohan
+  dragonball_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/dragonball/gohan/helmet
+    name: Dragonball Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:dragon_ball_gohan
+  dragonball_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/dragonball/gohan/leggings
+    name: Dragonball Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:dragon_ball_gohan
+  goku_dragonball_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/dragonball/goku/boots
+    name: Goku Dragonball Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:dragon_ball_goku
+  goku_dragonball_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/dragonball/goku/chestplate
+    name: Goku Dragonball Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:dragon_ball_goku
+  goku_dragonball_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/dragonball/goku/leggings
+    name: Goku Dragonball Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:dragon_ball_goku
+  piccolo_dragonball_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/dragonball/piccolo/boots
+    name: Piccolo Dragonball Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:dragon_ball_piccolo
+  piccolo_dragonball_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/dragonball/piccolo/chestplate
+    name: Piccolo Dragonball Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:dragon_ball_piccolo
+  piccolo_dragonball_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/dragonball/piccolo/helmet
+    name: Piccolo Dragonball Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:dragon_ball_piccolo
+  piccolo_dragonball_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/dragonball/piccolo/leggings
+    name: Piccolo Dragonball Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:dragon_ball_piccolo
+  syen_dragonball_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/dragonball/syen/boots
+    name: Syen Dragonball Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:dragon_ball_syen1
+  syen_dragonball_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/dragonball/syen/chestplate
+    name: Syen Dragonball Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:dragon_ball_syen1
+  syen_dragonball_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/dragonball/syen/leggings
+    name: Syen Dragonball Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:dragon_ball_syen1
+  syen_2_dragonball_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/dragonball/syen_2/chestplate
+    name: Syen 2 Dragonball Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:dragon_ball_syen2
+  syen_2_dragonball_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/dragonball/syen_2/helmet
+    name: Syen 2 Dragonball Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:dragon_ball_syen2

@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  pig_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/pig/boots
+    name: Pig Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:pig
+  pig_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/pig/chestplate
+    name: Pig Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:pig
+  pig_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/pig/helmet
+    name: Pig Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:pig
+  pig_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/pig/leggings
+    name: Pig Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:pig

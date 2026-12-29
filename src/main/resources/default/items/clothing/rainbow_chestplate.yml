@@ -7,3 +7,10 @@ items:
     equippable:
       slot: CHEST
       asset_id: minecraft:rainbow_chestplate
+  rainbow_chestplate_black:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/rainbow_chestplate/rainbow_chestplate_black
+    name: Rainbow Chestplate Black
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:rainbow_chestplate_black

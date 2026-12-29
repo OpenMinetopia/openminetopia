@@ -10,6 +10,18 @@
   icon:
     material: PAPER
     item_model: minecraft:custom/13jrddg/heads/dom_glass
+'3.0':
+  name: '3.0'
+  namespace: '3.0'
+  icon:
+    material: PAPER
+    item_model: minecraft:custom/3.0/pickaxes2/cactus_pickaxe
+9yr_mt:
+  name: 9yr Mt
+  namespace: 9yr_mt
+  icon:
+    material: PAPER
+    item_model: minecraft:custom/9yr_mt/heads/pinautomaatoud_head
 accessoires:
   name: Accessoires
   namespace: accessoires
@@ -22,12 +34,30 @@ accessories:
   icon:
     material: PAPER
     item_model: minecraft:custom/items/sterrebril
+ballonnen:
+  name: Ballonnen
+  namespace: ballonnen
+  icon:
+    material: PAPER
+    item_model: minecraft:custom/ballonnen/bs_balloon_llama
+chatcolor:
+  name: Chatcolor
+  namespace: chatcolor
+  icon:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/normal/chatcolor_normal_aqua
 clothing:
   name: Kleding
   namespace: clothing
   icon:
     material: LEATHER_CHESTPLATE
     item_model: minecraft:armor/valentijnrechts/chestplate
+dance_macabre:
+  name: Dance Macabre
+  namespace: dance_macabre
+  icon:
+    material: PAPER
+    item_model: minecraft:custom/dance_macabre/dancemacabre_funko
 decoration:
   name: Decoration
   namespace: decoration
@@ -64,6 +94,12 @@ food:
   icon:
     material: PAPER
     item_model: minecraft:custom/food/cookie_model
+food_hats:
+  name: Food Hats
+  namespace: food_hats
+  icon:
+    material: PAPER
+    item_model: minecraft:custom/food_hats/gummy_bear_hat
 fotobooth:
   name: Fotobooth
   namespace: fotobooth
@@ -82,6 +118,12 @@ funko2_0:
   icon:
     material: PAPER
     item_model: minecraft:custom/funko2_0/2-princes_en_de_kikker/funko_doos2_princes_en_de_kikker
+geld:
+  name: Geld
+  namespace: geld
+  icon:
+    material: PAPER
+    item_model: minecraft:custom/geld/50_euro
 gui:
   name: Gui
   namespace: gui
@@ -94,6 +136,12 @@ head_particle:
   icon:
     material: PAPER
     item_model: minecraft:custom/head_particle/head_particle_hoelahoop_olympic
+icons:
+  name: Icons
+  namespace: icons
+  icon:
+    material: PAPER
+    item_model: minecraft:custom/icons/pin/priverekening
 kerst_2024:
   name: Kerst 2024
   namespace: kerst_2024
@@ -112,6 +160,12 @@ krasloten:
   icon:
     material: PAPER
     item_model: minecraft:custom/krasloten/klaver4_kraslot
+kvk:
+  name: Kvk
+  namespace: kvk
+  icon:
+    material: PAPER
+    item_model: minecraft:custom/kvk/kvkpas_paars
 machines:
   name: Machines
   namespace: machines
@@ -130,6 +184,12 @@ mobieltjes:
   icon:
     material: PAPER
     item_model: minecraft:custom/mobieltjes/mobiel3
+new_pokemonkaarten:
+  name: New Pokemonkaarten
+  namespace: new_pokemonkaarten
+  icon:
+    material: PAPER
+    item_model: minecraft:custom/new_pokemonkaarten/pig
 nieuw_funko:
   name: Nieuw Funko
   namespace: nieuw_funko
@@ -142,6 +202,12 @@ overige:
   icon:
     material: PAPER
     item_model: minecraft:custom/overige/limo/limonade_glass
+pasen_2025:
+  name: Pasen 2025
+  namespace: pasen_2025
+  icon:
+    material: PAPER
+    item_model: minecraft:custom/pasen_2025/kingdom/apostel_staff
 player_items:
   name: Player Items
   namespace: player_items
@@ -154,6 +220,12 @@ plushies:
   icon:
     material: PAPER
     item_model: minecraft:custom/plushies/plushie_pickett
+prison:
+  name: Prison
+  namespace: prison
+  icon:
+    material: PAPER
+    item_model: minecraft:custom/prison/zilveren_prisoncoin
 puzzel:
   name: Puzzel
   namespace: puzzel
@@ -166,12 +238,30 @@ shields:
   icon:
     material: PAPER
     item_model: minecraft:custom/shields/shield
+signs:
+  name: Signs
+  namespace: signs
+  icon:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_onvoldoende
 trophies:
   name: Trophies
   namespace: trophies
   icon:
     material: PAPER
     item_model: minecraft:custom/trophies/rotc/strophy1
+tuinkabouters:
+  name: Tuinkabouters
+  namespace: tuinkabouters
+  icon:
+    material: PAPER
+    item_model: minecraft:custom/tuinkabouters/tuinkabouter_oranje
+valentijn_plushies:
+  name: Valentijn Plushies
+  namespace: valentijn_plushies
+  icon:
+    material: PAPER
+    item_model: minecraft:custom/valentijn_plushies/plushiesv2/nm_plushie_valentines_penguin_right
 wapens:
   name: Wapens
   namespace: wapens

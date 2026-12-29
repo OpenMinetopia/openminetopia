@@ -21,3 +21,7 @@ items:
     equippable:
       slot: FEET
       asset_id: minecraft:lala
+  mt_lala_head:
+    material: PAPER
+    item_model: minecraft:armor/lala/mt_lala_head
+    name: Mt Lala Head

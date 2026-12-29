@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  kerstoutfit2020_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/kerstoutfit2020/boots
+    name: Kerstoutfit2020 Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:kerstoutfit2020
+  kerstoutfit2020_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/kerstoutfit2020/chestplate
+    name: Kerstoutfit2020 Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:kerstoutfit2020
+  kerstoutfit2020_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/kerstoutfit2020/helmet
+    name: Kerstoutfit2020 Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:kerstoutfit2020
+  kerstoutfit2020_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/kerstoutfit2020/leggings
+    name: Kerstoutfit2020 Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:kerstoutfit2020

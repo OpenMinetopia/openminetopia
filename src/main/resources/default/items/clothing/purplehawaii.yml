@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  purplehawaii_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/purplehawaii/boots
+    name: Purplehawaii Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:purplehawaii
+  purplehawaii_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/purplehawaii/chestplate
+    name: Purplehawaii Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:purplehawaii
+  purplehawaii_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/purplehawaii/helmet
+    name: Purplehawaii Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:purplehawaii
+  purplehawaii_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/purplehawaii/leggings
+    name: Purplehawaii Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:purplehawaii

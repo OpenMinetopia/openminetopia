@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  sapphirestone_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/sapphirestone/boots
+    name: Sapphirestone Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:sapphirestone
+  sapphirestone_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/sapphirestone/chestplate
+    name: Sapphirestone Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:sapphirestone
+  sapphirestone_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/sapphirestone/helmet
+    name: Sapphirestone Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:sapphirestone
+  sapphirestone_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/sapphirestone/leggings
+    name: Sapphirestone Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:sapphirestone

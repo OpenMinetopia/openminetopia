@@ -28,3 +28,7 @@ items:
     equippable:
       slot: FEET
       asset_id: minecraft:airbander_nomad
+  airbander_nomad_arms:
+    material: PAPER
+    item_model: minecraft:armor/airbander_nomad/airbander_nomad_arms
+    name: Airbander Nomad Arms

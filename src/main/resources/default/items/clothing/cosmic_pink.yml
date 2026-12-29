@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  cosmic_pink_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/cosmic_pink/boots
+    name: Cosmic Pink Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:cosmic_pink
+  cosmic_pink_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/cosmic_pink/chestplate
+    name: Cosmic Pink Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:cosmic_pink
+  cosmic_pink_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/cosmic_pink/helmet
+    name: Cosmic Pink Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:cosmic_pink
+  cosmic_pink_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/cosmic_pink/leggings
+    name: Cosmic Pink Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:cosmic_pink

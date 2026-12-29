@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  antique_white_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/antique_white/boots
+    name: Antique White Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:antique_white
+  antique_white_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/antique_white/chestplate
+    name: Antique White Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:antique_white
+  antique_white_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/antique_white/helmet
+    name: Antique White Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:antique_white
+  antique_white_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/antique_white/leggings
+    name: Antique White Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:antique_white

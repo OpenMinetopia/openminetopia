@@ -368,3 +368,83 @@ items:
     material: PAPER
     item_model: minecraft:custom/economie/easter/easterbunnyhead/easterbunnyhead
     name: Easterbunnyhead
+  easter_egg1:
+    material: PAPER
+    item_model: minecraft:custom/economie/easter/eastereggs/easter_egg1
+    name: Easter Egg1
+  easter_egg2:
+    material: PAPER
+    item_model: minecraft:custom/economie/easter/eastereggs/easter_egg2
+    name: Easter Egg2
+  easter_egg3:
+    material: PAPER
+    item_model: minecraft:custom/economie/easter/eastereggs/easter_egg3
+    name: Easter Egg3
+  easter_egg4:
+    material: PAPER
+    item_model: minecraft:custom/economie/easter/eastereggs/easter_egg4
+    name: Easter Egg4
+  easter_sword:
+    material: PAPER
+    item_model: minecraft:custom/economie/easter/eastersword/easter_sword
+    name: Easter Sword
+  emeraldcoin:
+    material: PAPER
+    item_model: minecraft:custom/economie/emeraldcoin/emeraldcoin
+    name: Emeraldcoin
+  jerrycan2:
+    material: PAPER
+    item_model: minecraft:custom/economie/jerrycan/jerrycan2
+    name: Jerrycan2
+  kerst_kaart_01_icon:
+    material: PAPER
+    item_model: minecraft:custom/economie/kerst/kerst_kaart_01/kerst_kaart_01_icon
+    name: Kerst Kaart 01 Icon
+  kerst_kaart_02_icon:
+    material: PAPER
+    item_model: minecraft:custom/economie/kerst/kerst_kaart_02/kerst_kaart_02_icon
+    name: Kerst Kaart 02 Icon
+  kerst_kaart_03_icon:
+    material: PAPER
+    item_model: minecraft:custom/economie/kerst/kerst_kaart_03/kerst_kaart_03_icon
+    name: Kerst Kaart 03 Icon
+  kerst_kaart_04_icon:
+    material: PAPER
+    item_model: minecraft:custom/economie/kerst/kerst_kaart_04/kerst_kaart_04_icon
+    name: Kerst Kaart 04 Icon
+  kerst_kaart_05_icon:
+    material: PAPER
+    item_model: minecraft:custom/economie/kerst/kerst_kaart_05/kerst_kaart_05_icon
+    name: Kerst Kaart 05 Icon
+  kerst_kaart_06_icon:
+    material: PAPER
+    item_model: minecraft:custom/economie/kerst/kerst_kaart_06/kerst_kaart_06_icon
+    name: Kerst Kaart 06 Icon
+  kerstmutsspakel:
+    material: PAPER
+    item_model: minecraft:custom/economie/kerst/kerstmutssparkel/kerstmutsspakel
+    name: Kerstmutsspakel
+  kerstmutssparkel2_kerstmutsspakel:
+    material: PAPER
+    item_model: minecraft:custom/economie/kerst/kerstmutssparkel2/kerstmutsspakel
+    name: Kerstmutssparkel2 Kerstmutsspakel
+  ticket:
+    material: PAPER
+    item_model: minecraft:custom/economie/tickets/ticket
+    name: Ticket
+  ticket_2:
+    material: PAPER
+    item_model: minecraft:custom/economie/tickets/ticket_2
+    name: Ticket 2
+  ticket_3:
+    material: PAPER
+    item_model: minecraft:custom/economie/tickets/ticket_3
+    name: Ticket 3
+  ticket_4:
+    material: PAPER
+    item_model: minecraft:custom/economie/tickets/ticket_4
+    name: Ticket 4
+  ticket_5:
+    material: PAPER
+    item_model: minecraft:custom/economie/tickets/ticket_5
+    name: Ticket 5

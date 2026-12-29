@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  pinkmarble_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/pinkmarble/boots
+    name: Pinkmarble Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:pinkmarble
+  pinkmarble_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/pinkmarble/chestplate
+    name: Pinkmarble Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:pinkmarble
+  pinkmarble_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/pinkmarble/helmet
+    name: Pinkmarble Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:pinkmarble
+  pinkmarble_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/pinkmarble/leggings
+    name: Pinkmarble Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:pinkmarble

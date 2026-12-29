@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  zwalmchrome_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/zwalmchrome/boots
+    name: Zwalmchrome Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:zwalmchrome
+  zwalmchrome_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/zwalmchrome/chestplate
+    name: Zwalmchrome Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:zwalmchrome
+  zwalmchrome_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/zwalmchrome/helmet
+    name: Zwalmchrome Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:zwalmchrome
+  zwalmchrome_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/zwalmchrome/leggings
+    name: Zwalmchrome Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:zwalmchrome

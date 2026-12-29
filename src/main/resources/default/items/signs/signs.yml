@@ -1,0 +1,230 @@
+namespace: signs
+items:
+  all_i_want_for_christmas_is_you_sign:
+    material: PAPER
+    item_model: minecraft:custom/signs/all_i_want_for_christmas_is_you_sign
+    name: All I Want For Christmas Is You Sign
+  driving_home_for_chrismas_sign:
+    material: PAPER
+    item_model: minecraft:custom/signs/driving_home_for_chrismas_sign
+    name: Driving Home For Chrismas Sign
+  sign_artist:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_artist
+    name: Sign Artist
+  sign_bezem:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_bezem
+    name: Sign Bezem
+  sign_biem:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_biem
+    name: Sign Biem
+  sign_crown:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_crown
+    name: Sign Crown
+  sign_drol:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_drol
+    name: Sign Drol
+  sign_easterdavid:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_easterdavid
+    name: Sign Easterdavid
+  sign_easteregg:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_easteregg
+    name: Sign Easteregg
+  sign_easterrabit:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_easterrabit
+    name: Sign Easterrabit
+  sign_feelsbadman:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_feelsbadman
+    name: Sign Feelsbadman
+  sign_feelsgoodman:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_feelsgoodman
+    name: Sign Feelsgoodman
+  sign_freehugs:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_freehugs
+    name: Sign Freehugs
+  sign_gescammed:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_gescammed
+    name: Sign Gescammed
+  sign_halloweenballon:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_halloweenballon
+    name: Sign Halloweenballon
+  sign_halloweenspider:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_halloweenspider
+    name: Sign Halloweenspider
+  sign_happyhalloween:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_happyhalloween
+    name: Sign Happyhalloween
+  sign_holy_night:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_holy_night
+    name: Sign Holy Night
+  sign_kerstboom:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_kerstboom
+    name: Sign Kerstboom
+  sign_kerstman:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_kerstman
+    name: Sign Kerstman
+  sign_kroon_groot:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_kroon_groot
+    name: Sign Kroon Groot
+  sign_kroon_klein:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_kroon_klein
+    name: Sign Kroon Klein
+  sign_kud:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_kud
+    name: Sign Kud
+  sign_mickymouse:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_mickymouse
+    name: Sign Mickymouse
+  sign_money:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_money
+    name: Sign Money
+  sign_mtwlogo:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_mtwlogo
+    name: Sign Mtwlogo
+  sign_noordpool:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_noordpool
+    name: Sign Noordpool
+  sign_nummer1fan:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_nummer1fan
+    name: Sign Nummer1fan
+  sign_onvoldoende:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_onvoldoende
+    name: Sign Onvoldoende
+  sign_paashaasdavid:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_paashaasdavid
+    name: Sign Paashaasdavid
+  sign_pasen:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_pasen
+    name: Sign Pasen
+  sign_pasenbord:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_pasenbord
+    name: Sign Pasenbord
+  sign_pasop:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_pasop
+    name: Sign Pasop
+  sign_pay2win:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_pay2win
+    name: Sign Pay2win
+  sign_pikachu:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_pikachu
+    name: Sign Pikachu
+  sign_potlood:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_potlood
+    name: Sign Potlood
+  sign_pumpkin:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_pumpkin
+    name: Sign Pumpkin
+  sign_rage:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_rage
+    name: Sign Rage
+  sign_rendieren:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_rendieren
+    name: Sign Rendieren
+  sign_scammer:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_scammer
+    name: Sign Scammer
+  sign_scammer_green:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_scammer_green
+    name: Sign Scammer Green
+  sign_schep:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_schep
+    name: Sign Schep
+  sign_spongebobf:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_spongebobf
+    name: Sign Spongebobf
+  sign_stokstaartje:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_stokstaartje
+    name: Sign Stokstaartje
+  sign_stopbord:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_stopbord
+    name: Sign Stopbord
+  sign_tak:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_tak
+    name: Sign Tak
+  sign_tulp:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_tulp
+    name: Sign Tulp
+  sign_visnet:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_visnet
+    name: Sign Visnet
+  sign_vlag:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_vlag
+    name: Sign Vlag
+  sign_vlag_kroon:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_vlag_kroon
+    name: Sign Vlag Kroon
+  sign_volgmij:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_volgmij
+    name: Sign Volgmij
+  sign_vrolijkpasen:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_vrolijkpasen
+    name: Sign Vrolijkpasen
+  sign_waaier:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_waaier
+    name: Sign Waaier
+  sign_willie:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_willie
+    name: Sign Willie
+  sign_wortel_down:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_wortel_down
+    name: Sign Wortel Down
+  sign_wortel_up:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_wortel_up
+    name: Sign Wortel Up
+  sign_wow:
+    material: PAPER
+    item_model: minecraft:custom/signs/sign_wow
+    name: Sign Wow

@@ -420,3 +420,31 @@ items:
     material: PAPER
     item_model: minecraft:custom/nieuw_funko/nieuw_funko_esmeearrows
     name: Nieuw Funko Esmeearrows
+  funko_audi:
+    material: PAPER
+    item_model: minecraft:custom/nieuw_funko/funko_audi
+    name: Funko Audi
+  funko_bmw:
+    material: PAPER
+    item_model: minecraft:custom/nieuw_funko/funko_bmw
+    name: Funko Bmw
+  funko_mercedes:
+    material: PAPER
+    item_model: minecraft:custom/nieuw_funko/funko_mercedes
+    name: Funko Mercedes
+  funko_mini:
+    material: PAPER
+    item_model: minecraft:custom/nieuw_funko/funko_mini
+    name: Funko Mini
+  funko_renault:
+    material: PAPER
+    item_model: minecraft:custom/nieuw_funko/funko_renault
+    name: Funko Renault
+  funko_vw:
+    material: PAPER
+    item_model: minecraft:custom/nieuw_funko/funko_vw
+    name: Funko Vw
+  panda_funko:
+    material: PAPER
+    item_model: minecraft:custom/nieuw_funko/panda_funko
+    name: Panda Funko

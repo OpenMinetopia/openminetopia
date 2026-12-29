@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  orka_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/orka/boots
+    name: Orka Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:orka
+  orka_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/orka/chestplate
+    name: Orka Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:orka
+  orka_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/orka/helmet
+    name: Orka Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:orka
+  orka_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/orka/leggings
+    name: Orka Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:orka

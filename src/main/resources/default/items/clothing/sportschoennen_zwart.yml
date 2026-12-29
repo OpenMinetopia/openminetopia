@@ -1,0 +1,9 @@
+namespace: clothing
+items:
+  sportschoennen_zwart_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/sportschoennen_zwart/boots
+    name: Sportschoennen Zwart Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:sportschoennen_zwart

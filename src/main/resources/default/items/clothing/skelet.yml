@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  skelet_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/skelet/boots
+    name: Skelet Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:skelet
+  skelet_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/skelet/chestplate
+    name: Skelet Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:skelet
+  skelet_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/skelet/helmet
+    name: Skelet Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:skelet
+  skelet_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/skelet/leggings
+    name: Skelet Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:skelet

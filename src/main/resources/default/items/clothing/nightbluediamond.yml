@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  nightbluediamond_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/nightbluediamond/boots
+    name: Nightbluediamond Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:nightbluediamond
+  nightbluediamond_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/nightbluediamond/chestplate
+    name: Nightbluediamond Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:nightbluediamond
+  nightbluediamond_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/nightbluediamond/helmet
+    name: Nightbluediamond Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:nightbluediamond
+  nightbluediamond_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/nightbluediamond/leggings
+    name: Nightbluediamond Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:nightbluediamond

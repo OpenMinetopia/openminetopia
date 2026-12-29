@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  winnie_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/winnie/boots
+    name: Winnie Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:winnie
+  winnie_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/winnie/chestplate
+    name: Winnie Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:winnie
+  winnie_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/winnie/helmet
+    name: Winnie Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:winnie
+  winnie_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/winnie/leggings
+    name: Winnie Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:winnie

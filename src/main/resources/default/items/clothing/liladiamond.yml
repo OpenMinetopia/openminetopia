@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  liladiamond_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/liladiamond/boots
+    name: Liladiamond Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:liladiamond
+  liladiamond_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/liladiamond/chestplate
+    name: Liladiamond Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:liladiamond
+  liladiamond_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/liladiamond/helmet
+    name: Liladiamond Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:liladiamond
+  liladiamond_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/liladiamond/leggings
+    name: Liladiamond Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:liladiamond

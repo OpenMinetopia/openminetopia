@@ -1,0 +1,114 @@
+namespace: clothing
+items:
+  icon_leather_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/icon_leather/bear/boots
+    name: Icon Leather Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:leather
+  icon_leather_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/icon_leather/bear/chestplate
+    name: Icon Leather Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:leather
+  icon_leather_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/icon_leather/bear/helmet
+    name: Icon Leather Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:leather
+  icon_leather_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/icon_leather/bear/leggings
+    name: Icon Leather Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:leather
+  dog_icon_leather_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/icon_leather/dog/boots
+    name: Dog Icon Leather Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:dog_leather
+  dog_icon_leather_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/icon_leather/dog/chestplate
+    name: Dog Icon Leather Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:dog_leather
+  dog_icon_leather_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/icon_leather/dog/helmet
+    name: Dog Icon Leather Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:dog_leather
+  dog_icon_leather_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/icon_leather/dog/leggings
+    name: Dog Icon Leather Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:dog_leather
+  flamingo_icon_leather_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/icon_leather/flamingo/boots
+    name: Flamingo Icon Leather Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:flamingo_leather
+  flamingo_icon_leather_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/icon_leather/flamingo/chestplate
+    name: Flamingo Icon Leather Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:flamingo_leather
+  flamingo_icon_leather_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/icon_leather/flamingo/helmet
+    name: Flamingo Icon Leather Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:flamingo_leather
+  flamingo_icon_leather_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/icon_leather/flamingo/leggings
+    name: Flamingo Icon Leather Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:flamingo_leather
+  giraffe_icon_leather_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/icon_leather/giraffe/boots
+    name: Giraffe Icon Leather Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:giraffe_leather
+  giraffe_icon_leather_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/icon_leather/giraffe/chestplate
+    name: Giraffe Icon Leather Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:giraffe_leather
+  giraffe_icon_leather_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/icon_leather/giraffe/helmet
+    name: Giraffe Icon Leather Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:giraffe_leather
+  giraffe_icon_leather_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/icon_leather/giraffe/leggings
+    name: Giraffe Icon Leather Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:giraffe_leather

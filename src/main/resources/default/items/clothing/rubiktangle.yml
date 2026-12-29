@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  rubiktangle_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/rubiktangle/boots
+    name: Rubiktangle Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:rubiktangle
+  rubiktangle_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/rubiktangle/chestplate
+    name: Rubiktangle Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:rubiktangle
+  rubiktangle_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/rubiktangle/helmet
+    name: Rubiktangle Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:rubiktangle
+  rubiktangle_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/rubiktangle/leggings
+    name: Rubiktangle Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:rubiktangle

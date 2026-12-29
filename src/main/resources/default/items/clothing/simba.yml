@@ -21,3 +21,7 @@ items:
     equippable:
       slot: FEET
       asset_id: minecraft:simba
+  new_simba_head:
+    material: PAPER
+    item_model: minecraft:armor/simba/new_simba_head
+    name: New Simba Head

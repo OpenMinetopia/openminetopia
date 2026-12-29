@@ -1,0 +1,9 @@
+namespace: clothing
+items:
+  shirt_rheazor_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/shirt_rheazor/chestplate
+    name: Shirt Rheazor Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:shirt_rheazor

@@ -1,0 +1,310 @@
+namespace: clothing
+items:
+  battlefieldupgraded10_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/battlefieldupgraded10/bomber/boots
+    name: Battlefieldupgraded10 Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:bright_bomberupgraded10
+  battlefieldupgraded10_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/battlefieldupgraded10/bomber/chestplate
+    name: Battlefieldupgraded10 Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:bright_bomberupgraded10
+  battlefieldupgraded10_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/battlefieldupgraded10/bomber/helmet
+    name: Battlefieldupgraded10 Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:bright_bomberupgraded10
+  battlefieldupgraded10_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/battlefieldupgraded10/bomber/leggings
+    name: Battlefieldupgraded10 Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:bright_bomberupgraded10
+  dark_battlefieldupgraded10_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/battlefieldupgraded10/dark/boots
+    name: Dark Battlefieldupgraded10 Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:dark_armyupgraded10
+  dark_battlefieldupgraded10_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/battlefieldupgraded10/dark/chestplate
+    name: Dark Battlefieldupgraded10 Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:dark_armyupgraded10
+  dark_battlefieldupgraded10_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/battlefieldupgraded10/dark/helmet
+    name: Dark Battlefieldupgraded10 Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:dark_armyupgraded10
+  dark_battlefieldupgraded10_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/battlefieldupgraded10/dark/leggings
+    name: Dark Battlefieldupgraded10 Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:dark_armyupgraded10
+  leaves_battlefieldupgraded10_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/battlefieldupgraded10/leaves/boots
+    name: Leaves Battlefieldupgraded10 Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:leavesupgraded10
+  leaves_battlefieldupgraded10_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/battlefieldupgraded10/leaves/chestplate
+    name: Leaves Battlefieldupgraded10 Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:leavesupgraded10
+  leaves_battlefieldupgraded10_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/battlefieldupgraded10/leaves/helmet
+    name: Leaves Battlefieldupgraded10 Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:leavesupgraded10
+  leaves_battlefieldupgraded10_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/battlefieldupgraded10/leaves/leggings
+    name: Leaves Battlefieldupgraded10 Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:leavesupgraded10
+  marine_battlefieldupgraded10_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/battlefieldupgraded10/marine/boots
+    name: Marine Battlefieldupgraded10 Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:marine_armyupgraded10
+  marine_battlefieldupgraded10_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/battlefieldupgraded10/marine/chestplate
+    name: Marine Battlefieldupgraded10 Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:marine_armyupgraded10
+  marine_battlefieldupgraded10_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/battlefieldupgraded10/marine/helmet
+    name: Marine Battlefieldupgraded10 Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:marine_armyupgraded10
+  marine_battlefieldupgraded10_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/battlefieldupgraded10/marine/leggings
+    name: Marine Battlefieldupgraded10 Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:marine_armyupgraded10
+  oak_battlefieldupgraded10_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/battlefieldupgraded10/oak/boots
+    name: Oak Battlefieldupgraded10 Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:ghillie_oakupgraded10
+  oak_battlefieldupgraded10_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/battlefieldupgraded10/oak/chestplate
+    name: Oak Battlefieldupgraded10 Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:ghillie_oakupgraded10
+  oak_battlefieldupgraded10_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/battlefieldupgraded10/oak/helmet
+    name: Oak Battlefieldupgraded10 Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:ghillie_oakupgraded10
+  oak_battlefieldupgraded10_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/battlefieldupgraded10/oak/leggings
+    name: Oak Battlefieldupgraded10 Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:ghillie_oakupgraded10
+  sand_battlefieldupgraded10_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/battlefieldupgraded10/sand/boots
+    name: Sand Battlefieldupgraded10 Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:sand_armyupgraded10
+  sand_battlefieldupgraded10_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/battlefieldupgraded10/sand/chestplate
+    name: Sand Battlefieldupgraded10 Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:sand_armyupgraded10
+  sand_battlefieldupgraded10_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/battlefieldupgraded10/sand/helmet
+    name: Sand Battlefieldupgraded10 Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:sand_armyupgraded10
+  sand_battlefieldupgraded10_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/battlefieldupgraded10/sand/leggings
+    name: Sand Battlefieldupgraded10 Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:sand_armyupgraded10
+  snow_battlefieldupgraded10_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/battlefieldupgraded10/snow/boots
+    name: Snow Battlefieldupgraded10 Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:snow_upgraded10
+  snow_battlefieldupgraded10_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/battlefieldupgraded10/snow/chestplate
+    name: Snow Battlefieldupgraded10 Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:snow_upgraded10
+  snow_battlefieldupgraded10_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/battlefieldupgraded10/snow/helmet
+    name: Snow Battlefieldupgraded10 Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:snow_upgraded10
+  snow_battlefieldupgraded10_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/battlefieldupgraded10/snow/leggings
+    name: Snow Battlefieldupgraded10 Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:snow_upgraded10
+  spruce_battlefieldupgraded10_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/battlefieldupgraded10/spruce/boots
+    name: Spruce Battlefieldupgraded10 Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:ghillie_spruceupgraded10
+  spruce_battlefieldupgraded10_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/battlefieldupgraded10/spruce/chestplate
+    name: Spruce Battlefieldupgraded10 Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:ghillie_spruceupgraded10
+  spruce_battlefieldupgraded10_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/battlefieldupgraded10/spruce/helmet
+    name: Spruce Battlefieldupgraded10 Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:ghillie_spruceupgraded10
+  spruce_battlefieldupgraded10_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/battlefieldupgraded10/spruce/leggings
+    name: Spruce Battlefieldupgraded10 Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:ghillie_spruceupgraded10
+  stone_battlefieldupgraded10_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/battlefieldupgraded10/stone/boots
+    name: Stone Battlefieldupgraded10 Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:stoneupgraded10
+  stone_battlefieldupgraded10_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/battlefieldupgraded10/stone/chestplate
+    name: Stone Battlefieldupgraded10 Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:stoneupgraded10
+  stone_battlefieldupgraded10_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/battlefieldupgraded10/stone/helmet
+    name: Stone Battlefieldupgraded10 Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:stoneupgraded10
+  stone_battlefieldupgraded10_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/battlefieldupgraded10/stone/leggings
+    name: Stone Battlefieldupgraded10 Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:stoneupgraded10
+  tomatoman_battlefieldupgraded10_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/battlefieldupgraded10/tomatoman/boots
+    name: Tomatoman Battlefieldupgraded10 Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:tomatomanupgraded10
+  tomatoman_battlefieldupgraded10_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/battlefieldupgraded10/tomatoman/chestplate
+    name: Tomatoman Battlefieldupgraded10 Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:tomatomanupgraded10
+  tomatoman_battlefieldupgraded10_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/battlefieldupgraded10/tomatoman/helmet
+    name: Tomatoman Battlefieldupgraded10 Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:tomatomanupgraded10
+  tomatoman_battlefieldupgraded10_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/battlefieldupgraded10/tomatoman/leggings
+    name: Tomatoman Battlefieldupgraded10 Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:tomatomanupgraded10
+  yoshi_battlefieldupgraded10_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/battlefieldupgraded10/yoshi/boots
+    name: Yoshi Battlefieldupgraded10 Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:yoshiupgraded10
+  yoshi_battlefieldupgraded10_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/battlefieldupgraded10/yoshi/chestplate
+    name: Yoshi Battlefieldupgraded10 Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:yoshiupgraded10
+  yoshi_battlefieldupgraded10_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/battlefieldupgraded10/yoshi/helmet
+    name: Yoshi Battlefieldupgraded10 Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:yoshiupgraded10
+  yoshi_battlefieldupgraded10_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/battlefieldupgraded10/yoshi/leggings
+    name: Yoshi Battlefieldupgraded10 Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:yoshiupgraded10

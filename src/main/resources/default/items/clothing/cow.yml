@@ -1,0 +1,55 @@
+namespace: clothing
+items:
+  cow_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/cow/boots
+    name: Cow Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:cow
+  cow_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/cow/chestplate
+    name: Cow Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:cow
+  cow_boots_2:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/cow/cow_boots
+    name: Cow Boots 2
+    equippable:
+      slot: FEET
+      asset_id: minecraft:cow_cow
+  cow_chestplate_2:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/cow/cow_chestplate
+    name: Cow Chestplate 2
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:cow_cow
+  cow_head3d:
+    material: PAPER
+    item_model: minecraft:armor/cow/cow_head3d
+    name: Cow Head3d
+  cow_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/cow/cow_leggings
+    name: Cow Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:cow_cow
+  cow_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/cow/helmet
+    name: Cow Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:cow_cow
+  cow_leggings_2:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/cow/leggings
+    name: Cow Leggings 2
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:cow

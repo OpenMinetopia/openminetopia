@@ -28,3 +28,31 @@ items:
     equippable:
       slot: FEET
       asset_id: minecraft:pieter
+  pieter_goud_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/pieter/pieter_goud_boots
+    name: Pieter Goud Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:pieter
+  pieter_goud_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/pieter/pieter_goud_chestplate
+    name: Pieter Goud Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:pieter
+  pieter_goud_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/pieter/pieter_goud_helmet
+    name: Pieter Goud Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:pieter
+  pieter_leggings_2:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/pieter/pieter_leggings
+    name: Pieter Leggings 2
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:pieter_pieter

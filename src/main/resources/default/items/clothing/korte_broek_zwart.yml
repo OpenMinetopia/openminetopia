@@ -1,0 +1,9 @@
+namespace: clothing
+items:
+  korte_broek_zwart_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/korte_broek_zwart/leggings
+    name: Korte Broek Zwart Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:korte_broek_zwart

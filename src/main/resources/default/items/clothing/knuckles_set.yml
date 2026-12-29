@@ -1,0 +1,27 @@
+namespace: clothing
+items:
+  knuckles_set_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/knuckles_set/boots
+    name: Knuckles Set Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:knuckles_set
+  knuckles_set_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/knuckles_set/chestplate
+    name: Knuckles Set Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:knuckles_set
+  knuckles_head:
+    material: PAPER
+    item_model: minecraft:armor/knuckles_set/knuckles_head
+    name: Knuckles Head
+  knuckles_set_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/knuckles_set/leggings
+    name: Knuckles Set Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:knuckles_set

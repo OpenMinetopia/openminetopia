@@ -1,0 +1,20 @@
+namespace: clothing
+items:
+  tails_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/tails/chestplate
+    name: Tails Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:tales
+  tails_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/tails/leggings
+    name: Tails Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:tales
+  tails_head:
+    material: PAPER
+    item_model: minecraft:armor/tails/tails_head
+    name: Tails Head

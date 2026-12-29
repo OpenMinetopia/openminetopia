@@ -1,0 +1,23 @@
+namespace: clothing
+items:
+  officer_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/officer/chestplate
+    name: Officer Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:officer
+  officer_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/officer/helmet
+    name: Officer Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:officer
+  officer_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/officer/leggings
+    name: Officer Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:officer

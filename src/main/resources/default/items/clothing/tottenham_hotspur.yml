@@ -1,0 +1,23 @@
+namespace: clothing
+items:
+  tottenham_hotspur_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/tottenham_hotspur/boots
+    name: Tottenham Hotspur Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:tottenham_hotspur
+  tottenham_hotspur_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/tottenham_hotspur/chestplate
+    name: Tottenham Hotspur Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:tottenham_hotspur
+  tottenham_hotspur_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/tottenham_hotspur/leggings
+    name: Tottenham Hotspur Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:tottenham_hotspur

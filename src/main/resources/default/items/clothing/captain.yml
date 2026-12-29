@@ -1,0 +1,86 @@
+namespace: clothing
+items:
+  captain_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/captain/dark/boots
+    name: Captain Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:dark_captain
+  captain_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/captain/dark/chestplate
+    name: Captain Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:dark_captain
+  captain_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/captain/dark/helmet
+    name: Captain Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:dark_captain
+  captain_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/captain/dark/leggings
+    name: Captain Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:dark_captain
+  regular_captain_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/captain/regular/boots
+    name: Regular Captain Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:regular_captain
+  regular_captain_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/captain/regular/chestplate
+    name: Regular Captain Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:regular_captain
+  regular_captain_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/captain/regular/helmet
+    name: Regular Captain Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:regular_captain
+  regular_captain_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/captain/regular/leggings
+    name: Regular Captain Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:regular_captain
+  snow_captain_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/captain/snow/boots
+    name: Snow Captain Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:snow_captain
+  snow_captain_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/captain/snow/chestplate
+    name: Snow Captain Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:snow_captain
+  snow_captain_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/captain/snow/helmet
+    name: Snow Captain Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:snow_captain
+  snow_captain_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/captain/snow/leggings
+    name: Snow Captain Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:snow_captain

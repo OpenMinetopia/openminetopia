@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  prettypink_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/prettypink/boots
+    name: Prettypink Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:prettypink
+  prettypink_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/prettypink/chestplate
+    name: Prettypink Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:prettypink
+  prettypink_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/prettypink/helmet
+    name: Prettypink Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:prettypink
+  prettypink_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/prettypink/leggings
+    name: Prettypink Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:prettypink

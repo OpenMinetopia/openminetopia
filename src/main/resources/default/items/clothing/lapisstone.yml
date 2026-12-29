@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  lapisstone_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/lapisstone/boots
+    name: Lapisstone Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:lapisstone
+  lapisstone_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/lapisstone/chestplate
+    name: Lapisstone Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:lapisstone
+  lapisstone_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/lapisstone/helmet
+    name: Lapisstone Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:lapisstone
+  lapisstone_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/lapisstone/leggings
+    name: Lapisstone Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:lapisstone

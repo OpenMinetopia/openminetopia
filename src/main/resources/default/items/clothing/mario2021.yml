@@ -1,0 +1,135 @@
+namespace: clothing
+items:
+  mario2021_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/mario2021/luigi/boots
+    name: Mario2021 Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:luigi
+  mario2021_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/mario2021/luigi/chestplate
+    name: Mario2021 Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:luigi
+  mario2021_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/mario2021/luigi/helmet
+    name: Mario2021 Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:luigi
+  mario2021_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/mario2021/luigi/leggings
+    name: Mario2021 Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:luigi
+  mario2021_boots_2:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/mario2021/mario/boots
+    name: Mario2021 Boots 2
+    equippable:
+      slot: FEET
+      asset_id: minecraft:mario2021
+  mario2021_chestplate_2:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/mario2021/mario/chestplate
+    name: Mario2021 Chestplate 2
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:mario2021
+  mario2021_helmet_2:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/mario2021/mario/helmet
+    name: Mario2021 Helmet 2
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:mario2021
+  mario2021_leggings_2:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/mario2021/mario/leggings
+    name: Mario2021 Leggings 2
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:mario2021
+  mario_flowershirt_mario2021_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/mario2021/mario_flowershirt/chestplate
+    name: Mario Flowershirt Mario2021 Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:flower_shirt
+  peach_mario2021_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/mario2021/peach/boots
+    name: Peach Mario2021 Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:peach
+  peach_mario2021_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/mario2021/peach/chestplate
+    name: Peach Mario2021 Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:peach
+  peach_mario2021_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/mario2021/peach/leggings
+    name: Peach Mario2021 Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:peach
+  toad_blauw_mario2021_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/mario2021/toad/toad_blauw/boots
+    name: Toad Blauw Mario2021 Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:toad
+  toad_blauw_mario2021_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/mario2021/toad/toad_blauw/chestplate
+    name: Toad Blauw Mario2021 Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:toad
+  toad_blauw_mario2021_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/mario2021/toad/toad_blauw/leggings
+    name: Toad Blauw Mario2021 Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:toad
+  toad_geel_mario2021_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/mario2021/toad/toad_geel/chestplate
+    name: Toad Geel Mario2021 Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:toad_geel
+  toad_groen_mario2021_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/mario2021/toad/toad_groen/chestplate
+    name: Toad Groen Mario2021 Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:toad_groen
+  toad_rood_mario2021_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/mario2021/toad/toad_rood/chestplate
+    name: Toad Rood Mario2021 Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:toad_rood
+  toad_roze_mario2021_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/mario2021/toad/toad_roze/chestplate
+    name: Toad Roze Mario2021 Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:toad_roze

@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  radioactive_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/radioactive/boots
+    name: Radioactive Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:radioactive
+  radioactive_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/radioactive/chestplate
+    name: Radioactive Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:radioactive
+  radioactive_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/radioactive/helmet
+    name: Radioactive Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:radioactive
+  radioactive_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/radioactive/leggings
+    name: Radioactive Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:radioactive

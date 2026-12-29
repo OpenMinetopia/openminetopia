@@ -28,3 +28,10 @@ items:
     equippable:
       slot: FEET
       asset_id: minecraft:thor
+  thor_helmet_2:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/thor/thor_helmet
+    name: Thor Helmet 2
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:thor

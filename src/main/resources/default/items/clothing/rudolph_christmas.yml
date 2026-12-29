@@ -6,4 +6,11 @@ items:
     name: Rudolph Christmas Chestplate
     equippable:
       slot: CHEST
-      asset_id: minecraft:rudolph_christmas
+      asset_id: minecraft:rudolph_christmas_black_chestplate
+  rudolph_christmas_red_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/rudolph_christmas/rudolph_christmas_red_chestplate
+    name: Rudolph Christmas Red Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:rudolph_christmas_red_chestplate

@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  rgb_armor_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/rgb_armor/boots
+    name: Rgb Armor Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:rgb
+  rgb_armor_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/rgb_armor/chestplate
+    name: Rgb Armor Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:rgb
+  rgb_armor_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/rgb_armor/helmet
+    name: Rgb Armor Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:rgb
+  rgb_armor_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/rgb_armor/leggings
+    name: Rgb Armor Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:rgb

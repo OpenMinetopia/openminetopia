@@ -1,0 +1,9 @@
+namespace: clothing
+items:
+  sportschoennen_oranje_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/sportschoennen_oranje/boots
+    name: Sportschoennen Oranje Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:sportschoennen_oranje

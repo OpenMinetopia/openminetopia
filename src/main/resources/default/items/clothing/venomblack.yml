@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  venomblack_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/venomblack/boots
+    name: Venomblack Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:venomblack
+  venomblack_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/venomblack/chestplate
+    name: Venomblack Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:venomblack
+  venomblack_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/venomblack/helmet
+    name: Venomblack Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:venomblack
+  venomblack_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/venomblack/leggings
+    name: Venomblack Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:venomblack

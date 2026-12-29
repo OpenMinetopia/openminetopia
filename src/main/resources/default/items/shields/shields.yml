@@ -72,3 +72,47 @@ items:
     material: PAPER
     item_model: minecraft:custom/shields/shield_disney/front_vieuw_big_hero_6
     name: Front Vieuw Big Hero 6
+  absorbing_shield:
+    material: SHIELD
+    item_model: minecraft:custom/shields/absorbing_shield
+    name: Absorbing Shield
+  barrel_shield:
+    material: SHIELD
+    item_model: minecraft:custom/shields/barrel_shield
+    name: Barrel Shield
+  crusader:
+    material: SHIELD
+    item_model: minecraft:custom/shields/crusader
+    name: Crusader
+  dwarven:
+    material: SHIELD
+    item_model: minecraft:custom/shields/dwarven
+    name: Dwarven
+  ed_edd_and_eddy_plank_2:
+    material: SHIELD
+    item_model: minecraft:custom/shields/ed_edd_and_eddy_plank_2
+    name: Ed Edd And Eddy Plank 2
+  evil_spirit:
+    material: SHIELD
+    item_model: minecraft:custom/shields/evil_spirit
+    name: Evil Spirit
+  log:
+    material: SHIELD
+    item_model: minecraft:custom/shields/log
+    name: Log
+  octopus:
+    material: SHIELD
+    item_model: minecraft:custom/shields/octopus
+    name: Octopus
+  plank_shield:
+    material: SHIELD
+    item_model: minecraft:custom/shields/plank_shield
+    name: Plank Shield
+  ram:
+    material: SHIELD
+    item_model: minecraft:custom/shields/ram
+    name: Ram
+  riot_shield:
+    material: SHIELD
+    item_model: minecraft:custom/shields/riot_shield
+    name: Riot Shield

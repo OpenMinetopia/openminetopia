@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  purplestone_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/purplestone/boots
+    name: Purplestone Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:purplestone
+  purplestone_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/purplestone/chestplate
+    name: Purplestone Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:purplestone
+  purplestone_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/purplestone/helmet
+    name: Purplestone Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:purplestone
+  purplestone_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/purplestone/leggings
+    name: Purplestone Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:purplestone

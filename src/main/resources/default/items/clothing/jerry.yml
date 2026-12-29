@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  jerry_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/jerry/boots
+    name: Jerry Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:jerry
+  jerry_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/jerry/chestplate
+    name: Jerry Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:jerry
+  jerry_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/jerry/helmet
+    name: Jerry Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:jerry
+  jerry_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/jerry/leggings
+    name: Jerry Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:jerry

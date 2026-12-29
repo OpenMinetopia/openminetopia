@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  truepinkdiamond_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/truepinkdiamond/boots
+    name: Truepinkdiamond Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:truepinkdiamond
+  truepinkdiamond_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/truepinkdiamond/chestplate
+    name: Truepinkdiamond Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:truepinkdiamond
+  truepinkdiamond_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/truepinkdiamond/helmet
+    name: Truepinkdiamond Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:truepinkdiamond
+  truepinkdiamond_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/truepinkdiamond/leggings
+    name: Truepinkdiamond Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:truepinkdiamond

@@ -28,3 +28,31 @@ items:
     equippable:
       slot: FEET
       asset_id: minecraft:wolverine
+  wolverine_boots_2:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/wolverine/wolverine_boots
+    name: Wolverine Boots 2
+    equippable:
+      slot: FEET
+      asset_id: minecraft:wolverine_wolverine
+  wolverine_chestplate_2:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/wolverine/wolverine_chestplate
+    name: Wolverine Chestplate 2
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:wolverine_wolverine
+  wolverine_helmet_2:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/wolverine/wolverine_helmet
+    name: Wolverine Helmet 2
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:wolverine_wolverine
+  wolverine_leggings_2:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/wolverine/wolverine_leggings
+    name: Wolverine Leggings 2
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:wolverine_wolverine

@@ -1,0 +1,9 @@
+namespace: clothing
+items:
+  minetopia_shirt_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/minetopia_shirt/chestplate
+    name: Minetopia Shirt Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:shirt_minetopia

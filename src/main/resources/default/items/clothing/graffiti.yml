@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  graffiti_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/graffiti/boots
+    name: Graffiti Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:graffiti
+  graffiti_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/graffiti/chestplate
+    name: Graffiti Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:graffiti
+  graffiti_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/graffiti/helmet
+    name: Graffiti Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:graffiti
+  graffiti_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/graffiti/leggings
+    name: Graffiti Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:graffiti

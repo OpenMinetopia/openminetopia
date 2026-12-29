@@ -1,0 +1,30 @@
+namespace: kvk
+items:
+  kvkpas_blauw:
+    material: PAPER
+    item_model: minecraft:custom/kvk/kvkpas_blauw
+    name: Kvkpas Blauw
+  kvkpas_geel:
+    material: PAPER
+    item_model: minecraft:custom/kvk/kvkpas_geel
+    name: Kvkpas Geel
+  kvkpas_groen:
+    material: PAPER
+    item_model: minecraft:custom/kvk/kvkpas_groen
+    name: Kvkpas Groen
+  kvkpas_paars:
+    material: PAPER
+    item_model: minecraft:custom/kvk/kvkpas_paars
+    name: Kvkpas Paars
+  kvkpas_rood:
+    material: PAPER
+    item_model: minecraft:custom/kvk/kvkpas_rood
+    name: Kvkpas Rood
+  kvkpas_roze:
+    material: PAPER
+    item_model: minecraft:custom/kvk/kvkpas_roze
+    name: Kvkpas Roze
+  kvkpas_zwart:
+    material: PAPER
+    item_model: minecraft:custom/kvk/kvkpas_zwart
+    name: Kvkpas Zwart

@@ -21,3 +21,25 @@ items:
     equippable:
       slot: FEET
       asset_id: minecraft:bumba
+  bumba_head:
+    material: PAPER
+    item_model: minecraft:armor/bumba/bumba_head
+    name: Bumba Head
+  bumbabalee_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/bumba/bumbabalee_chestplate
+    name: Bumbabalee Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:bumbabalee
+  bumbabalee_head:
+    material: PAPER
+    item_model: minecraft:armor/bumba/bumbabalee_head
+    name: Bumbabalee Head
+  bumbabalee_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/bumba/bumbabalee_leggings
+    name: Bumbabalee Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:bumbabalee

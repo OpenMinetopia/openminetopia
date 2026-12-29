@@ -1,0 +1,58 @@
+namespace: clothing
+items:
+  kwik_kwek_en_kwak_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/kwik_kwek_en_kwak/kwak/boots
+    name: Kwik Kwek En Kwak Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:kwak
+  kwik_kwek_en_kwak_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/kwik_kwek_en_kwak/kwak/chestplate
+    name: Kwik Kwek En Kwak Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:kwak
+  kwik_kwek_en_kwak_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/kwik_kwek_en_kwak/kwak/helmet
+    name: Kwik Kwek En Kwak Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:kwak
+  kwik_kwek_en_kwak_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/kwik_kwek_en_kwak/kwak/leggings
+    name: Kwik Kwek En Kwak Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:kwak
+  kwek_kwik_kwek_en_kwak_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/kwik_kwek_en_kwak/kwek/chestplate
+    name: Kwek Kwik Kwek En Kwak Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:kwek
+  kwek_kwik_kwek_en_kwak_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/kwik_kwek_en_kwak/kwek/helmet
+    name: Kwek Kwik Kwek En Kwak Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:kwek
+  kwik_kwek_en_kwak_chestplate_2:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/kwik_kwek_en_kwak/kwik/chestplate
+    name: Kwik Kwek En Kwak Chestplate 2
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:kwik
+  kwik_kwek_en_kwak_helmet_2:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/kwik_kwek_en_kwak/kwik/helmet
+    name: Kwik Kwek En Kwak Helmet 2
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:kwik

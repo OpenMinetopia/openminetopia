@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  pink_cosmic_glitter_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/pink_cosmic_glitter/boots
+    name: Pink Cosmic Glitter Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:pink_cosmic_glitter
+  pink_cosmic_glitter_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/pink_cosmic_glitter/chestplate
+    name: Pink Cosmic Glitter Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:pink_cosmic_glitter
+  pink_cosmic_glitter_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/pink_cosmic_glitter/helmet
+    name: Pink Cosmic Glitter Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:pink_cosmic_glitter
+  pink_cosmic_glitter_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/pink_cosmic_glitter/leggings
+    name: Pink Cosmic Glitter Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:pink_cosmic_glitter

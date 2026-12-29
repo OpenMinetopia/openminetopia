@@ -1,0 +1,68 @@
+namespace: clothing
+items:
+  bij_head:
+    material: PAPER
+    item_model: minecraft:armor/helmet/bij_head/bij_head
+    name: Bij Head
+  angel_armor_helmet:
+    material: PAPER
+    item_model: minecraft:armor/helmet/crown_set/angel_armor_helmet
+    name: Angel Armor Helmet
+    equippable:
+      slot: HEAD
+  crown_1:
+    material: PAPER
+    item_model: minecraft:armor/helmet/crown_set/crown_1
+    name: Crown 1
+  crown_2:
+    material: PAPER
+    item_model: minecraft:armor/helmet/crown_set/crown_2
+    name: Crown 2
+  crown_3:
+    material: PAPER
+    item_model: minecraft:armor/helmet/crown_set/crown_3
+    name: Crown 3
+  crown_4:
+    material: PAPER
+    item_model: minecraft:armor/helmet/crown_set/crown_4
+    name: Crown 4
+  crown_5:
+    material: PAPER
+    item_model: minecraft:armor/helmet/crown_set/crown_5
+    name: Crown 5
+  kingcap:
+    material: PAPER
+    item_model: minecraft:armor/helmet/crown_set/kingcap
+    name: Kingcap
+  kingcrown:
+    material: PAPER
+    item_model: minecraft:armor/helmet/crown_set/kingcrown
+    name: Kingcrown
+  paaseend_head:
+    material: PAPER
+    item_model: minecraft:armor/helmet/easter_head/paaseend_head
+    name: Paaseend Head
+  paashaas_head:
+    material: PAPER
+    item_model: minecraft:armor/helmet/easter_head/paashaas_head
+    name: Paashaas Head
+  paaskip_head:
+    material: PAPER
+    item_model: minecraft:armor/helmet/easter_head/paaskip_head
+    name: Paaskip Head
+  buckethat_frog:
+    material: PAPER
+    item_model: minecraft:armor/helmet/frog_head/buckethat_frog
+    name: Buckethat Frog
+  konijnentanden:
+    material: PAPER
+    item_model: minecraft:armor/helmet/konijnen_tanden/konijnentanden
+    name: Konijnentanden
+  paas_oren:
+    material: PAPER
+    item_model: minecraft:armor/helmet/paas_oren/paas_oren
+    name: Paas Oren
+  helmet_paashaas_head:
+    material: PAPER
+    item_model: minecraft:armor/helmet/paashaas_head/paashaas_head
+    name: Helmet Paashaas Head

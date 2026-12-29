@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  stormtrooperwhite_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/stormtrooperwhite/boots
+    name: Stormtrooperwhite Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:stormtrooperwhite
+  stormtrooperwhite_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/stormtrooperwhite/chestplate
+    name: Stormtrooperwhite Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:stormtrooperwhite
+  stormtrooperwhite_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/stormtrooperwhite/helmet
+    name: Stormtrooperwhite Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:stormtrooperwhite
+  stormtrooperwhite_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/stormtrooperwhite/leggings
+    name: Stormtrooperwhite Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:stormtrooperwhite

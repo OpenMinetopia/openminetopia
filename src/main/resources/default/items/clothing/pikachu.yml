@@ -1,0 +1,27 @@
+namespace: clothing
+items:
+  pikachu_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/pikachu/boots
+    name: Pikachu Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:pikachu
+  pikachu_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/pikachu/chestplate
+    name: Pikachu Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:pikachu
+  pikachu_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/pikachu/leggings
+    name: Pikachu Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:pikachu
+  pikachu_head3d:
+    material: PAPER
+    item_model: minecraft:armor/pikachu/pikachu_head3d
+    name: Pikachu Head3d

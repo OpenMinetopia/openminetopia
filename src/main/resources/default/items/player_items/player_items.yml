@@ -36,3 +36,7 @@ items:
     material: PAPER
     item_model: minecraft:custom/player_items/het_is_thijmen/het_is_thijmen_vlag
     name: Het Is Thijmen Vlag
+  happyviv_denker:
+    material: PAPER
+    item_model: minecraft:custom/player_items/hapypyviv/happyviv_denker
+    name: Happyviv Denker

@@ -1,0 +1,23 @@
+namespace: clothing
+items:
+  redbullwhite_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/redbullwhite/boots
+    name: Redbullwhite Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:redbullwhite
+  redbullwhite_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/redbullwhite/chestplate
+    name: Redbullwhite Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:redbullwhite
+  redbullwhite_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/redbullwhite/leggings
+    name: Redbullwhite Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:redbullwhite

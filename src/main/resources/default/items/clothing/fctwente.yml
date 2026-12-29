@@ -1,0 +1,23 @@
+namespace: clothing
+items:
+  fctwente_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/fctwente/boots
+    name: Fctwente Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:fctwente
+  fctwente_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/fctwente/chestplate
+    name: Fctwente Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:fctwente
+  fctwente_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/fctwente/leggings
+    name: Fctwente Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:fctwente

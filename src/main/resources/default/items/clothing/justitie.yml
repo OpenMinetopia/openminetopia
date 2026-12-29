@@ -1,0 +1,149 @@
+namespace: clothing
+items:
+  justitie_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/justitie/agent/boots
+    name: Justitie Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:agent
+  justitie_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/justitie/agent/chestplate
+    name: Justitie Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:agent
+  justitie_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/justitie/agent/helmet
+    name: Justitie Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:agent
+  justitie_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/justitie/agent/leggings
+    name: Justitie Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:agent
+  guard_justitie_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/justitie/guard/boots
+    name: Guard Justitie Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:guard
+  guard_justitie_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/justitie/guard/chestplate
+    name: Guard Justitie Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:guard
+  guard_justitie_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/justitie/guard/helmet
+    name: Guard Justitie Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:guard
+  guard_justitie_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/justitie/guard/leggings
+    name: Guard Justitie Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:guard
+  korpschef_justitie_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/justitie/korpschef/boots
+    name: Korpschef Justitie Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:korpschef
+  korpschef_justitie_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/justitie/korpschef/chestplate
+    name: Korpschef Justitie Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:korpschef
+  korpschef_justitie_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/justitie/korpschef/helmet
+    name: Korpschef Justitie Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:korpschef
+  korpschef_justitie_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/justitie/korpschef/leggings
+    name: Korpschef Justitie Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:korpschef
+  motor_agent_justitie_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/justitie/motor_agent/boots
+    name: Motor Agent Justitie Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:motor_agent
+  motor_agent_justitie_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/justitie/motor_agent/chestplate
+    name: Motor Agent Justitie Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:motor_agent
+  motor_agent_justitie_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/justitie/motor_agent/leggings
+    name: Motor Agent Justitie Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:motor_agent
+  rechter_justitie_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/justitie/rechter/boots
+    name: Rechter Justitie Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:rechter
+  rechter_justitie_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/justitie/rechter/chestplate
+    name: Rechter Justitie Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:rechter
+  rechter_justitie_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/justitie/rechter/leggings
+    name: Rechter Justitie Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:rechter
+  riot_guard_justitie_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/justitie/riot_guard/chestplate
+    name: Riot Guard Justitie Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:riot_guard
+  riot_guard_justitie_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/justitie/riot_guard/helmet
+    name: Riot Guard Justitie Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:riot_guard
+  riot_guard_justitie_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/justitie/riot_guard/leggings
+    name: Riot Guard Justitie Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:riot_guard

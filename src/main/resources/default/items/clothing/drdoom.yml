@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  drdoom_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/drdoom/boots
+    name: Drdoom Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:drdoom
+  drdoom_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/drdoom/chestplate
+    name: Drdoom Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:drdoom
+  drdoom_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/drdoom/helmet
+    name: Drdoom Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:drdoom
+  drdoom_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/drdoom/leggings
+    name: Drdoom Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:drdoom

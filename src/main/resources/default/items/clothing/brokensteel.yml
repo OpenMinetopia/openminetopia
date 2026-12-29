@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  brokensteel_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/brokensteel/boots
+    name: Brokensteel Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:brokensteel
+  brokensteel_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/brokensteel/chestplate
+    name: Brokensteel Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:brokensteel
+  brokensteel_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/brokensteel/helmet
+    name: Brokensteel Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:brokensteel
+  brokensteel_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/brokensteel/leggings
+    name: Brokensteel Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:brokensteel

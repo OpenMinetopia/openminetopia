@@ -21,3 +21,7 @@ items:
     equippable:
       slot: FEET
       asset_id: minecraft:pluto
+  pluto_head:
+    material: PAPER
+    item_model: minecraft:armor/pluto/pluto_head
+    name: Pluto Head

@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  ice_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/ice/boots
+    name: Ice Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:ice
+  ice_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/ice/chestplate
+    name: Ice Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:ice
+  ice_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/ice/helmet
+    name: Ice Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:ice
+  ice_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/ice/leggings
+    name: Ice Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:ice

@@ -1,0 +1,9 @@
+namespace: clothing
+items:
+  arsenal_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/arsenal/chestplate
+    name: Arsenal Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:arsenal

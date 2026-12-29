@@ -21,3 +21,7 @@ items:
     equippable:
       slot: FEET
       asset_id: minecraft:mickeymouse
+  mickeymouse_mickey_head:
+    material: PAPER
+    item_model: minecraft:armor/mickeymouse/mickey_head
+    name: Mickeymouse Mickey Head

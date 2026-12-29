@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  applereddiamond_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/applereddiamond/boots
+    name: Applereddiamond Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:applereddiamond
+  applereddiamond_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/applereddiamond/chestplate
+    name: Applereddiamond Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:applereddiamond
+  applereddiamond_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/applereddiamond/helmet
+    name: Applereddiamond Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:applereddiamond
+  applereddiamond_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/applereddiamond/leggings
+    name: Applereddiamond Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:applereddiamond

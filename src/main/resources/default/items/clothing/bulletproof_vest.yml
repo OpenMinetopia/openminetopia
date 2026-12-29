@@ -1,0 +1,6 @@
+namespace: clothing
+items:
+  buletproof_vest:
+    material: PAPER
+    item_model: minecraft:armor/bulletproof_vest/buletproof_vest
+    name: Buletproof Vest

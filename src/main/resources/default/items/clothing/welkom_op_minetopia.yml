@@ -1,0 +1,16 @@
+namespace: clothing
+items:
+  welkom_op_minetopia_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/welkom_op_minetopia/chestplate
+    name: Welkom Op Minetopia Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:shirt_black_welkom_op_minetopia
+  shirt_white_welkom_op_minetopia:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/welkom_op_minetopia/shirt_white_welkom_op_minetopia
+    name: Shirt White Welkom Op Minetopia
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:welkom_op_minetopia

@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  soulsand_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/soulsand/boots
+    name: Soulsand Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:soulsand
+  soulsand_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/soulsand/chestplate
+    name: Soulsand Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:soulsand
+  soulsand_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/soulsand/helmet
+    name: Soulsand Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:soulsand
+  soulsand_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/soulsand/leggings
+    name: Soulsand Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:soulsand

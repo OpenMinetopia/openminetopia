@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  doctorstrange_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/doctorstrange/boots
+    name: Doctorstrange Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:doctorstrange
+  doctorstrange_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/doctorstrange/chestplate
+    name: Doctorstrange Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:doctorstrange
+  doctorstrange_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/doctorstrange/helmet
+    name: Doctorstrange Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:doctorstrange
+  doctorstrange_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/doctorstrange/leggings
+    name: Doctorstrange Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:doctorstrange

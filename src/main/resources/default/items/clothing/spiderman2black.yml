@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  spiderman2black_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/spiderman2black/boots
+    name: Spiderman2black Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:spiderman2black
+  spiderman2black_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/spiderman2black/chestplate
+    name: Spiderman2black Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:spiderman2black
+  spiderman2black_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/spiderman2black/helmet
+    name: Spiderman2black Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:spiderman2black
+  spiderman2black_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/spiderman2black/leggings
+    name: Spiderman2black Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:spiderman2black

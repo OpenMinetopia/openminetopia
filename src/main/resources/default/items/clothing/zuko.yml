@@ -1,0 +1,23 @@
+namespace: clothing
+items:
+  zuko_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/zuko/boots
+    name: Zuko Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:zuko
+  zuko_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/zuko/chestplate
+    name: Zuko Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:zuko
+  zuko_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/zuko/leggings
+    name: Zuko Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:zuko

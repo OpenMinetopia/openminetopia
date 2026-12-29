@@ -1,0 +1,86 @@
+namespace: clothing
+items:
+  nebula_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/nebula/blue/boots
+    name: Nebula Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:nebula_blue_diamond
+  nebula_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/nebula/blue/chestplate
+    name: Nebula Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:nebula_blue_diamond
+  nebula_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/nebula/blue/helmet
+    name: Nebula Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:nebula_blue_diamond
+  nebula_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/nebula/blue/leggings
+    name: Nebula Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:nebula_blue_diamond
+  green_nebula_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/nebula/green/boots
+    name: Green Nebula Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:nebula_green_diamond
+  green_nebula_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/nebula/green/chestplate
+    name: Green Nebula Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:nebula_green_diamond
+  green_nebula_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/nebula/green/helmet
+    name: Green Nebula Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:nebula_green_diamond
+  green_nebula_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/nebula/green/leggings
+    name: Green Nebula Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:nebula_green_diamond
+  red_nebula_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/nebula/red/boots
+    name: Red Nebula Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:nebula_red_diamond
+  red_nebula_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/nebula/red/chestplate
+    name: Red Nebula Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:nebula_red_diamond
+  red_nebula_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/nebula/red/helmet
+    name: Red Nebula Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:nebula_red_diamond
+  red_nebula_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/nebula/red/leggings
+    name: Red Nebula Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:nebula_red_diamond

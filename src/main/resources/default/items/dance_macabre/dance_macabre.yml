@@ -1,0 +1,6 @@
+namespace: dance_macabre
+items:
+  dancemacabre_funko:
+    material: PAPER
+    item_model: minecraft:custom/dance_macabre/dancemacabre_funko
+    name: Dancemacabre Funko

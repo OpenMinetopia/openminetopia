@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  goldie_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/goldie/boots
+    name: Goldie Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:goldie
+  goldie_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/goldie/chestplate
+    name: Goldie Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:goldie
+  goldie_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/goldie/helmet
+    name: Goldie Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:goldie
+  goldie_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/goldie/leggings
+    name: Goldie Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:goldie

@@ -1,0 +1,170 @@
+namespace: clothing
+items:
+  stone_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/stone/amethyst/boots
+    name: Stone Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:amethyst
+  stone_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/stone/amethyst/chestplate
+    name: Stone Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:amethyst
+  stone_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/stone/amethyst/helmet
+    name: Stone Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:amethyst
+  stone_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/stone/amethyst/leggings
+    name: Stone Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:amethyst
+  stone_boots_2:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/stone/boots
+    name: Stone Boots 2
+    equippable:
+      slot: FEET
+      asset_id: minecraft:stone
+  stone_chestplate_2:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/stone/chestplate
+    name: Stone Chestplate 2
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:stone
+  darkstone_stone_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/stone/darkstone/boots
+    name: Darkstone Stone Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:darkstone
+  darkstone_stone_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/stone/darkstone/chestplate
+    name: Darkstone Stone Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:darkstone
+  darkstone_stone_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/stone/darkstone/helmet
+    name: Darkstone Stone Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:darkstone
+  darkstone_stone_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/stone/darkstone/leggings
+    name: Darkstone Stone Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:darkstone
+  fluorite_stone_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/stone/fluorite/boots
+    name: Fluorite Stone Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:fluorite
+  fluorite_stone_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/stone/fluorite/chestplate
+    name: Fluorite Stone Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:fluorite
+  fluorite_stone_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/stone/fluorite/helmet
+    name: Fluorite Stone Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:fluorite
+  fluorite_stone_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/stone/fluorite/leggings
+    name: Fluorite Stone Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:fluorite
+  stone_helmet_2:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/stone/helmet
+    name: Stone Helmet 2
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:stone
+  stone_leggings_2:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/stone/leggings
+    name: Stone Leggings 2
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:stone
+  sunstone_stone_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/stone/sunstone/boots
+    name: Sunstone Stone Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:sunstone
+  sunstone_stone_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/stone/sunstone/chestplate
+    name: Sunstone Stone Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:sunstone
+  sunstone_stone_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/stone/sunstone/helmet
+    name: Sunstone Stone Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:sunstone
+  sunstone_stone_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/stone/sunstone/leggings
+    name: Sunstone Stone Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:sunstone
+  zirconstone_stone_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/stone/zirconstone/boots
+    name: Zirconstone Stone Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:zirconstone
+  zirconstone_stone_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/stone/zirconstone/chestplate
+    name: Zirconstone Stone Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:zirconstone
+  zirconstone_stone_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/stone/zirconstone/helmet
+    name: Zirconstone Stone Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:zirconstone
+  zirconstone_stone_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/stone/zirconstone/leggings
+    name: Zirconstone Stone Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:zirconstone

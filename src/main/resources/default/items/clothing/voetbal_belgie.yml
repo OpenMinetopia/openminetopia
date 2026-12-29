@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  voetbal_belgie_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/voetbal_belgie/boots
+    name: Voetbal Belgie Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:schoen2
+  voetbal_belgie_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/voetbal_belgie/chestplate
+    name: Voetbal Belgie Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:voetbal_belgie
+  kortebroek_blauw1:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/voetbal_belgie/kortebroek_blauw1
+    name: Kortebroek Blauw1
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:korte_broek_blauw
+  voetbal_belgie_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/voetbal_belgie/leggings
+    name: Voetbal Belgie Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:voetbal_belgie

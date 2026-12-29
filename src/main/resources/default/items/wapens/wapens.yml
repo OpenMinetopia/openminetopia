@@ -1820,3 +1820,243 @@ items:
     material: PAPER
     item_model: minecraft:custom/wapens/wapens/walterpp/walther_pp_pink
     name: Walther Pp Pink
+  deserteagle_bullets:
+    material: PAPER
+    item_model: minecraft:custom/wapens/ammo/deserteagle_bullets/deserteagle_bullets
+    name: Deserteagle Bullets
+  bullet_flamethrower:
+    material: PAPER
+    item_model: minecraft:custom/wapens/ammo/flamethrower/bullet_flamethrower
+    name: Bullet Flamethrower
+  glock19_bullets:
+    material: PAPER
+    item_model: minecraft:custom/wapens/ammo/glock19_bullets/glock19_bullets
+    name: Glock19 Bullets
+  m16a4_bullets:
+    material: PAPER
+    item_model: minecraft:custom/wapens/ammo/m16a4_bullets/m16a4_bullets
+    name: M16a4 Bullets
+  magnum44_bullets:
+    material: PAPER
+    item_model: minecraft:custom/wapens/ammo/magnum44_bullets/magnum44_bullets
+    name: Magnum44 Bullets
+  bullet_shotgun:
+    material: PAPER
+    item_model: minecraft:custom/wapens/ammo/shotgun/bullet_shotgun
+    name: Bullet Shotgun
+  waltherp99_bullets:
+    material: PAPER
+    item_model: minecraft:custom/wapens/ammo/waltherp99_bullets/waltherp99_bullets
+    name: Waltherp99 Bullets
+  taser2:
+    material: PAPER
+    item_model: minecraft:custom/wapens/teser/taser2
+    name: Taser2
+  awg_koningsdag:
+    material: PAPER
+    item_model: minecraft:custom/wapens/wapens/awg/awg_koningsdag
+    name: Awg Koningsdag
+  awg_mjaartenn:
+    material: PAPER
+    item_model: minecraft:custom/wapens/wapens/awg/awg_mjaartenn
+    name: Awg Mjaartenn
+  barrett50_koningsdag:
+    material: PAPER
+    item_model: minecraft:custom/wapens/wapens/barrett50_new/barrett50_koningsdag
+    name: Barrett50 Koningsdag
+  baguette_zr:
+    material: PAPER
+    item_model: minecraft:custom/wapens/wapens/fun/baguette_zr
+    name: Baguette Zr
+  katana_zr:
+    material: PAPER
+    item_model: minecraft:custom/wapens/wapens/fun/katana_zr
+    name: Katana Zr
+  dawn:
+    material: PAPER
+    item_model: minecraft:custom/wapens/wapens/got/dawn
+    name: Dawn
+  dragon_glass_axe:
+    material: IRON_AXE
+    item_model: minecraft:custom/wapens/wapens/got/dragon_glass_axe
+    name: Dragon Glass Axe
+  dragon_glass_dagger:
+    material: PAPER
+    item_model: minecraft:custom/wapens/wapens/got/dragon_glass_dagger
+    name: Dragon Glass Dagger
+  hearteater:
+    material: PAPER
+    item_model: minecraft:custom/wapens/wapens/got/hearteater
+    name: Hearteater
+  heartsbane:
+    material: PAPER
+    item_model: minecraft:custom/wapens/wapens/got/heartsbane
+    name: Heartsbane
+  ice:
+    material: PAPER
+    item_model: minecraft:custom/wapens/wapens/got/ice
+    name: Ice
+  ice_spear:
+    material: PAPER
+    item_model: minecraft:custom/wapens/wapens/got/ice_spear
+    name: Ice Spear
+  lightbringer_cold:
+    material: PAPER
+    item_model: minecraft:custom/wapens/wapens/got/lightbringer_cold
+    name: Lightbringer Cold
+  lions_tooth:
+    material: PAPER
+    item_model: minecraft:custom/wapens/wapens/got/lions_tooth
+    name: Lions Tooth
+  longclaw:
+    material: PAPER
+    item_model: minecraft:custom/wapens/wapens/got/longclaw
+    name: Longclaw
+  needle:
+    material: PAPER
+    item_model: minecraft:custom/wapens/wapens/got/needle
+    name: Needle
+  oathkeeper:
+    material: PAPER
+    item_model: minecraft:custom/wapens/wapens/got/oathkeeper
+    name: Oathkeeper
+  red_vipers_spear:
+    material: PAPER
+    item_model: minecraft:custom/wapens/wapens/got/red_vipers_spear
+    name: Red Vipers Spear
+  victorian:
+    material: PAPER
+    item_model: minecraft:custom/wapens/wapens/got/victorian
+    name: Victorian
+  widows_wail:
+    material: PAPER
+    item_model: minecraft:custom/wapens/wapens/got/widows_wail
+    name: Widows Wail
+  wapens_m16a4_fullmodel:
+    material: PAPER
+    item_model: minecraft:custom/wapens/wapens/m16a4_fullmodel/m16a4_fullmodel
+    name: Wapens M16a4 Fullmodel
+  ak47_bullets:
+    material: PAPER
+    item_model: minecraft:custom/wapens/wapens/mtw/ak47_bullets
+    name: Ak47 Bullets
+  ak47_koningsdag:
+    material: PAPER
+    item_model: minecraft:custom/wapens/wapens/mtw/ak47_koningsdag
+    name: Ak47 Koningsdag
+  coltm1911_bullets:
+    material: PAPER
+    item_model: minecraft:custom/wapens/wapens/mtw/coltm1911_bullets
+    name: Coltm1911 Bullets
+  mtw_m16a4_bullets:
+    material: PAPER
+    item_model: minecraft:custom/wapens/wapens/mtw/m16a4_bullets
+    name: Mtw M16a4 Bullets
+  mac10_bullets:
+    material: PAPER
+    item_model: minecraft:custom/wapens/wapens/mtw/mac10_bullets
+    name: Mac10 Bullets
+  makarov_bullets:
+    material: PAPER
+    item_model: minecraft:custom/wapens/wapens/mtw/makarov_bullets
+    name: Makarov Bullets
+  mp5_bullets:
+    material: PAPER
+    item_model: minecraft:custom/wapens/wapens/mtw/mp5_bullets
+    name: Mp5 Bullets
+  revolver_bullets:
+    material: PAPER
+    item_model: minecraft:custom/wapens/wapens/mtw/revolver_bullets
+    name: Revolver Bullets
+  ump45_bullets:
+    material: PAPER
+    item_model: minecraft:custom/wapens/wapens/mtw/ump45_bullets
+    name: Ump45 Bullets
+  ar_part_body:
+    material: PAPER
+    item_model: minecraft:custom/wapens/weaponparts/ar/ar_part_body
+    name: Ar Part Body
+  ar_part_grip:
+    material: PAPER
+    item_model: minecraft:custom/wapens/weaponparts/ar/ar_part_grip
+    name: Ar Part Grip
+  ar_part_loop:
+    material: PAPER
+    item_model: minecraft:custom/wapens/weaponparts/ar/ar_part_loop
+    name: Ar Part Loop
+  ar_part_trigger:
+    material: PAPER
+    item_model: minecraft:custom/wapens/weaponparts/ar/ar_part_trigger
+    name: Ar Part Trigger
+  handgun_part_body:
+    material: PAPER
+    item_model: minecraft:custom/wapens/weaponparts/handgun/handgun_part_body
+    name: Handgun Part Body
+  handgun_part_trigger:
+    material: PAPER
+    item_model: minecraft:custom/wapens/weaponparts/handgun/handgun_part_trigger
+    name: Handgun Part Trigger
+  magazijn_deserteagle_magazijn:
+    material: PAPER
+    item_model: minecraft:custom/wapens/weaponparts/magazijn/deserteagle_magazijn
+    name: Magazijn Deserteagle Magazijn
+  mes_part_blade:
+    material: PAPER
+    item_model: minecraft:custom/wapens/weaponparts/melee/mes_part_blade
+    name: Mes Part Blade
+  mes_part_handle:
+    material: PAPER
+    item_model: minecraft:custom/wapens/weaponparts/melee/mes_part_handle
+    name: Mes Part Handle
+  mes_part_sharpeningstone:
+    material: PAPER
+    item_model: minecraft:custom/wapens/weaponparts/melee/mes_part_sharpeningstone
+    name: Mes Part Sharpeningstone
+  miniar_part_body:
+    material: PAPER
+    item_model: minecraft:custom/wapens/weaponparts/miniar/miniar_part_body
+    name: Miniar Part Body
+  miniar_part_loop:
+    material: PAPER
+    item_model: minecraft:custom/wapens/weaponparts/miniar/miniar_part_loop
+    name: Miniar Part Loop
+  miniar_part_trigger:
+    material: PAPER
+    item_model: minecraft:custom/wapens/weaponparts/miniar/miniar_part_trigger
+    name: Miniar Part Trigger
+  shotgun_part_body:
+    material: PAPER
+    item_model: minecraft:custom/wapens/weaponparts/shotgun/shotgun_part_body
+    name: Shotgun Part Body
+  shotgun_part_grip:
+    material: PAPER
+    item_model: minecraft:custom/wapens/weaponparts/shotgun/shotgun_part_grip
+    name: Shotgun Part Grip
+  shotgun_part_trigger:
+    material: PAPER
+    item_model: minecraft:custom/wapens/weaponparts/shotgun/shotgun_part_trigger
+    name: Shotgun Part Trigger
+  shotgun_part_vizier:
+    material: PAPER
+    item_model: minecraft:custom/wapens/weaponparts/shotgun/shotgun_part_vizier
+    name: Shotgun Part Vizier
+  sniper_part_body:
+    material: PAPER
+    item_model: minecraft:custom/wapens/weaponparts/sniper/sniper_part_body
+    name: Sniper Part Body
+  sniper_part_loop:
+    material: PAPER
+    item_model: minecraft:custom/wapens/weaponparts/sniper/sniper_part_loop
+    name: Sniper Part Loop
+  sniper_part_scope:
+    material: PAPER
+    item_model: minecraft:custom/wapens/weaponparts/sniper/sniper_part_scope
+    name: Sniper Part Scope
+  sniper_part_supressor:
+    material: PAPER
+    item_model: minecraft:custom/wapens/weaponparts/sniper/sniper_part_supressor
+    name: Sniper Part Supressor
+  sniper_part_trigger:
+    material: PAPER
+    item_model: minecraft:custom/wapens/weaponparts/sniper/sniper_part_trigger
+    name: Sniper Part Trigger

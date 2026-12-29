@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  snowdiamond_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/snowdiamond/boots
+    name: Snowdiamond Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:snow_diamondlayer
+  snowdiamond_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/snowdiamond/chestplate
+    name: Snowdiamond Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:snow_diamondlayer
+  snowdiamond_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/snowdiamond/helmet
+    name: Snowdiamond Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:snow_diamondlayer
+  snowdiamond_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/snowdiamond/leggings
+    name: Snowdiamond Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:snow_diamondlayer

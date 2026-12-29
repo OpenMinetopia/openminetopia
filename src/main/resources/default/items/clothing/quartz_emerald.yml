@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  quartz_emerald_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/quartz_emerald/boots
+    name: Quartz Emerald Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:quartz_emerald
+  quartz_emerald_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/quartz_emerald/chestplate
+    name: Quartz Emerald Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:quartz_emerald
+  quartz_emerald_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/quartz_emerald/helmet
+    name: Quartz Emerald Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:quartz_emerald
+  quartz_emerald_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/quartz_emerald/leggings
+    name: Quartz Emerald Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:quartz_emerald

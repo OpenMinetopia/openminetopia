@@ -1,0 +1,86 @@
+namespace: clothing
+items:
+  warhammer_ultimate_edition_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/warhammer_ultimate_edition/wu_black/boots
+    name: Warhammer Ultimate Edition Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:wu_black
+  warhammer_ultimate_edition_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/warhammer_ultimate_edition/wu_black/chestplate
+    name: Warhammer Ultimate Edition Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:wu_black
+  warhammer_ultimate_edition_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/warhammer_ultimate_edition/wu_black/helmet
+    name: Warhammer Ultimate Edition Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:wu_black
+  warhammer_ultimate_edition_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/warhammer_ultimate_edition/wu_black/leggings
+    name: Warhammer Ultimate Edition Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:wu_black
+  wu_blue_warhammer_ultimate_edition_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/warhammer_ultimate_edition/wu_blue/boots
+    name: Wu Blue Warhammer Ultimate Edition Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:wu_blue
+  wu_blue_warhammer_ultimate_edition_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/warhammer_ultimate_edition/wu_blue/chestplate
+    name: Wu Blue Warhammer Ultimate Edition Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:wu_blue
+  wu_blue_warhammer_ultimate_edition_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/warhammer_ultimate_edition/wu_blue/helmet
+    name: Wu Blue Warhammer Ultimate Edition Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:wu_blue
+  wu_blue_warhammer_ultimate_edition_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/warhammer_ultimate_edition/wu_blue/leggings
+    name: Wu Blue Warhammer Ultimate Edition Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:wu_blue
+  wu_red_warhammer_ultimate_edition_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/warhammer_ultimate_edition/wu_red/boots
+    name: Wu Red Warhammer Ultimate Edition Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:wu_red
+  wu_red_warhammer_ultimate_edition_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/warhammer_ultimate_edition/wu_red/chestplate
+    name: Wu Red Warhammer Ultimate Edition Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:wu_red
+  wu_red_warhammer_ultimate_edition_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/warhammer_ultimate_edition/wu_red/helmet
+    name: Wu Red Warhammer Ultimate Edition Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:wu_red
+  wu_red_warhammer_ultimate_edition_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/warhammer_ultimate_edition/wu_red/leggings
+    name: Wu Red Warhammer Ultimate Edition Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:wu_red

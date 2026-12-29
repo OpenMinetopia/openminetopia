@@ -21,3 +21,7 @@ items:
     equippable:
       slot: FEET
       asset_id: minecraft:mickey_mouse2
+  dark_mickey_mouse_head:
+    material: PAPER
+    item_model: minecraft:armor/mickey_mouse2/dark_mickey_mouse_head
+    name: Dark Mickey Mouse Head

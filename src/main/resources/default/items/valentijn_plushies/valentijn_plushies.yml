@@ -1,0 +1,122 @@
+namespace: valentijn_plushies
+items:
+  nm_adorable_cupcake_heart_pink:
+    material: PAPER
+    item_model: minecraft:custom/valentijn_plushies/plushiesv1/nm_adorable_cupcake_heart_pink
+    name: Nm Adorable Cupcake Heart Pink
+  nm_adorable_cupcake_heart_red:
+    material: PAPER
+    item_model: minecraft:custom/valentijn_plushies/plushiesv1/nm_adorable_cupcake_heart_red
+    name: Nm Adorable Cupcake Heart Red
+  nm_adorable_heart_pink:
+    material: PAPER
+    item_model: minecraft:custom/valentijn_plushies/plushiesv1/nm_adorable_heart_pink
+    name: Nm Adorable Heart Pink
+  nm_adorable_heart_red:
+    material: PAPER
+    item_model: minecraft:custom/valentijn_plushies/plushiesv1/nm_adorable_heart_red
+    name: Nm Adorable Heart Red
+  nm_adorable_heart_white:
+    material: PAPER
+    item_model: minecraft:custom/valentijn_plushies/plushiesv1/nm_adorable_heart_white
+    name: Nm Adorable Heart White
+  nm_adorable_love_letter:
+    material: PAPER
+    item_model: minecraft:custom/valentijn_plushies/plushiesv1/nm_adorable_love_letter
+    name: Nm Adorable Love Letter
+  nm_adorable_love_locks:
+    material: PAPER
+    item_model: minecraft:custom/valentijn_plushies/plushiesv1/nm_adorable_love_locks
+    name: Nm Adorable Love Locks
+  nm_adorable_rose:
+    material: PAPER
+    item_model: minecraft:custom/valentijn_plushies/plushiesv1/nm_adorable_rose
+    name: Nm Adorable Rose
+  nm_plushie_valentines_capybara_left:
+    material: PAPER
+    item_model: minecraft:custom/valentijn_plushies/plushiesv2/nm_plushie_valentines_capybara_left
+    name: Nm Plushie Valentines Capybara Left
+  nm_plushie_valentines_capybara_right:
+    material: PAPER
+    item_model: minecraft:custom/valentijn_plushies/plushiesv2/nm_plushie_valentines_capybara_right
+    name: Nm Plushie Valentines Capybara Right
+  nm_plushie_valentines_corgi_left:
+    material: PAPER
+    item_model: minecraft:custom/valentijn_plushies/plushiesv2/nm_plushie_valentines_corgi_left
+    name: Nm Plushie Valentines Corgi Left
+  nm_plushie_valentines_corgi_right:
+    material: PAPER
+    item_model: minecraft:custom/valentijn_plushies/plushiesv2/nm_plushie_valentines_corgi_right
+    name: Nm Plushie Valentines Corgi Right
+  nm_plushie_valentines_giraffe_left:
+    material: PAPER
+    item_model: minecraft:custom/valentijn_plushies/plushiesv2/nm_plushie_valentines_giraffe_left
+    name: Nm Plushie Valentines Giraffe Left
+  nm_plushie_valentines_giraffe_right:
+    material: PAPER
+    item_model: minecraft:custom/valentijn_plushies/plushiesv2/nm_plushie_valentines_giraffe_right
+    name: Nm Plushie Valentines Giraffe Right
+  nm_plushie_valentines_penguin_left:
+    material: PAPER
+    item_model: minecraft:custom/valentijn_plushies/plushiesv2/nm_plushie_valentines_penguin_left
+    name: Nm Plushie Valentines Penguin Left
+  nm_plushie_valentines_penguin_right:
+    material: PAPER
+    item_model: minecraft:custom/valentijn_plushies/plushiesv2/nm_plushie_valentines_penguin_right
+    name: Nm Plushie Valentines Penguin Right
+  nm_plushie_valentines_raccoon_left:
+    material: PAPER
+    item_model: minecraft:custom/valentijn_plushies/plushiesv2/nm_plushie_valentines_raccoon_left
+    name: Nm Plushie Valentines Raccoon Left
+  nm_plushie_valentines_raccoon_right:
+    material: PAPER
+    item_model: minecraft:custom/valentijn_plushies/plushiesv2/nm_plushie_valentines_raccoon_right
+    name: Nm Plushie Valentines Raccoon Right
+  nm_plushie_cupid:
+    material: PAPER
+    item_model: minecraft:custom/valentijn_plushies/plushiesv3/nm_plushie_cupid
+    name: Nm Plushie Cupid
+  nm_plushie_ilovemoo:
+    material: PAPER
+    item_model: minecraft:custom/valentijn_plushies/plushiesv3/nm_plushie_ilovemoo
+    name: Nm Plushie Ilovemoo
+  nm_plushie_mr_cuddles:
+    material: PAPER
+    item_model: minecraft:custom/valentijn_plushies/plushiesv3/nm_plushie_mr_cuddles
+    name: Nm Plushie Mr Cuddles
+  nm_plushie_octopus_blue:
+    material: PAPER
+    item_model: minecraft:custom/valentijn_plushies/plushiesv3/nm_plushie_octopus_blue
+    name: Nm Plushie Octopus Blue
+  nm_plushie_octopus_brown:
+    material: PAPER
+    item_model: minecraft:custom/valentijn_plushies/plushiesv3/nm_plushie_octopus_brown
+    name: Nm Plushie Octopus Brown
+  nm_plushie_octopus_cream:
+    material: PAPER
+    item_model: minecraft:custom/valentijn_plushies/plushiesv3/nm_plushie_octopus_cream
+    name: Nm Plushie Octopus Cream
+  nm_plushie_octopus_pink:
+    material: PAPER
+    item_model: minecraft:custom/valentijn_plushies/plushiesv3/nm_plushie_octopus_pink
+    name: Nm Plushie Octopus Pink
+  nm_plushie_puppy_golden:
+    material: PAPER
+    item_model: minecraft:custom/valentijn_plushies/plushiesv3/nm_plushie_puppy_golden
+    name: Nm Plushie Puppy Golden
+  nm_plushie_puppy_patchy:
+    material: PAPER
+    item_model: minecraft:custom/valentijn_plushies/plushiesv3/nm_plushie_puppy_patchy
+    name: Nm Plushie Puppy Patchy
+  nm_plushie_teddy_blue:
+    material: PAPER
+    item_model: minecraft:custom/valentijn_plushies/plushiesv3/nm_plushie_teddy_blue
+    name: Nm Plushie Teddy Blue
+  nm_plushie_teddy_brown:
+    material: PAPER
+    item_model: minecraft:custom/valentijn_plushies/plushiesv3/nm_plushie_teddy_brown
+    name: Nm Plushie Teddy Brown
+  nm_plushie_teddy_pink:
+    material: PAPER
+    item_model: minecraft:custom/valentijn_plushies/plushiesv3/nm_plushie_teddy_pink
+    name: Nm Plushie Teddy Pink

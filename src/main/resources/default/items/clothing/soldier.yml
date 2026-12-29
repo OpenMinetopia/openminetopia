@@ -1,0 +1,114 @@
+namespace: clothing
+items:
+  soldier_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/soldier/marine/boots
+    name: Soldier Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:marine_army
+  soldier_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/soldier/marine/chestplate
+    name: Soldier Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:marine_army
+  soldier_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/soldier/marine/helmet
+    name: Soldier Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:marine_army
+  soldier_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/soldier/marine/leggings
+    name: Soldier Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:marine_army
+  old_soldier_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/soldier/old/boots
+    name: Old Soldier Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:soldier
+  old_soldier_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/soldier/old/chestplate
+    name: Old Soldier Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:soldier
+  old_soldier_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/soldier/old/helmet
+    name: Old Soldier Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:soldier
+  old_soldier_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/soldier/old/leggings
+    name: Old Soldier Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:soldier
+  regular_soldier_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/soldier/regular/boots
+    name: Regular Soldier Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:regular_army
+  regular_soldier_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/soldier/regular/chestplate
+    name: Regular Soldier Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:regular_army
+  regular_soldier_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/soldier/regular/helmet
+    name: Regular Soldier Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:regular_army
+  regular_soldier_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/soldier/regular/leggings
+    name: Regular Soldier Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:regular_army
+  snow_soldier_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/soldier/snow/boots
+    name: Snow Soldier Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:snow_army
+  snow_soldier_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/soldier/snow/chestplate
+    name: Snow Soldier Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:snow_army
+  snow_soldier_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/soldier/snow/helmet
+    name: Snow Soldier Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:snow_army
+  snow_soldier_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/soldier/snow/leggings
+    name: Snow Soldier Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:snow_army

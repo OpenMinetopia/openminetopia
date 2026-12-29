@@ -1,0 +1,170 @@
+namespace: clothing
+items:
+  emotie_setjes_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/emotie_setjes/blauw_groen/boots
+    name: Emotie Setjes Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:blauw_groen_emotie
+  emotie_setjes_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/emotie_setjes/blauw_groen/chestplate
+    name: Emotie Setjes Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:blauw_groen_emotie
+  emotie_setjes_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/emotie_setjes/blauw_groen/helmet
+    name: Emotie Setjes Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:blauw_groen_emotie
+  emotie_setjes_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/emotie_setjes/blauw_groen/leggings
+    name: Emotie Setjes Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:blauw_groen_emotie
+  blauw_rood_emotie_setjes_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/emotie_setjes/blauw_rood/boots
+    name: Blauw Rood Emotie Setjes Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:rood_blauw_emotie
+  blauw_rood_emotie_setjes_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/emotie_setjes/blauw_rood/chestplate
+    name: Blauw Rood Emotie Setjes Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:rood_blauw_emotie
+  blauw_rood_emotie_setjes_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/emotie_setjes/blauw_rood/helmet
+    name: Blauw Rood Emotie Setjes Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:rood_blauw_emotie
+  blauw_rood_emotie_setjes_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/emotie_setjes/blauw_rood/leggings
+    name: Blauw Rood Emotie Setjes Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:rood_blauw_emotie
+  geel_paars_emotie_setjes_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/emotie_setjes/geel_paars/boots
+    name: Geel Paars Emotie Setjes Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:geel_paars_emotie
+  geel_paars_emotie_setjes_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/emotie_setjes/geel_paars/chestplate
+    name: Geel Paars Emotie Setjes Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:geel_paars_emotie
+  geel_paars_emotie_setjes_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/emotie_setjes/geel_paars/helmet
+    name: Geel Paars Emotie Setjes Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:geel_paars_emotie
+  geel_paars_emotie_setjes_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/emotie_setjes/geel_paars/leggings
+    name: Geel Paars Emotie Setjes Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:geel_paars_emotie
+  green_purple_emotie_setjes_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/emotie_setjes/green_purple/boots
+    name: Green Purple Emotie Setjes Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:green_purple_emotie
+  green_purple_emotie_setjes_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/emotie_setjes/green_purple/chestplate
+    name: Green Purple Emotie Setjes Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:green_purple_emotie
+  green_purple_emotie_setjes_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/emotie_setjes/green_purple/helmet
+    name: Green Purple Emotie Setjes Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:green_purple_emotie
+  green_purple_emotie_setjes_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/emotie_setjes/green_purple/leggings
+    name: Green Purple Emotie Setjes Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:green_purple_emotie
+  rood_paars_emotie_setjes_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/emotie_setjes/rood_paars/boots
+    name: Rood Paars Emotie Setjes Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:rood_paars_emotie
+  rood_paars_emotie_setjes_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/emotie_setjes/rood_paars/chestplate
+    name: Rood Paars Emotie Setjes Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:rood_paars_emotie
+  rood_paars_emotie_setjes_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/emotie_setjes/rood_paars/helmet
+    name: Rood Paars Emotie Setjes Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:rood_paars_emotie
+  rood_paars_emotie_setjes_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/emotie_setjes/rood_paars/leggings
+    name: Rood Paars Emotie Setjes Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:rood_paars_emotie
+  yellow_blue_emotie_setjes_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/emotie_setjes/yellow_blue/boots
+    name: Yellow Blue Emotie Setjes Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:yellow_blue_emotie
+  yellow_blue_emotie_setjes_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/emotie_setjes/yellow_blue/chestplate
+    name: Yellow Blue Emotie Setjes Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:yellow_blue_emotie
+  yellow_blue_emotie_setjes_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/emotie_setjes/yellow_blue/helmet
+    name: Yellow Blue Emotie Setjes Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:yellow_blue_emotie
+  yellow_blue_emotie_setjes_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/emotie_setjes/yellow_blue/leggings
+    name: Yellow Blue Emotie Setjes Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:yellow_blue_emotie

@@ -1,0 +1,261 @@
+namespace: clothing
+items:
+  animal_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/animal/babyshark/boots
+    name: Animal Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:babyshark_chainmail
+  animal_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/animal/babyshark/chestplate
+    name: Animal Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:babyshark_chainmail
+  animal_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/animal/babyshark/leggings
+    name: Animal Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:babyshark_chainmail
+  banaan_animal_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/animal/banaan/boots
+    name: Banaan Animal Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:banaan_chainmail
+  banaan_animal_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/animal/banaan/chestplate
+    name: Banaan Animal Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:banaan_chainmail
+  banaan_animal_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/animal/banaan/leggings
+    name: Banaan Animal Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:banaan_chainmail
+  cheetah_animal_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/animal/cheetah/boots
+    name: Cheetah Animal Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:cheetah_chainmail
+  cheetah_animal_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/animal/cheetah/chestplate
+    name: Cheetah Animal Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:cheetah_chainmail
+  animal_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/animal/cheetah/helmet
+    name: Animal Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:cheetah_chainmail
+  cheetah_animal_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/animal/cheetah/leggings
+    name: Cheetah Animal Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:cheetah_chainmail
+  cow_animal_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/animal/cow/boots
+    name: Cow Animal Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:cow_chainmail
+  cow_animal_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/animal/cow/chestplate
+    name: Cow Animal Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:cow_chainmail
+  cow_animal_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/animal/cow/helmet
+    name: Cow Animal Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:cow_chainmail
+  cow_animal_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/animal/cow/leggings
+    name: Cow Animal Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:cow_chainmail
+  cowboy_animal_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/animal/cowboy/boots
+    name: Cowboy Animal Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:cowboy_blue_chainmail
+  cowboy_animal_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/animal/cowboy/chestplate
+    name: Cowboy Animal Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:cowboy_blue_chainmail
+  cowboy_animal_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/animal/cowboy/leggings
+    name: Cowboy Animal Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:cowboy_blue_chainmail
+  dalmatier_animal_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/animal/dalmatier/boots
+    name: Dalmatier Animal Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:dalmatier_chainmail
+  dalmatier_animal_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/animal/dalmatier/chestplate
+    name: Dalmatier Animal Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:dalmatier_chainmail
+  dalmatier_animal_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/animal/dalmatier/helmet
+    name: Dalmatier Animal Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:dalmatier_chainmail
+  dalmatier_animal_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/animal/dalmatier/leggings
+    name: Dalmatier Animal Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:dalmatier_chainmail
+  giraffe_animal_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/animal/giraffe/boots
+    name: Giraffe Animal Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:giraffe_chainmail
+  giraffe_animal_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/animal/giraffe/chestplate
+    name: Giraffe Animal Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:giraffe_chainmail
+  giraffe_animal_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/animal/giraffe/helmet
+    name: Giraffe Animal Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:giraffe_chainmail
+  giraffe_animal_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/animal/giraffe/leggings
+    name: Giraffe Animal Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:giraffe_chainmail
+  jaguar_animal_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/animal/jaguar/boots
+    name: Jaguar Animal Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:jaguar_chainmail
+  jaguar_animal_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/animal/jaguar/chestplate
+    name: Jaguar Animal Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:jaguar_chainmail
+  jaguar_animal_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/animal/jaguar/helmet
+    name: Jaguar Animal Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:jaguar_chainmail
+  jaguar_animal_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/animal/jaguar/leggings
+    name: Jaguar Animal Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:jaguar_chainmail
+  tiger_animal_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/animal/tiger/boots
+    name: Tiger Animal Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:tiger_chainmail
+  tiger_animal_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/animal/tiger/chestplate
+    name: Tiger Animal Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:tiger_chainmail
+  tiger_animal_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/animal/tiger/helmet
+    name: Tiger Animal Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:tiger_chainmail
+  tiger_animal_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/animal/tiger/leggings
+    name: Tiger Animal Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:tiger_chainmail
+  white_tiger_animal_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/animal/white_tiger/boots
+    name: White Tiger Animal Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:white_tiger_chainmail
+  white_tiger_animal_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/animal/white_tiger/chestplate
+    name: White Tiger Animal Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:white_tiger_chainmail
+  white_tiger_animal_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/animal/white_tiger/helmet
+    name: White Tiger Animal Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:white_tiger_chainmail
+  white_tiger_animal_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/animal/white_tiger/leggings
+    name: White Tiger Animal Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:white_tiger_chainmail

@@ -168,3 +168,59 @@ items:
     material: PAPER
     item_model: minecraft:custom/gui/join
     name: Join
+  join_cd:
+    material: PAPER
+    item_model: minecraft:custom/gui/join_cd
+    name: Join Cd
+  join_creative:
+    material: PAPER
+    item_model: minecraft:custom/gui/join_creative
+    name: Join Creative
+  join_event:
+    material: PAPER
+    item_model: minecraft:custom/gui/join_event
+    name: Join Event
+  join_kd:
+    material: PAPER
+    item_model: minecraft:custom/gui/join_kd
+    name: Join Kd
+  join_mn:
+    material: PAPER
+    item_model: minecraft:custom/gui/join_mn
+    name: Join Mn
+  join_mt:
+    material: PAPER
+    item_model: minecraft:custom/gui/join_mt
+    name: Join Mt
+  join_ob:
+    material: PAPER
+    item_model: minecraft:custom/gui/join_ob
+    name: Join Ob
+  join_pc:
+    material: PAPER
+    item_model: minecraft:custom/gui/join_pc
+    name: Join Pc
+  join_smp:
+    material: PAPER
+    item_model: minecraft:custom/gui/join_smp
+    name: Join Smp
+  lobby_coin:
+    material: PAPER
+    item_model: minecraft:custom/gui/lobby_coin
+    name: Lobby Coin
+  lobby_coin_gray:
+    material: PAPER
+    item_model: minecraft:custom/gui/lobby_coin_gray
+    name: Lobby Coin Gray
+  onzichtbaar:
+    material: PAPER
+    item_model: minecraft:custom/gui/onzichtbaar
+    name: Onzichtbaar
+  paper_map:
+    material: PAPER
+    item_model: minecraft:custom/gui/paper_map
+    name: Paper Map
+  paper_wbook:
+    material: PAPER
+    item_model: minecraft:custom/gui/paper_wbook
+    name: Paper Wbook

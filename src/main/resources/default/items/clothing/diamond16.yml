@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  diamond16_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/diamond16/boots
+    name: Diamond16 Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:diamond16
+  diamond16_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/diamond16/chestplate
+    name: Diamond16 Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:diamond16
+  diamond16_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/diamond16/helmet
+    name: Diamond16 Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:diamond16
+  diamond16_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/diamond16/leggings
+    name: Diamond16 Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:diamond16

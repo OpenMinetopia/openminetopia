@@ -1,0 +1,23 @@
+namespace: clothing
+items:
+  lukeskywalker_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/lukeskywalker/boots
+    name: Lukeskywalker Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:lukeskywalker
+  lukeskywalker_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/lukeskywalker/chestplate
+    name: Lukeskywalker Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:lukeskywalker
+  lukeskywalker_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/lukeskywalker/leggings
+    name: Lukeskywalker Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:lukeskywalker

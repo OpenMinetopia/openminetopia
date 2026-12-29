@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  fakeagent_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/fakeagent/boots
+    name: Fakeagent Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:fakeagent
+  fakeagent_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/fakeagent/chestplate
+    name: Fakeagent Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:fakeagent
+  fakeagent_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/fakeagent/helmet
+    name: Fakeagent Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:fakeagent
+  fakeagent_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/fakeagent/leggings
+    name: Fakeagent Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:fakeagent

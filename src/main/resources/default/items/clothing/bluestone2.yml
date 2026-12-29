@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  bluestone2_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/bluestone2/boots
+    name: Bluestone2 Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:bluestone2
+  bluestone2_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/bluestone2/chestplate
+    name: Bluestone2 Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:bluestone2
+  bluestone2_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/bluestone2/helmet
+    name: Bluestone2 Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:bluestone2
+  bluestone2_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/bluestone2/leggings
+    name: Bluestone2 Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:bluestone2

@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  relicdiamondorange_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/relicdiamondorange/boots
+    name: Relicdiamondorange Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:relicdiamondorange
+  relicdiamondorange_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/relicdiamondorange/chestplate
+    name: Relicdiamondorange Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:relicdiamondorange
+  relicdiamondorange_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/relicdiamondorange/helmet
+    name: Relicdiamondorange Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:relicdiamondorange
+  relicdiamondorange_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/relicdiamondorange/leggings
+    name: Relicdiamondorange Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:relicdiamondorange

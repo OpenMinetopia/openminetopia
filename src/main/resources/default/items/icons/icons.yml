@@ -1,0 +1,22 @@
+namespace: icons
+items:
+  bedrijfsrekening:
+    material: PAPER
+    item_model: minecraft:custom/icons/pin/bedrijfsrekening
+    name: Bedrijfsrekening
+  cryptorekening:
+    material: PAPER
+    item_model: minecraft:custom/icons/pin/cryptorekening
+    name: Cryptorekening
+  priverekening:
+    material: PAPER
+    item_model: minecraft:custom/icons/pin/priverekening
+    name: Priverekening
+  spaarrekening:
+    material: PAPER
+    item_model: minecraft:custom/icons/pin/spaarrekening
+    name: Spaarrekening
+  staatsrekening:
+    material: PAPER
+    item_model: minecraft:custom/icons/pin/staatsrekening
+    name: Staatsrekening

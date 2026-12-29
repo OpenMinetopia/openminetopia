@@ -320,3 +320,59 @@ items:
     material: PAPER
     item_model: minecraft:custom/trophies/season_victory/emiliyo/season_emiliyo
     name: Season Emiliyo
+  rotc_btrophy1:
+    material: PAPER
+    item_model: minecraft:custom/trophies/rotc/btrophy1
+    name: Rotc Btrophy1
+  rotc_gtrophy1:
+    material: PAPER
+    item_model: minecraft:custom/trophies/rotc/gtrophy1
+    name: Rotc Gtrophy1
+  rotc_strophy1:
+    material: PAPER
+    item_model: minecraft:custom/trophies/rotc/strophy1
+    name: Rotc Strophy1
+  dennisdm_season_trophie:
+    material: PAPER
+    item_model: minecraft:custom/trophies/season_victory/dennisdm/season_trophie
+    name: Dennisdm Season Trophie
+  season_trophie_dennisdm:
+    material: PAPER
+    item_model: minecraft:custom/trophies/season_victory/dennisdm/season_trophie_dennisdm
+    name: Season Trophie Dennisdm
+  dusdavid_season_trophie:
+    material: PAPER
+    item_model: minecraft:custom/trophies/season_victory/dusdavid/season_trophie
+    name: Dusdavid Season Trophie
+  season_trophie_dusdavid:
+    material: PAPER
+    item_model: minecraft:custom/trophies/season_victory/dusdavid/season_trophie_dusdavid
+    name: Season Trophie Dusdavid
+  season_trophie_emiliyo:
+    material: PAPER
+    item_model: minecraft:custom/trophies/season_victory/emiliyo/season_trophie_emiliyo
+    name: Season Trophie Emiliyo
+  kanekaas_season_trophie:
+    material: PAPER
+    item_model: minecraft:custom/trophies/season_victory/kanekaas/season_trophie
+    name: Kanekaas Season Trophie
+  season_trophie_kanekaas:
+    material: PAPER
+    item_model: minecraft:custom/trophies/season_victory/kanekaas/season_trophie_kanekaas
+    name: Season Trophie Kanekaas
+  season_trophie_luukhidde:
+    material: PAPER
+    item_model: minecraft:custom/trophies/season_victory/luukhidde/season_trophie_luukhidde
+    name: Season Trophie Luukhidde
+  pinguinkobe_season_trophie:
+    material: PAPER
+    item_model: minecraft:custom/trophies/season_victory/pinguinkobe/season_trophie
+    name: Pinguinkobe Season Trophie
+  season_trophie_pinguinkobe:
+    material: PAPER
+    item_model: minecraft:custom/trophies/season_victory/pinguinkobe/season_trophie_pinguinkobe
+    name: Season Trophie Pinguinkobe
+  ra4004_season_trophie:
+    material: PAPER
+    item_model: minecraft:custom/trophies/season_victory/ra4004/season_trophie
+    name: Ra4004 Season Trophie

@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  darkgoldsteel_leather_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/darkgoldsteel_leather/boots
+    name: Darkgoldsteel Leather Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:darkgoldsteel_leather
+  darkgoldsteel_leather_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/darkgoldsteel_leather/chestplate
+    name: Darkgoldsteel Leather Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:darkgoldsteel_leather
+  darkgoldsteel_leather_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/darkgoldsteel_leather/helmet
+    name: Darkgoldsteel Leather Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:darkgoldsteel_leather
+  darkgoldsteel_leather_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/darkgoldsteel_leather/leggings
+    name: Darkgoldsteel Leather Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:darkgoldsteel_leather

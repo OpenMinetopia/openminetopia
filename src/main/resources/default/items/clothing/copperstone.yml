@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  copperstone_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/copperstone/boots
+    name: Copperstone Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:copperstone
+  copperstone_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/copperstone/chestplate
+    name: Copperstone Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:copperstone
+  copperstone_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/copperstone/helmet
+    name: Copperstone Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:copperstone
+  copperstone_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/copperstone/leggings
+    name: Copperstone Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:copperstone

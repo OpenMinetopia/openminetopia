@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  pinkhawaii_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/pinkhawaii/boots
+    name: Pinkhawaii Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:pinkhawaii
+  pinkhawaii_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/pinkhawaii/chestplate
+    name: Pinkhawaii Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:pinkhawaii
+  pinkhawaii_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/pinkhawaii/helmet
+    name: Pinkhawaii Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:pinkhawaii
+  pinkhawaii_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/pinkhawaii/leggings
+    name: Pinkhawaii Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:pinkhawaii

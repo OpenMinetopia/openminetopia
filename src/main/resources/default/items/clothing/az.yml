@@ -1,0 +1,23 @@
+namespace: clothing
+items:
+  az_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/az/boots
+    name: Az Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:az
+  az_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/az/chestplate
+    name: Az Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:az
+  az_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/az/leggings
+    name: Az Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:az

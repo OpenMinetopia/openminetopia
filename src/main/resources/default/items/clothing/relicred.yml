@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  relicred_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/relicred/boots
+    name: Relicred Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:relicred
+  relicred_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/relicred/chestplate
+    name: Relicred Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:relicred
+  relicred_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/relicred/helmet
+    name: Relicred Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:relicred
+  relicred_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/relicred/leggings
+    name: Relicred Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:relicred

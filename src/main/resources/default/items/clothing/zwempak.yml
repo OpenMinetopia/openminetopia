@@ -1,0 +1,37 @@
+namespace: clothing
+items:
+  zwempak_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/zwempak/boots
+    name: Zwempak Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:zwempak_geel
+  zwempak_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/zwempak/chestplate
+    name: Zwempak Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:zwempak_geel
+  zwempak_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/zwempak/leggings
+    name: Zwempak Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:zwempak_geel
+  zwempak_roze_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/zwempak/zwempak_roze_chestplate
+    name: Zwempak Roze Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:zwempak_roze
+  zwempak_roze_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/zwempak/zwempak_roze_leggings
+    name: Zwempak Roze Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:zwempak_roze

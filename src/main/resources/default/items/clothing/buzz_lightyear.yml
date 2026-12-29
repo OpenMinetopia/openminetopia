@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  buzz_lightyear_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/buzz_lightyear/boots
+    name: Buzz Lightyear Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:buzz_lightyear
+  buzz_lightyear_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/buzz_lightyear/chestplate
+    name: Buzz Lightyear Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:buzz_lightyear
+  buzz_lightyear_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/buzz_lightyear/helmet
+    name: Buzz Lightyear Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:buzz_lightyear
+  buzz_lightyear_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/buzz_lightyear/leggings
+    name: Buzz Lightyear Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:buzz_lightyear

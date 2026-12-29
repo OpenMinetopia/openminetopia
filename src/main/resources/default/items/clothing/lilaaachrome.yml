@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  lilaaachrome_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/lilaaachrome/boots
+    name: Lilaaachrome Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:lilaaachrome
+  lilaaachrome_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/lilaaachrome/chestplate
+    name: Lilaaachrome Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:lilaaachrome
+  lilaaachrome_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/lilaaachrome/helmet
+    name: Lilaaachrome Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:lilaaachrome
+  lilaaachrome_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/lilaaachrome/leggings
+    name: Lilaaachrome Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:lilaaachrome

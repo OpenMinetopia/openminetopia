@@ -1,0 +1,86 @@
+namespace: clothing
+items:
+  ghillie_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/ghillie/birch/boots
+    name: Ghillie Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:ghillie_birch
+  ghillie_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/ghillie/birch/chestplate
+    name: Ghillie Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:ghillie_birch
+  ghillie_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/ghillie/birch/helmet
+    name: Ghillie Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:ghillie_birch
+  ghillie_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/ghillie/birch/leggings
+    name: Ghillie Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:ghillie_birch
+  jungle_ghillie_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/ghillie/jungle/boots
+    name: Jungle Ghillie Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:ghillie_jungle
+  jungle_ghillie_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/ghillie/jungle/chestplate
+    name: Jungle Ghillie Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:ghillie_jungle
+  jungle_ghillie_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/ghillie/jungle/helmet
+    name: Jungle Ghillie Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:ghillie_jungle
+  jungle_ghillie_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/ghillie/jungle/leggings
+    name: Jungle Ghillie Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:ghillie_jungle
+  swamp_ghillie_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/ghillie/swamp/boots
+    name: Swamp Ghillie Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:ghillie_swamp
+  swamp_ghillie_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/ghillie/swamp/chestplate
+    name: Swamp Ghillie Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:ghillie_swamp
+  swamp_ghillie_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/ghillie/swamp/helmet
+    name: Swamp Ghillie Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:ghillie_swamp
+  swamp_ghillie_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/ghillie/swamp/leggings
+    name: Swamp Ghillie Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:ghillie_swamp

@@ -21,3 +21,7 @@ items:
     equippable:
       slot: FEET
       asset_id: minecraft:chuwbakka
+  new_chewbecca_head:
+    material: PAPER
+    item_model: minecraft:armor/chuwbakka/new_chewbecca_head
+    name: New Chewbecca Head

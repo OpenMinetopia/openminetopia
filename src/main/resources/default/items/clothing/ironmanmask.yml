@@ -1,0 +1,9 @@
+namespace: clothing
+items:
+  ironmanmask_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/ironmanmask/helmet
+    name: Ironmanmask Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:ironmanmask

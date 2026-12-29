@@ -1,0 +1,142 @@
+namespace: pasen_2025
+items:
+  deco_farmseason_bbq:
+    material: PAPER
+    item_model: minecraft:custom/pasen_2025/deco_farmseason/deco_farmseason_bbq
+    name: Deco Farmseason Bbq
+  deco_farmseason_dambord:
+    material: PAPER
+    item_model: minecraft:custom/pasen_2025/deco_farmseason/deco_farmseason_dambord
+    name: Deco Farmseason Dambord
+  deco_farmseason_emmer:
+    material: PAPER
+    item_model: minecraft:custom/pasen_2025/deco_farmseason/deco_farmseason_emmer
+    name: Deco Farmseason Emmer
+  deco_farmseason_grasmaaier:
+    material: PAPER
+    item_model: minecraft:custom/pasen_2025/deco_farmseason/deco_farmseason_grasmaaier
+    name: Deco Farmseason Grasmaaier
+  deco_farmseason_kruiwagen:
+    material: PAPER
+    item_model: minecraft:custom/pasen_2025/deco_farmseason/deco_farmseason_kruiwagen
+    name: Deco Farmseason Kruiwagen
+  deco_farmseason_tafel_groot:
+    material: PAPER
+    item_model: minecraft:custom/pasen_2025/deco_farmseason/deco_farmseason_tafel_groot
+    name: Deco Farmseason Tafel Groot
+  deco_farmseason_tafel_klein:
+    material: PAPER
+    item_model: minecraft:custom/pasen_2025/deco_farmseason/deco_farmseason_tafel_klein
+    name: Deco Farmseason Tafel Klein
+  deco_farmseason_trapje:
+    material: PAPER
+    item_model: minecraft:custom/pasen_2025/deco_farmseason/deco_farmseason_trapje
+    name: Deco Farmseason Trapje
+  deco_farmseason_tuinslang:
+    material: PAPER
+    item_model: minecraft:custom/pasen_2025/deco_farmseason/deco_farmseason_tuinslang
+    name: Deco Farmseason Tuinslang
+  deco_farmseason_vogel_bad:
+    material: PAPER
+    item_model: minecraft:custom/pasen_2025/deco_farmseason/deco_farmseason_vogel_bad
+    name: Deco Farmseason Vogel Bad
+  furby:
+    material: PAPER
+    item_model: minecraft:custom/pasen_2025/items/furby
+    name: Furby
+  furby_blauw:
+    material: PAPER
+    item_model: minecraft:custom/pasen_2025/items/furby_blauw
+    name: Furby Blauw
+  furby_paars:
+    material: PAPER
+    item_model: minecraft:custom/pasen_2025/items/furby_paars
+    name: Furby Paars
+  furby_rood:
+    material: PAPER
+    item_model: minecraft:custom/pasen_2025/items/furby_rood
+    name: Furby Rood
+  picknickmand_new:
+    material: PAPER
+    item_model: minecraft:custom/pasen_2025/items/picknickmand_new
+    name: Picknickmand New
+  pijp:
+    material: PAPER
+    item_model: minecraft:custom/pasen_2025/items/pijp
+    name: Pijp
+  sigaar:
+    material: PAPER
+    item_model: minecraft:custom/pasen_2025/items/sigaar
+    name: Sigaar
+  apostel_staff:
+    material: PAPER
+    item_model: minecraft:custom/pasen_2025/kingdom/apostel_staff
+    name: Apostel Staff
+  elven_shield:
+    material: SHIELD
+    item_model: minecraft:custom/pasen_2025/kingdom/elven_shield
+    name: Elven Shield
+  magnawand:
+    material: PAPER
+    item_model: minecraft:custom/pasen_2025/kingdom/magnawand
+    name: Magnawand
+  theros:
+    material: PAPER
+    item_model: minecraft:custom/pasen_2025/kingdom/theros
+    name: Theros
+  paasei_klein:
+    material: PAPER
+    item_model: minecraft:custom/pasen_2025/paaseieren/paasei_klein
+    name: Paasei Klein
+  paasei_klein_geel:
+    material: PAPER
+    item_model: minecraft:custom/pasen_2025/paaseieren/paasei_klein_geel
+    name: Paasei Klein Geel
+  paasei_klein_groen:
+    material: PAPER
+    item_model: minecraft:custom/pasen_2025/paaseieren/paasei_klein_groen
+    name: Paasei Klein Groen
+  paasei_klein_rood:
+    material: PAPER
+    item_model: minecraft:custom/pasen_2025/paaseieren/paasei_klein_rood
+    name: Paasei Klein Rood
+  paasei_lichtblauw:
+    material: PAPER
+    item_model: minecraft:custom/pasen_2025/paaseieren/paasei_lichtblauw
+    name: Paasei Lichtblauw
+  paasei_new:
+    material: PAPER
+    item_model: minecraft:custom/pasen_2025/paaseieren/paasei_new
+    name: Paasei New
+  paasei_oranje:
+    material: PAPER
+    item_model: minecraft:custom/pasen_2025/paaseieren/paasei_oranje
+    name: Paasei Oranje
+  paasei_roze:
+    material: PAPER
+    item_model: minecraft:custom/pasen_2025/paaseieren/paasei_roze
+    name: Paasei Roze
+  rgb_axe:
+    material: PAPER
+    item_model: minecraft:custom/pasen_2025/rgb_tools/rgb_axe
+    name: Rgb Axe
+  rgb_helmet:
+    material: PAPER
+    item_model: minecraft:custom/pasen_2025/rgb_tools/rgb_helmet
+    name: Rgb Helmet
+  rgb_hoe:
+    material: PAPER
+    item_model: minecraft:custom/pasen_2025/rgb_tools/rgb_hoe
+    name: Rgb Hoe
+  rgb_pickaxe:
+    material: PAPER
+    item_model: minecraft:custom/pasen_2025/rgb_tools/rgb_pickaxe
+    name: Rgb Pickaxe
+  rgb_shovel:
+    material: PAPER
+    item_model: minecraft:custom/pasen_2025/rgb_tools/rgb_shovel
+    name: Rgb Shovel
+  rgb_sword:
+    material: PAPER
+    item_model: minecraft:custom/pasen_2025/rgb_tools/rgb_sword
+    name: Rgb Sword

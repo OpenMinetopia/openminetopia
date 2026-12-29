@@ -1,0 +1,16 @@
+namespace: clothing
+items:
+  sportbroek_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/sportbroek/leggings
+    name: Sportbroek Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:sportbroek
+  sportbroek2:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/sportbroek/sportbroek2
+    name: Sportbroek2
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:sportbroek

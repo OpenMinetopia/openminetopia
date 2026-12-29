@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  hufflepuff_outfit_cape_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/hufflepuff_outfit_cape/boots
+    name: Hufflepuff Outfit Cape Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:hufflepuff_outfit_cape
+  hufflepuff_outfit_cape_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/hufflepuff_outfit_cape/chestplate
+    name: Hufflepuff Outfit Cape Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:hufflepuff_outfit_cape
+  hufflepuff_outfit_cape_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/hufflepuff_outfit_cape/helmet
+    name: Hufflepuff Outfit Cape Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:hufflepuff_outfit_cape
+  hufflepuff_outfit_cape_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/hufflepuff_outfit_cape/leggings
+    name: Hufflepuff Outfit Cape Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:hufflepuff_outfit_cape

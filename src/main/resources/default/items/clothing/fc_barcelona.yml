@@ -1,0 +1,23 @@
+namespace: clothing
+items:
+  fc_barcelona_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/fc_barcelona/boots
+    name: Fc Barcelona Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:fc_barcelona
+  fc_barcelona_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/fc_barcelona/chestplate
+    name: Fc Barcelona Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:fc_barcelona
+  fc_barcelona_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/fc_barcelona/leggings
+    name: Fc Barcelona Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:fc_barcelona

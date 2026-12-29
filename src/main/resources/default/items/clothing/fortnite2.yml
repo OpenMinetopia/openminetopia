@@ -1,0 +1,143 @@
+namespace: clothing
+items:
+  fortnite2_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/fortnite2/bear/boots
+    name: Fortnite2 Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:fortnitebear
+  fortnite2_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/fortnite2/bear/chestplate
+    name: Fortnite2 Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:fortnitebear
+  fortnitebear_helmet_layer:
+    material: PAPER
+    item_model: minecraft:armor/fortnite2/bear/fortnitebear_helmet_layer
+    name: Fortnitebear Helmet Layer
+  fortnite2_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/fortnite2/bear/leggings
+    name: Fortnite2 Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:fortnitebear
+  fisher_fortnite2_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/fortnite2/fisher/boots
+    name: Fisher Fortnite2 Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:fisher
+  fisher_fortnite2_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/fortnite2/fisher/chestplate
+    name: Fisher Fortnite2 Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:fisher
+  fortnite2_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/fortnite2/fisher/helmet
+    name: Fortnite2 Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:fisher
+  fisher_fortnite2_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/fortnite2/fisher/leggings
+    name: Fisher Fortnite2 Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:fisher
+  fisherman_fortnite2_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/fortnite2/fisherman/boots
+    name: Fisherman Fortnite2 Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:fortnitefisherman
+  fisherman_fortnite2_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/fortnite2/fisherman/chestplate
+    name: Fisherman Fortnite2 Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:fortnitefisherman
+  fortnitefisherman_helmet_layer:
+    material: PAPER
+    item_model: minecraft:armor/fortnite2/fisherman/fortnitefisherman_helmet_layer
+    name: Fortnitefisherman Helmet Layer
+  fisherman_fortnite2_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/fortnite2/fisherman/leggings
+    name: Fisherman Fortnite2 Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:fortnitefisherman
+  fortnite2_boots_2:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/fortnite2/fortnite/boots
+    name: Fortnite2 Boots 2
+    equippable:
+      slot: FEET
+      asset_id: minecraft:fortnite
+  fortnite2_chestplate_2:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/fortnite2/fortnite/chestplate
+    name: Fortnite2 Chestplate 2
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:fortnite
+  fortnite2_helmet_2:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/fortnite2/fortnite/helmet
+    name: Fortnite2 Helmet 2
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:fortnite
+  fortnite2_leggings_2:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/fortnite2/fortnite/leggings
+    name: Fortnite2 Leggings 2
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:fortnite
+  minion_fortnite2_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/fortnite2/minion/leggings
+    name: Minion Fortnite2 Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:minion
+  stitch_fortnite2_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/fortnite2/stitch/boots
+    name: Stitch Fortnite2 Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:stitch
+  stitch_fortnite2_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/fortnite2/stitch/chestplate
+    name: Stitch Fortnite2 Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:stitch
+  stitch_fortnite2_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/fortnite2/stitch/helmet
+    name: Stitch Fortnite2 Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:stitch
+  stitch_fortnite2_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/fortnite2/stitch/leggings
+    name: Stitch Fortnite2 Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:stitch

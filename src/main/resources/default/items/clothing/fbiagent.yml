@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  fbiagent_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/fbiagent/boots
+    name: Fbiagent Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:fbiagent
+  fbiagent_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/fbiagent/chestplate
+    name: Fbiagent Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:fbiagent
+  fbiagent_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/fbiagent/helmet
+    name: Fbiagent Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:fbiagent
+  fbiagent_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/fbiagent/leggings
+    name: Fbiagent Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:fbiagent

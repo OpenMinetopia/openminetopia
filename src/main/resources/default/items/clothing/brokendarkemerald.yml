@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  brokendarkemerald_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/brokendarkemerald/boots
+    name: Brokendarkemerald Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:brokendarkemerald
+  brokendarkemerald_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/brokendarkemerald/chestplate
+    name: Brokendarkemerald Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:brokendarkemerald
+  brokendarkemerald_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/brokendarkemerald/helmet
+    name: Brokendarkemerald Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:brokendarkemerald
+  brokendarkemerald_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/brokendarkemerald/leggings
+    name: Brokendarkemerald Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:brokendarkemerald

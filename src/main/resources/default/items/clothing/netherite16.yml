@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  netherite16_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/netherite16/boots
+    name: Netherite16 Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:netherite16
+  netherite16_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/netherite16/chestplate
+    name: Netherite16 Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:netherite16
+  netherite16_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/netherite16/helmet
+    name: Netherite16 Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:netherite16
+  netherite16_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/netherite16/leggings
+    name: Netherite16 Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:netherite16

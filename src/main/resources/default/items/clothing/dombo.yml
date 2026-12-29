@@ -21,3 +21,7 @@ items:
     equippable:
       slot: FEET
       asset_id: minecraft:dombo
+  new_dombo_head:
+    material: PAPER
+    item_model: minecraft:armor/dombo/new_dombo_head
+    name: New Dombo Head

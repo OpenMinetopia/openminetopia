@@ -1,0 +1,23 @@
+namespace: clothing
+items:
+  superman_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/superman/boots
+    name: Superman Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:superman
+  superman_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/superman/chestplate
+    name: Superman Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:superman
+  superman_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/superman/leggings
+    name: Superman Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:superman

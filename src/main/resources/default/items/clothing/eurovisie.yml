@@ -1,0 +1,9 @@
+namespace: clothing
+items:
+  eurovisie_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/eurovisie/chestplate
+    name: Eurovisie Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:shirt_eurovision

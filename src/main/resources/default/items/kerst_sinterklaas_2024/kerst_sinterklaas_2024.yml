@@ -116,3 +116,43 @@ items:
     material: PAPER
     item_model: minecraft:custom/kerst_sinterklaas_2024/iphone16baseskin_pink
     name: Iphone16baseskin Pink
+  bear_brick_10:
+    material: PAPER
+    item_model: minecraft:custom/kerst_sinterklaas_2024/bear_brick_10
+    name: Bear Brick 10
+  bear_brick_11:
+    material: PAPER
+    item_model: minecraft:custom/kerst_sinterklaas_2024/bear_brick_11
+    name: Bear Brick 11
+  bear_brick_7:
+    material: PAPER
+    item_model: minecraft:custom/kerst_sinterklaas_2024/bear_brick_7
+    name: Bear Brick 7
+  bear_brick_8:
+    material: PAPER
+    item_model: minecraft:custom/kerst_sinterklaas_2024/bear_brick_8
+    name: Bear Brick 8
+  bear_brick_9:
+    material: PAPER
+    item_model: minecraft:custom/kerst_sinterklaas_2024/bear_brick_9
+    name: Bear Brick 9
+  bear_brick_haribo_geel:
+    material: PAPER
+    item_model: minecraft:custom/kerst_sinterklaas_2024/bear_brick_haribo_geel
+    name: Bear Brick Haribo Geel
+  bear_brick_haribo_groen:
+    material: PAPER
+    item_model: minecraft:custom/kerst_sinterklaas_2024/bear_brick_haribo_groen
+    name: Bear Brick Haribo Groen
+  bear_brick_haribo_oranje:
+    material: PAPER
+    item_model: minecraft:custom/kerst_sinterklaas_2024/bear_brick_haribo_oranje
+    name: Bear Brick Haribo Oranje
+  bear_brick_haribo_rood:
+    material: PAPER
+    item_model: minecraft:custom/kerst_sinterklaas_2024/bear_brick_haribo_rood
+    name: Bear Brick Haribo Rood
+  bear_brick_haribo_wit:
+    material: PAPER
+    item_model: minecraft:custom/kerst_sinterklaas_2024/bear_brick_haribo_wit
+    name: Bear Brick Haribo Wit

@@ -1,0 +1,9 @@
+namespace: clothing
+items:
+  burberry_kortebroek_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/burberry_kortebroek/leggings
+    name: Burberry Kortebroek Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:burberry_kortebroek

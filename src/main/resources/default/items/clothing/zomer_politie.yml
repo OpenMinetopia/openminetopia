@@ -1,0 +1,72 @@
+namespace: clothing
+items:
+  zomer_politie_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/zomer_politie/america/chestplate
+    name: Zomer Politie Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:politie_america_summer
+  zomer_politie_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/zomer_politie/america/leggings
+    name: Zomer Politie Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:politie_america_summer
+  indo_zomer_politie_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/zomer_politie/indo/chestplate
+    name: Indo Zomer Politie Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:politie_indonesie_summer
+  indo_zomer_politie_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/zomer_politie/indo/leggings
+    name: Indo Zomer Politie Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:politie_indonesie_summer
+  italie_zomer_politie_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/zomer_politie/italie/chestplate
+    name: Italie Zomer Politie Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:politie_italie_summer
+  zomer_politie_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/zomer_politie/italie/helmet
+    name: Zomer Politie Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:politie_italie_summer
+  italie_zomer_politie_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/zomer_politie/italie/leggings
+    name: Italie Zomer Politie Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:politie_italie_summer
+  spanje_zomer_politie_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/zomer_politie/spanje/chestplate
+    name: Spanje Zomer Politie Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:politie_spanje_summer
+  spanje_zomer_politie_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/zomer_politie/spanje/helmet
+    name: Spanje Zomer Politie Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:politie_spanje_summer
+  spanje_zomer_politie_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/zomer_politie/spanje/leggings
+    name: Spanje Zomer Politie Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:politie_spanje_summer

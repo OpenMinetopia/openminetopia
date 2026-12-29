@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  chain_lether_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/chain_lether/boots
+    name: Chain Lether Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:chain_lether
+  chain_lether_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/chain_lether/chestplate
+    name: Chain Lether Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:chain_lether
+  chain_lether_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/chain_lether/helmet
+    name: Chain Lether Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:chain_lether
+  chain_lether_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/chain_lether/leggings
+    name: Chain Lether Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:chain_lether

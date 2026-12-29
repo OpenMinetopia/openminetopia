@@ -1,0 +1,23 @@
+namespace: clothing
+items:
+  jachtseizoen_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/jachtseizoen/boots
+    name: Jachtseizoen Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:jachtseizoen
+  jachtseizoen_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/jachtseizoen/chestplate
+    name: Jachtseizoen Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:jachtseizoen
+  jachtseizoen_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/jachtseizoen/leggings
+    name: Jachtseizoen Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:jachtseizoen

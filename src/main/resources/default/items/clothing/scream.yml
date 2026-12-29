@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  scream_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/scream/boots
+    name: Scream Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:scream
+  scream_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/scream/chestplate
+    name: Scream Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:scream
+  scream_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/scream/helmet
+    name: Scream Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:scream
+  scream_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/scream/leggings
+    name: Scream Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:scream

@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  politie_oud_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/politie_oud/boots
+    name: Politie Oud Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:politie_oud
+  politie_oud_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/politie_oud/chestplate
+    name: Politie Oud Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:politie_oud
+  politie_oud_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/politie_oud/helmet
+    name: Politie Oud Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:politie_oud
+  politie_oud_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/politie_oud/leggings
+    name: Politie Oud Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:politie_oud

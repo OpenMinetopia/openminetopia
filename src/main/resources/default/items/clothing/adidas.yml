@@ -1,0 +1,86 @@
+namespace: clothing
+items:
+  adidas_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/adidas/adidas_wg/boots
+    name: Adidas Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:adidas_wg
+  adidas_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/adidas/adidas_wg/chestplate
+    name: Adidas Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:adidas_wg
+  adidas_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/adidas/adidas_wg/leggings
+    name: Adidas Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:adidas_wg
+  adidas_ws_adidas_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/adidas/adidas_ws/boots
+    name: Adidas Ws Adidas Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:adidas_ws
+  adidas_ws_adidas_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/adidas/adidas_ws/chestplate
+    name: Adidas Ws Adidas Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:adidas_ws
+  adidas_ws_adidas_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/adidas/adidas_ws/leggings
+    name: Adidas Ws Adidas Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:adidas_ws
+  adidas_zg_adidas_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/adidas/adidas_zg/boots
+    name: Adidas Zg Adidas Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:adidas_zg
+  adidas_zg_adidas_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/adidas/adidas_zg/chestplate
+    name: Adidas Zg Adidas Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:adidas_zg
+  adidas_zg_adidas_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/adidas/adidas_zg/leggings
+    name: Adidas Zg Adidas Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:adidas_zg
+  adidas_zs_adidas_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/adidas/adidas_zs/boots
+    name: Adidas Zs Adidas Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:adidas_zs
+  adidas_zs_adidas_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/adidas/adidas_zs/chestplate
+    name: Adidas Zs Adidas Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:adidas_zs
+  adidas_zs_adidas_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/adidas/adidas_zs/leggings
+    name: Adidas Zs Adidas Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:adidas_zs

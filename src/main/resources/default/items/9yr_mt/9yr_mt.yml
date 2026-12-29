@@ -1,0 +1,10 @@
+namespace: 9yr_mt
+items:
+  9yr_mt_bord:
+    material: PAPER
+    item_model: minecraft:custom/9yr_mt/deco/9yr_mt_bord
+    name: 9yr Mt Bord
+  pinautomaatoud_head:
+    material: PAPER
+    item_model: minecraft:custom/9yr_mt/heads/pinautomaatoud_head
+    name: Pinautomaatoud Head

@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  relicpurple_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/relicpurple/boots
+    name: Relicpurple Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:relicpurple
+  relicpurple_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/relicpurple/chestplate
+    name: Relicpurple Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:relicpurple
+  relicpurple_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/relicpurple/helmet
+    name: Relicpurple Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:relicpurple
+  relicpurple_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/relicpurple/leggings
+    name: Relicpurple Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:relicpurple

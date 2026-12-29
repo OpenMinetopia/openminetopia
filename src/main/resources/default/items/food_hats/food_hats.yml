@@ -1,0 +1,42 @@
+namespace: food_hats
+items:
+  burger_hat:
+    material: PAPER
+    item_model: minecraft:custom/food_hats/burger_hat
+    name: Burger Hat
+  chinese_takeout_hat:
+    material: PAPER
+    item_model: minecraft:custom/food_hats/chinese_takeout_hat
+    name: Chinese Takeout Hat
+  corn_cob_hat:
+    material: PAPER
+    item_model: minecraft:custom/food_hats/corn_cob_hat
+    name: Corn Cob Hat
+  cupcake_hat:
+    material: PAPER
+    item_model: minecraft:custom/food_hats/cupcake_hat
+    name: Cupcake Hat
+  fried_egg_hat:
+    material: PAPER
+    item_model: minecraft:custom/food_hats/fried_egg_hat
+    name: Fried Egg Hat
+  gummy_bear_hat:
+    material: PAPER
+    item_model: minecraft:custom/food_hats/gummy_bear_hat
+    name: Gummy Bear Hat
+  ice_cream_sandwich_hat:
+    material: PAPER
+    item_model: minecraft:custom/food_hats/ice_cream_sandwich_hat
+    name: Ice Cream Sandwich Hat
+  pancake_hat:
+    material: PAPER
+    item_model: minecraft:custom/food_hats/pancake_hat
+    name: Pancake Hat
+  popcorn_hat:
+    material: PAPER
+    item_model: minecraft:custom/food_hats/popcorn_hat
+    name: Popcorn Hat
+  taco_hat:
+    material: PAPER
+    item_model: minecraft:custom/food_hats/taco_hat
+    name: Taco Hat

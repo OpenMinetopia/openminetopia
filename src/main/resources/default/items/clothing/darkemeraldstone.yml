@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  darkemeraldstone_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/darkemeraldstone/boots
+    name: Darkemeraldstone Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:darkemeraldstone
+  darkemeraldstone_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/darkemeraldstone/chestplate
+    name: Darkemeraldstone Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:darkemeraldstone
+  darkemeraldstone_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/darkemeraldstone/helmet
+    name: Darkemeraldstone Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:darkemeraldstone
+  darkemeraldstone_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/darkemeraldstone/leggings
+    name: Darkemeraldstone Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:darkemeraldstone

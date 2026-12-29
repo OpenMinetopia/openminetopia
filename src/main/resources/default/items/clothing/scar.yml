@@ -21,3 +21,7 @@ items:
     equippable:
       slot: FEET
       asset_id: minecraft:scar
+  new_scar_head:
+    material: PAPER
+    item_model: minecraft:armor/scar/new_scar_head
+    name: New Scar Head

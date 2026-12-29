@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  orange_diamond_leather_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/orange_diamond_leather/boots
+    name: Orange Diamond Leather Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:orange_diamond_leather
+  orange_diamond_leather_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/orange_diamond_leather/chestplate
+    name: Orange Diamond Leather Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:orange_diamond_leather
+  orange_diamond_leather_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/orange_diamond_leather/helmet
+    name: Orange Diamond Leather Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:orange_diamond_leather
+  orange_diamond_leather_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/orange_diamond_leather/leggings
+    name: Orange Diamond Leather Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:orange_diamond_leather

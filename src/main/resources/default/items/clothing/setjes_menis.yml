@@ -1,0 +1,198 @@
+namespace: clothing
+items:
+  setjes_menis_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/setjes_menis/biza/boots
+    name: Setjes Menis Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:aniversary_biza
+  setjes_menis_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/setjes_menis/biza/chestplate
+    name: Setjes Menis Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:aniversary_biza
+  setjes_menis_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/setjes_menis/biza/helmet
+    name: Setjes Menis Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:aniversary_biza
+  setjes_menis_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/setjes_menis/biza/leggings
+    name: Setjes Menis Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:aniversary_biza
+  defentie_setjes_menis_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/setjes_menis/defentie/boots
+    name: Defentie Setjes Menis Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:aniversary_defensie
+  defentie_setjes_menis_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/setjes_menis/defentie/chestplate
+    name: Defentie Setjes Menis Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:aniversary_defensie
+  defentie_setjes_menis_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/setjes_menis/defentie/helmet
+    name: Defentie Setjes Menis Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:aniversary_defensie
+  defentie_setjes_menis_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/setjes_menis/defentie/leggings
+    name: Defentie Setjes Menis Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:aniversary_defensie
+  eco_setjes_menis_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/setjes_menis/eco/boots
+    name: Eco Setjes Menis Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:aniversary_eco
+  eco_setjes_menis_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/setjes_menis/eco/chestplate
+    name: Eco Setjes Menis Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:aniversary_eco
+  eco_setjes_menis_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/setjes_menis/eco/helmet
+    name: Eco Setjes Menis Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:aniversary_eco
+  eco_setjes_menis_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/setjes_menis/eco/leggings
+    name: Eco Setjes Menis Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:aniversary_eco
+  financien_setjes_menis_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/setjes_menis/financien/boots
+    name: Financien Setjes Menis Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:aniversary_financien
+  financien_setjes_menis_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/setjes_menis/financien/chestplate
+    name: Financien Setjes Menis Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:aniversary_financien
+  financien_setjes_menis_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/setjes_menis/financien/helmet
+    name: Financien Setjes Menis Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:aniversary_financien
+  financien_setjes_menis_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/setjes_menis/financien/leggings
+    name: Financien Setjes Menis Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:aniversary_financien
+  infra_setjes_menis_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/setjes_menis/infra/boots
+    name: Infra Setjes Menis Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:aniversary_infra
+  infra_setjes_menis_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/setjes_menis/infra/chestplate
+    name: Infra Setjes Menis Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:aniversary_infra
+  infra_setjes_menis_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/setjes_menis/infra/helmet
+    name: Infra Setjes Menis Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:aniversary_infra
+  infra_setjes_menis_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/setjes_menis/infra/leggings
+    name: Infra Setjes Menis Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:aniversary_infra
+  justietie_setjes_menis_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/setjes_menis/justietie/boots
+    name: Justietie Setjes Menis Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:aniversar_justitie
+  justietie_setjes_menis_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/setjes_menis/justietie/chestplate
+    name: Justietie Setjes Menis Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:aniversar_justitie
+  justietie_setjes_menis_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/setjes_menis/justietie/helmet
+    name: Justietie Setjes Menis Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:aniversar_justitie
+  justietie_setjes_menis_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/setjes_menis/justietie/leggings
+    name: Justietie Setjes Menis Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:aniversar_justitie
+  ozw_setjes_menis_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/setjes_menis/ozw/boots
+    name: Ozw Setjes Menis Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:aniversary_ozw
+  ozw_setjes_menis_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/setjes_menis/ozw/chestplate
+    name: Ozw Setjes Menis Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:aniversary_ozw
+  ozw_setjes_menis_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/setjes_menis/ozw/helmet
+    name: Ozw Setjes Menis Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:aniversary_ozw
+  ozw_setjes_menis_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/setjes_menis/ozw/leggings
+    name: Ozw Setjes Menis Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:aniversary_ozw

@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  venom_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/venom/boots
+    name: Venom Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:venom
+  venom_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/venom/chestplate
+    name: Venom Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:venom
+  venom_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/venom/helmet
+    name: Venom Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:venom
+  venom_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/venom/leggings
+    name: Venom Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:venom

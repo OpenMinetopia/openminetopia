@@ -1,0 +1,16 @@
+namespace: clothing
+items:
+  kersttrui_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/kersttrui/chestplate
+    name: Kersttrui Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:kersttrui
+  shirt:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/kersttrui/shirt
+    name: Shirt
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:kersttrui_shirt

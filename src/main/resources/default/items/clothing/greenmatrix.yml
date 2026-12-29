@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  greenmatrix_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/greenmatrix/boots
+    name: Greenmatrix Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:greenmatrix
+  greenmatrix_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/greenmatrix/chestplate
+    name: Greenmatrix Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:greenmatrix
+  greenmatrix_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/greenmatrix/helmet
+    name: Greenmatrix Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:greenmatrix
+  greenmatrix_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/greenmatrix/leggings
+    name: Greenmatrix Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:greenmatrix

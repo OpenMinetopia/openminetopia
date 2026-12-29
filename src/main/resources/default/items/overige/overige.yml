@@ -158,7 +158,7 @@ items:
     name: Wideboy Per En Sid
   wideboyarm_toezpz_:
     material: PAPER
-    item_model: minecraft:custom/overige/wideboys/wideboyarm_toezpz_
+    item_model: minecraft:custom/overige/wideboys/wideboyarm_toezpz
     name: Wideboyarm Toezpz
   wideboyarm_itsjeboymarcie:
     material: PAPER
@@ -182,7 +182,7 @@ items:
     name: Wideboy Hercolin
   wideboy_toezpz_:
     material: PAPER
-    item_model: minecraft:custom/overige/wideboys/wideboy_toezpz_
+    item_model: minecraft:custom/overige/wideboys/wideboy_toezpz
     name: Wideboy Toezpz
   wideboy_ragthanathos:
     material: PAPER
@@ -2070,7 +2070,7 @@ items:
     name: Baasbas320standbeeldgrootdiamond
   pinguinkobe_:
     material: PAPER
-    item_model: minecraft:custom/overige/standbeelden/pinguinkobe_
+    item_model: minecraft:custom/overige/standbeelden/pinguinkobe
     name: Pinguinkobe
   gekke_yoshi:
     material: PAPER
@@ -3810,7 +3810,7 @@ items:
     name: Halloween Popetje Jensklm
   halloween_poppetje_itzzkevin_:
     material: PAPER
-    item_model: minecraft:custom/overige/halloween_popetjes/halloween_poppetje_itzzkevin_
+    item_model: minecraft:custom/overige/halloween_popetjes/halloween_poppetje_itzzkevin
     name: Halloween Poppetje Itzzkevin
   7jaarpainting:
     material: PAPER
@@ -10940,3 +10940,1879 @@ items:
     material: PAPER
     item_model: minecraft:custom/overige/10yritems/10_jaar_zombie_arm/10_jaar_zombie_arm
     name: 10 Jaar Zombie Arm
+  bankpas_wiz:
+    material: PAPER
+    item_model: minecraft:custom/overige/bankpas/bankpas_wiz
+    name: Bankpas Wiz
+  berenvel:
+    material: PAPER
+    item_model: minecraft:custom/overige/berenvel/berenvel
+    name: Berenvel
+  bom_standaard:
+    material: PAPER
+    item_model: minecraft:custom/overige/bom/bom_standaard
+    name: Bom Standaard
+  christmas-aarde:
+    material: PAPER
+    item_model: minecraft:custom/overige/christmas-playercards/christmas-aarde
+    name: Christmas-aarde
+  christmas-dreamgirl00:
+    material: PAPER
+    item_model: minecraft:custom/overige/christmas-playercards/christmas-dreamgirl00
+    name: Christmas-dreamgirl00
+  christmas-dtclej:
+    material: PAPER
+    item_model: minecraft:custom/overige/christmas-playercards/christmas-dtclej
+    name: Christmas-dtclej
+  christmas-fairygirl:
+    material: PAPER
+    item_model: minecraft:custom/overige/christmas-playercards/christmas-fairygirl
+    name: Christmas-fairygirl
+  christmas-gangsterlucatje:
+    material: PAPER
+    item_model: minecraft:custom/overige/christmas-playercards/christmas-gangsterlucatje
+    name: Christmas-gangsterlucatje
+  christmas-happyviv:
+    material: PAPER
+    item_model: minecraft:custom/overige/christmas-playercards/christmas-happyviv
+    name: Christmas-happyviv
+  christmas-itsdeppy:
+    material: PAPER
+    item_model: minecraft:custom/overige/christmas-playercards/christmas-itsdeppy
+    name: Christmas-itsdeppy
+  christmas-merel_muisie04:
+    material: PAPER
+    item_model: minecraft:custom/overige/christmas-playercards/christmas-merel_muisie04
+    name: Christmas-merel Muisie04
+  christmas-milanvd:
+    material: PAPER
+    item_model: minecraft:custom/overige/christmas-playercards/christmas-milanvd
+    name: Christmas-milanvd
+  christmas-moederaarde:
+    material: PAPER
+    item_model: minecraft:custom/overige/christmas-playercards/christmas-moederaarde
+    name: Christmas-moederaarde
+  christmas-p1zzabox:
+    material: PAPER
+    item_model: minecraft:custom/overige/christmas-playercards/christmas-p1zzabox
+    name: Christmas-p1zzabox
+  christmas-rick081105:
+    material: PAPER
+    item_model: minecraft:custom/overige/christmas-playercards/christmas-rick081105
+    name: Christmas-rick081105
+  christmas-rubendw77:
+    material: PAPER
+    item_model: minecraft:custom/overige/christmas-playercards/christmas-rubendw77
+    name: Christmas-rubendw77
+  christmas-thibovv:
+    material: PAPER
+    item_model: minecraft:custom/overige/christmas-playercards/christmas-thibovv
+    name: Christmas-thibovv
+  christmas-tibo16:
+    material: PAPER
+    item_model: minecraft:custom/overige/christmas-playercards/christmas-tibo16
+    name: Christmas-tibo16
+  christmas-vlinder1990:
+    material: PAPER
+    item_model: minecraft:custom/overige/christmas-playercards/christmas-vlinder1990
+    name: Christmas-vlinder1990
+  christmas-wouterolffen:
+    material: PAPER
+    item_model: minecraft:custom/overige/christmas-playercards/christmas-wouterolffen
+    name: Christmas-wouterolffen
+  christmas_pack_cos_deer:
+    material: PAPER
+    item_model: minecraft:custom/overige/christmas_pack_cos/deer
+    name: Christmas Pack Cos Deer
+  christmas_pack_cos_nutcracker:
+    material: PAPER
+    item_model: minecraft:custom/overige/christmas_pack_cos/nutcracker
+    name: Christmas Pack Cos Nutcracker
+  christmas_pack_cos_santa_hat:
+    material: PAPER
+    item_model: minecraft:custom/overige/christmas_pack_cos/santa_hat
+    name: Christmas Pack Cos Santa Hat
+  christmas_pack_cos_snowman:
+    material: PAPER
+    item_model: minecraft:custom/overige/christmas_pack_cos/snowman
+    name: Christmas Pack Cos Snowman
+  animalcrossing_boom:
+    material: PAPER
+    item_model: minecraft:custom/overige/deco/nintendo/animalcrossing_boom
+    name: Animalcrossing Boom
+  animalcrossing_geld:
+    material: PAPER
+    item_model: minecraft:custom/overige/deco/nintendo/animalcrossing_geld
+    name: Animalcrossing Geld
+  mario_block:
+    material: PAPER
+    item_model: minecraft:custom/overige/deco/nintendo/mario_block
+    name: Mario Block
+  mario_paal:
+    material: PAPER
+    item_model: minecraft:custom/overige/deco/nintendo/mario_paal
+    name: Mario Paal
+  mario_powerup:
+    material: PAPER
+    item_model: minecraft:custom/overige/deco/nintendo/mario_powerup
+    name: Mario Powerup
+  mario_powerup_gold:
+    material: PAPER
+    item_model: minecraft:custom/overige/deco/nintendo/mario_powerup_gold
+    name: Mario Powerup Gold
+  mario_tube:
+    material: PAPER
+    item_model: minecraft:custom/overige/deco/nintendo/mario_tube
+    name: Mario Tube
+  zelda_shield:
+    material: PAPER
+    item_model: minecraft:custom/overige/deco/nintendo/zelda_shield
+    name: Zelda Shield
+  hollebollegijs:
+    material: PAPER
+    item_model: minecraft:custom/overige/deco/pretpark/hollebollegijs
+    name: Hollebollegijs
+  sprookjesboom_boom:
+    material: PAPER
+    item_model: minecraft:custom/overige/deco/pretpark/sprookjesboom_boom
+    name: Sprookjesboom Boom
+  symbolica_funko:
+    material: PAPER
+    item_model: minecraft:custom/overige/deco/pretpark/symbolica_funko
+    name: Symbolica Funko
+  clown_trofee:
+    material: PAPER
+    item_model: minecraft:custom/overige/deco/trofeeneiuw/clown_trofee
+    name: Clown Trofee
+  crimineel_trofee:
+    material: PAPER
+    item_model: minecraft:custom/overige/deco/trofeeneiuw/crimineel_trofee
+    name: Crimineel Trofee
+  grinder_trofee:
+    material: PAPER
+    item_model: minecraft:custom/overige/deco/trofeeneiuw/grinder_trofee
+    name: Grinder Trofee
+  noob_trofee:
+    material: PAPER
+    item_model: minecraft:custom/overige/deco/trofeeneiuw/noob_trofee
+    name: Noob Trofee
+  diamondcore:
+    material: PAPER
+    item_model: minecraft:custom/overige/diamondcore/diamondcore
+    name: Diamondcore
+  chucky_pop_ability:
+    material: PAPER
+    item_model: minecraft:custom/overige/dolls/chucky_pop_ability
+    name: Chucky Pop Ability
+  jasonvoorhees_pop_ability:
+    material: PAPER
+    item_model: minecraft:custom/overige/dolls/jasonvoorhees_pop_ability
+    name: Jasonvoorhees Pop Ability
+  pennywise_pop_ability:
+    material: PAPER
+    item_model: minecraft:custom/overige/dolls/pennywise_pop_ability
+    name: Pennywise Pop Ability
+  scream_pop_ability:
+    material: PAPER
+    item_model: minecraft:custom/overige/dolls/scream_pop_ability
+    name: Scream Pop Ability
+  slenderman_pop_ability:
+    material: PAPER
+    item_model: minecraft:custom/overige/dolls/slenderman_pop_ability
+    name: Slenderman Pop Ability
+  alcoholfles:
+    material: PAPER
+    item_model: minecraft:custom/overige/drank/alcoholfles
+    name: Alcoholfles
+  hop:
+    material: PAPER
+    item_model: minecraft:custom/overige/drank/hop
+    name: Hop
+  trosdruiven:
+    material: PAPER
+    item_model: minecraft:custom/overige/drank/trosdruiven
+    name: Trosdruiven
+  dummy_boots_icon:
+    material: LEATHER_BOOTS
+    item_model: minecraft:custom/overige/dummy/dummy_boots_icon
+    name: Dummy Boots Icon
+    equippable:
+      slot: FEET
+      asset_id: minecraft:dummy
+  dummy_chestplate_icon:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:custom/overige/dummy/dummy_chestplate_icon
+    name: Dummy Chestplate Icon
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:dummy
+  dummy_leggings_icon:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:custom/overige/dummy/dummy_leggings_icon
+    name: Dummy Leggings Icon
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:dummy
+  edelstenen_edelsteen:
+    material: PAPER
+    item_model: minecraft:custom/overige/edelstenen/edelsteen
+    name: Edelstenen Edelsteen
+  afluisterapparatuur:
+    material: PAPER
+    item_model: minecraft:custom/overige/gadgets/afluisterapparatuur/afluisterapparatuur
+    name: Afluisterapparatuur
+  breekijzer:
+    material: PAPER
+    item_model: minecraft:custom/overige/gadgets/breekijzer/breekijzer
+    name: Breekijzer
+  metaaldetector:
+    material: PAPER
+    item_model: minecraft:custom/overige/gadgets/metaaldetector/metaaldetector
+    name: Metaaldetector
+  tonystark_bril:
+    material: PAPER
+    item_model: minecraft:custom/overige/gadgets/tony/tonystark_bril
+    name: Tonystark Bril
+  vingerafdrukset:
+    material: PAPER
+    item_model: minecraft:custom/overige/gadgets/vingerafdrukset/vingerafdrukset
+    name: Vingerafdrukset
+  ghost:
+    material: PAPER
+    item_model: minecraft:custom/overige/ghost_head/ghost/ghost
+    name: Ghost
+  ghost_arms:
+    material: PAPER
+    item_model: minecraft:custom/overige/ghost_head/ghost/ghost_arms
+    name: Ghost Arms
+  godzilla:
+    material: PAPER
+    item_model: minecraft:custom/overige/godzilla_x_kingkong/godzilla
+    name: Godzilla
+  kingkong:
+    material: PAPER
+    item_model: minecraft:custom/overige/godzilla_x_kingkong/kingkong
+    name: Kingkong
+  goldcoin2:
+    material: PAPER
+    item_model: minecraft:custom/overige/goldcoin2/goldcoin2
+    name: Goldcoin2
+  graycoin:
+    material: PAPER
+    item_model: minecraft:custom/overige/graycoin/graycoin
+    name: Graycoin
+  dolly_thermometer:
+    material: PAPER
+    item_model: minecraft:custom/overige/hand_items/dolly_thermometer
+    name: Dolly Thermometer
+  hades_bident:
+    material: PAPER
+    item_model: minecraft:custom/overige/hand_items/hades_bident
+    name: Hades Bident
+  poseidon_trident:
+    material: PAPER
+    item_model: minecraft:custom/overige/hand_items/poseidon_trident
+    name: Poseidon Trident
+  zeus_bolt:
+    material: PAPER
+    item_model: minecraft:custom/overige/hand_items/zeus_bolt
+    name: Zeus Bolt
+  brown_hat2025:
+    material: PAPER
+    item_model: minecraft:custom/overige/hat/brown_hat2025
+    name: Brown Hat2025
+  concept_hat2025:
+    material: PAPER
+    item_model: minecraft:custom/overige/hat/concept_hat2025
+    name: Concept Hat2025
+  emerald_hat2025:
+    material: PAPER
+    item_model: minecraft:custom/overige/hat/emerald_hat2025
+    name: Emerald Hat2025
+  flower_hat2025:
+    material: PAPER
+    item_model: minecraft:custom/overige/hat/flower_hat2025
+    name: Flower Hat2025
+  hat2025:
+    material: PAPER
+    item_model: minecraft:custom/overige/hat/hat2025
+    name: Hat2025
+  light_hat2025:
+    material: PAPER
+    item_model: minecraft:custom/overige/hat/light_hat2025
+    name: Light Hat2025
+  mage_hat2025:
+    material: PAPER
+    item_model: minecraft:custom/overige/hat/mage_hat2025
+    name: Mage Hat2025
+  purple_star_hat2025:
+    material: PAPER
+    item_model: minecraft:custom/overige/hat/purple_star_hat2025
+    name: Purple Star Hat2025
+  red_death_hat2025:
+    material: PAPER
+    item_model: minecraft:custom/overige/hat/red_death_hat2025
+    name: Red Death Hat2025
+  strange_hat2025:
+    material: PAPER
+    item_model: minecraft:custom/overige/hat/strange_hat2025
+    name: Strange Hat2025
+  zwemband_eenhoorn:
+    material: PAPER
+    item_model: minecraft:custom/overige/head/zwemband_eenhoorn
+    name: Zwemband Eenhoorn
+  serialerror:
+    material: PAPER
+    item_model: minecraft:custom/overige/heads/serialerror_head/serialerror
+    name: Serialerror
+  diamondcoreicon:
+    material: PAPER
+    item_model: minecraft:custom/overige/icons/diamondcoreicon
+    name: Diamondcoreicon
+  eurosicon:
+    material: PAPER
+    item_model: minecraft:custom/overige/icons/eurosicon
+    name: Eurosicon
+  feather_0:
+    material: PAPER
+    item_model: minecraft:custom/overige/icons/feather_0
+    name: Feather 0
+  feather_1:
+    material: PAPER
+    item_model: minecraft:custom/overige/icons/feather_1
+    name: Feather 1
+  feather_2:
+    material: PAPER
+    item_model: minecraft:custom/overige/icons/feather_2
+    name: Feather 2
+  feather_3:
+    material: PAPER
+    item_model: minecraft:custom/overige/icons/feather_3
+    name: Feather 3
+  feather_4:
+    material: PAPER
+    item_model: minecraft:custom/overige/icons/feather_4
+    name: Feather 4
+  feather_5:
+    material: PAPER
+    item_model: minecraft:custom/overige/icons/feather_5
+    name: Feather 5
+  feather_6:
+    material: PAPER
+    item_model: minecraft:custom/overige/icons/feather_6
+    name: Feather 6
+  feather_7:
+    material: PAPER
+    item_model: minecraft:custom/overige/icons/feather_7
+    name: Feather 7
+  feather_8:
+    material: PAPER
+    item_model: minecraft:custom/overige/icons/feather_8
+    name: Feather 8
+  feather_9:
+    material: PAPER
+    item_model: minecraft:custom/overige/icons/feather_9
+    name: Feather 9
+  feathericon:
+    material: PAPER
+    item_model: minecraft:custom/overige/icons/feathericon
+    name: Feathericon
+  goldcoinicon:
+    material: PAPER
+    item_model: minecraft:custom/overige/icons/goldcoinicon
+    name: Goldcoinicon
+  grayshardicon:
+    material: PAPER
+    item_model: minecraft:custom/overige/icons/grayshardicon
+    name: Grayshardicon
+  inviscloak:
+    material: PAPER
+    item_model: minecraft:custom/overige/inviscloak/inviscloak
+    name: Inviscloak
+  kaart_0:
+    material: PAPER
+    item_model: minecraft:custom/overige/kaarten/kaart_0
+    name: Kaart 0
+  kaart_0_goud:
+    material: PAPER
+    item_model: minecraft:custom/overige/kaarten/kaart_0_goud
+    name: Kaart 0 Goud
+  kaart_1:
+    material: PAPER
+    item_model: minecraft:custom/overige/kaarten/kaart_1
+    name: Kaart 1
+  kaart_10:
+    material: PAPER
+    item_model: minecraft:custom/overige/kaarten/kaart_10
+    name: Kaart 10
+  kaart_10_goud:
+    material: PAPER
+    item_model: minecraft:custom/overige/kaarten/kaart_10_goud
+    name: Kaart 10 Goud
+  kaart_1_goud:
+    material: PAPER
+    item_model: minecraft:custom/overige/kaarten/kaart_1_goud
+    name: Kaart 1 Goud
+  kaart_2:
+    material: PAPER
+    item_model: minecraft:custom/overige/kaarten/kaart_2
+    name: Kaart 2
+  kaart_2_goud:
+    material: PAPER
+    item_model: minecraft:custom/overige/kaarten/kaart_2_goud
+    name: Kaart 2 Goud
+  kaart_3:
+    material: PAPER
+    item_model: minecraft:custom/overige/kaarten/kaart_3
+    name: Kaart 3
+  kaart_3_goud:
+    material: PAPER
+    item_model: minecraft:custom/overige/kaarten/kaart_3_goud
+    name: Kaart 3 Goud
+  kaart_4:
+    material: PAPER
+    item_model: minecraft:custom/overige/kaarten/kaart_4
+    name: Kaart 4
+  kaart_4_goud:
+    material: PAPER
+    item_model: minecraft:custom/overige/kaarten/kaart_4_goud
+    name: Kaart 4 Goud
+  kaart_5:
+    material: PAPER
+    item_model: minecraft:custom/overige/kaarten/kaart_5
+    name: Kaart 5
+  kaart_5_goud:
+    material: PAPER
+    item_model: minecraft:custom/overige/kaarten/kaart_5_goud
+    name: Kaart 5 Goud
+  kaart_6:
+    material: PAPER
+    item_model: minecraft:custom/overige/kaarten/kaart_6
+    name: Kaart 6
+  kaart_6_goud:
+    material: PAPER
+    item_model: minecraft:custom/overige/kaarten/kaart_6_goud
+    name: Kaart 6 Goud
+  kaart_7:
+    material: PAPER
+    item_model: minecraft:custom/overige/kaarten/kaart_7
+    name: Kaart 7
+  kaart_7_goud:
+    material: PAPER
+    item_model: minecraft:custom/overige/kaarten/kaart_7_goud
+    name: Kaart 7 Goud
+  kaart_8:
+    material: PAPER
+    item_model: minecraft:custom/overige/kaarten/kaart_8
+    name: Kaart 8
+  kaart_8_goud:
+    material: PAPER
+    item_model: minecraft:custom/overige/kaarten/kaart_8_goud
+    name: Kaart 8 Goud
+  kaart_9:
+    material: PAPER
+    item_model: minecraft:custom/overige/kaarten/kaart_9
+    name: Kaart 9
+  kaart_9_goud:
+    material: PAPER
+    item_model: minecraft:custom/overige/kaarten/kaart_9_goud
+    name: Kaart 9 Goud
+  kaart_a:
+    material: PAPER
+    item_model: minecraft:custom/overige/kaarten/kaart_a
+    name: Kaart A
+  kaart_j:
+    material: PAPER
+    item_model: minecraft:custom/overige/kaarten/kaart_j
+    name: Kaart J
+  kaart_k:
+    material: PAPER
+    item_model: minecraft:custom/overige/kaarten/kaart_k
+    name: Kaart K
+  kaart_q:
+    material: PAPER
+    item_model: minecraft:custom/overige/kaarten/kaart_q
+    name: Kaart Q
+  kaart_vraagteken:
+    material: PAPER
+    item_model: minecraft:custom/overige/kaarten/kaart_vraagteken
+    name: Kaart Vraagteken
+  numpad_check:
+    material: PAPER
+    item_model: minecraft:custom/overige/kaarten/numpad_check
+    name: Numpad Check
+  numpad_cross:
+    material: PAPER
+    item_model: minecraft:custom/overige/kaarten/numpad_cross
+    name: Numpad Cross
+  dobbelsteen:
+    material: PAPER
+    item_model: minecraft:custom/overige/kansspel/dobbelsteen
+    name: Dobbelsteen
+  dobbelsteen_kleur:
+    material: PAPER
+    item_model: minecraft:custom/overige/kansspel/dobbelsteen_kleur
+    name: Dobbelsteen Kleur
+  kopofmunt:
+    material: PAPER
+    item_model: minecraft:custom/overige/kansspel/kopofmunt
+    name: Kopofmunt
+  lockpick:
+    material: PAPER
+    item_model: minecraft:custom/overige/kansspel/lockpick
+    name: Lockpick
+  angel_set_dagger:
+    material: PAPER
+    item_model: minecraft:custom/overige/king_queen_pack/angel_set_dagger
+    name: Angel Set Dagger
+  angel_set_shield:
+    material: SHIELD
+    item_model: minecraft:custom/overige/king_queen_pack/angel_set_shield
+    name: Angel Set Shield
+  king_axe:
+    material: DIAMOND_AXE
+    item_model: minecraft:custom/overige/king_queen_pack/king_axe
+    name: King Axe
+  king_bow:
+    material: BOW
+    item_model: minecraft:custom/overige/king_queen_pack/king_bow
+    name: King Bow
+  king_fishingrod:
+    material: FISHING_ROD
+    item_model: minecraft:custom/overige/king_queen_pack/king_fishingrod
+    name: King Fishingrod
+  king_hoe:
+    material: DIAMOND_HOE
+    item_model: minecraft:custom/overige/king_queen_pack/king_hoe
+    name: King Hoe
+  king_pickaxe:
+    material: DIAMOND_PICKAXE
+    item_model: minecraft:custom/overige/king_queen_pack/king_pickaxe
+    name: King Pickaxe
+  king_shield:
+    material: SHIELD
+    item_model: minecraft:custom/overige/king_queen_pack/king_shield
+    name: King Shield
+  king_shovel:
+    material: DIAMOND_SHOVEL
+    item_model: minecraft:custom/overige/king_queen_pack/king_shovel
+    name: King Shovel
+  king_sword:
+    material: DIAMOND_SWORD
+    item_model: minecraft:custom/overige/king_queen_pack/king_sword
+    name: King Sword
+  sceptre_king:
+    material: PAPER
+    item_model: minecraft:custom/overige/king_queen_pack/sceptre_king
+    name: Sceptre King
+  common_1:
+    material: PAPER
+    item_model: minecraft:custom/overige/kledingtokens/common_1/common_1
+    name: Common 1
+  common_10:
+    material: PAPER
+    item_model: minecraft:custom/overige/kledingtokens/common_10/common_10
+    name: Common 10
+  common_50:
+    material: PAPER
+    item_model: minecraft:custom/overige/kledingtokens/common_50/common_50
+    name: Common 50
+  epic_1:
+    material: PAPER
+    item_model: minecraft:custom/overige/kledingtokens/epic_1/epic_1
+    name: Epic 1
+  epic_10:
+    material: PAPER
+    item_model: minecraft:custom/overige/kledingtokens/epic_10/epic_10
+    name: Epic 10
+  epic_5:
+    material: PAPER
+    item_model: minecraft:custom/overige/kledingtokens/epic_5/epic_5
+    name: Epic 5
+  legend_1:
+    material: PAPER
+    item_model: minecraft:custom/overige/kledingtokens/legend_1/legend_1
+    name: Legend 1
+  legend_50:
+    material: PAPER
+    item_model: minecraft:custom/overige/kledingtokens/legend_50/legend_50
+    name: Legend 50
+  knife1:
+    material: PAPER
+    item_model: minecraft:custom/overige/knifes/knife1
+    name: Knife1
+  knife2:
+    material: PAPER
+    item_model: minecraft:custom/overige/knifes/knife2
+    name: Knife2
+  knife3:
+    material: PAPER
+    item_model: minecraft:custom/overige/knifes/knife3
+    name: Knife3
+  knife4:
+    material: PAPER
+    item_model: minecraft:custom/overige/knifes/knife4
+    name: Knife4
+  knife5:
+    material: PAPER
+    item_model: minecraft:custom/overige/knifes/knife5
+    name: Knife5
+  knife_10:
+    material: PAPER
+    item_model: minecraft:custom/overige/knifes/knife_10
+    name: Knife 10
+  knife_11:
+    material: PAPER
+    item_model: minecraft:custom/overige/knifes/knife_11
+    name: Knife 11
+  knife_12:
+    material: PAPER
+    item_model: minecraft:custom/overige/knifes/knife_12
+    name: Knife 12
+  knife_13:
+    material: PAPER
+    item_model: minecraft:custom/overige/knifes/knife_13
+    name: Knife 13
+  knife_14:
+    material: PAPER
+    item_model: minecraft:custom/overige/knifes/knife_14
+    name: Knife 14
+  knife_15:
+    material: PAPER
+    item_model: minecraft:custom/overige/knifes/knife_15
+    name: Knife 15
+  knife_6:
+    material: PAPER
+    item_model: minecraft:custom/overige/knifes/knife_6
+    name: Knife 6
+  knife_7:
+    material: PAPER
+    item_model: minecraft:custom/overige/knifes/knife_7
+    name: Knife 7
+  knife_8:
+    material: PAPER
+    item_model: minecraft:custom/overige/knifes/knife_8
+    name: Knife 8
+  knife_9:
+    material: PAPER
+    item_model: minecraft:custom/overige/knifes/knife_9
+    name: Knife 9
+  knife_black_buzzy:
+    material: PAPER
+    item_model: minecraft:custom/overige/knifes/knife_black_buzzy
+    name: Knife Black Buzzy
+  knife_bolleberen:
+    material: PAPER
+    item_model: minecraft:custom/overige/knifes/knife_bolleberen
+    name: Knife Bolleberen
+  knife_cuxio:
+    material: PAPER
+    item_model: minecraft:custom/overige/knifes/knife_cuxio
+    name: Knife Cuxio
+  knife_dani:
+    material: PAPER
+    item_model: minecraft:custom/overige/knifes/knife_dani
+    name: Knife Dani
+  knife_jari:
+    material: PAPER
+    item_model: minecraft:custom/overige/knifes/knife_jari
+    name: Knife Jari
+  knife_kerst:
+    material: PAPER
+    item_model: minecraft:custom/overige/knifes/knife_kerst
+    name: Knife Kerst
+  knife_koningsdag:
+    material: PAPER
+    item_model: minecraft:custom/overige/knifes/knife_koningsdag
+    name: Knife Koningsdag
+  knife_milan:
+    material: PAPER
+    item_model: minecraft:custom/overige/knifes/knife_milan
+    name: Knife Milan
+  knife_mitta:
+    material: PAPER
+    item_model: minecraft:custom/overige/knifes/knife_mitta
+    name: Knife Mitta
+  knife_per:
+    material: PAPER
+    item_model: minecraft:custom/overige/knifes/knife_per
+    name: Knife Per
+  knife_selmer:
+    material: PAPER
+    item_model: minecraft:custom/overige/knifes/knife_selmer
+    name: Knife Selmer
+  knifeforged:
+    material: PAPER
+    item_model: minecraft:custom/overige/knifes/knifeforged
+    name: Knifeforged
+  knifeforgedt10:
+    material: PAPER
+    item_model: minecraft:custom/overige/knifes/knifeforgedt10
+    name: Knifeforgedt10
+  knuffels_goomba:
+    material: PAPER
+    item_model: minecraft:custom/overige/knuffels/goomba
+    name: Knuffels Goomba
+  knuffels_koopa:
+    material: PAPER
+    item_model: minecraft:custom/overige/knuffels/koopa
+    name: Knuffels Koopa
+  koffer_9yr_mt:
+    material: PAPER
+    item_model: minecraft:custom/overige/koffer/koffer_9yr_mt
+    name: Koffer 9yr Mt
+  rugzak_valentijn2025:
+    material: PAPER
+    item_model: minecraft:custom/overige/koffer/rugzak_valentijn2025
+    name: Rugzak Valentijn2025
+  koning_koffer:
+    material: PAPER
+    item_model: minecraft:custom/overige/koffers/koning_koffer
+    name: Koning Koffer
+  merrychristmas_boots_icon:
+    material: LEATHER_BOOTS
+    item_model: minecraft:custom/overige/krestpack/armors/merrychristmas_boots_icon
+    name: Merrychristmas Boots Icon
+    equippable:
+      slot: FEET
+      asset_id: minecraft:merrychristmas
+  merrychristmas_chestplate_icon:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:custom/overige/krestpack/armors/merrychristmas_chestplate_icon
+    name: Merrychristmas Chestplate Icon
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:merrychristmas
+  merrychristmas_helmet_icon:
+    material: LEATHER_HELMET
+    item_model: minecraft:custom/overige/krestpack/armors/merrychristmas_helmet_icon
+    name: Merrychristmas Helmet Icon
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:merrychristmas
+  merrychristmas_leggings_icon:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:custom/overige/krestpack/armors/merrychristmas_leggings_icon
+    name: Merrychristmas Leggings Icon
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:merrychristmas
+  lilo_funko_groot:
+    material: PAPER
+    item_model: minecraft:custom/overige/liloenstitch/lilo_funko_groot
+    name: Lilo Funko Groot
+  lilostitch_funko_nieuw:
+    material: PAPER
+    item_model: minecraft:custom/overige/liloenstitch/lilostitch_funko_nieuw
+    name: Lilostitch Funko Nieuw
+  scrump_knuffel_hangend:
+    material: PAPER
+    item_model: minecraft:custom/overige/liloenstitch/scrump_knuffel_hangend
+    name: Scrump Knuffel Hangend
+  stitch_funko_groot:
+    material: PAPER
+    item_model: minecraft:custom/overige/liloenstitch/stitch_funko_groot
+    name: Stitch Funko Groot
+  tas_stitch:
+    material: PAPER
+    item_model: minecraft:custom/overige/liloenstitch/tas_stitch
+    name: Tas Stitch
+  overige_lucius_wand:
+    material: PAPER
+    item_model: minecraft:custom/overige/lucius_wand/lucius_wand
+    name: Overige Lucius Wand
+  luckyshard:
+    material: PAPER
+    item_model: minecraft:custom/overige/luckyshard/luckyshard
+    name: Luckyshard
+  coin:
+    material: PAPER
+    item_model: minecraft:custom/overige/mario2021/plat/coin
+    name: Coin
+  plat_egg:
+    material: PAPER
+    item_model: minecraft:custom/overige/mario2021/plat/egg
+    name: Plat Egg
+  flower:
+    material: PAPER
+    item_model: minecraft:custom/overige/mario2021/plat/flower
+    name: Flower
+  levelup:
+    material: PAPER
+    item_model: minecraft:custom/overige/mario2021/plat/levelup
+    name: Levelup
+  lucky:
+    material: PAPER
+    item_model: minecraft:custom/overige/mario2021/plat/lucky
+    name: Lucky
+  mario:
+    material: PAPER
+    item_model: minecraft:custom/overige/mario2021/plat/mario
+    name: Mario
+  ster:
+    material: PAPER
+    item_model: minecraft:custom/overige/mario2021/plat/ster
+    name: Ster
+  01-alakazam:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/01-alakazam
+    name: 01-alakazam
+  02-blastoise:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/02-blastoise
+    name: 02-blastoise
+  03-chansey:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/03-chansey
+    name: 03-chansey
+  04-charizard:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/04-charizard
+    name: 04-charizard
+  05-clefairy:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/05-clefairy
+    name: 05-clefairy
+  06-gyarados:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/06-gyarados
+    name: 06-gyarados
+  07-hitmonchan:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/07-hitmonchan
+    name: 07-hitmonchan
+  08-machamp:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/08-machamp
+    name: 08-machamp
+  09-magneton:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/09-magneton
+    name: 09-magneton
+  10-mewto:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/10-mewto
+    name: 10-mewto
+  11-nidoking:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/11-nidoking
+    name: 11-nidoking
+  12-ninetales:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/12-ninetales
+    name: 12-ninetales
+  13-poliwrath:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/13-poliwrath
+    name: 13-poliwrath
+  14-raichu:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/14-raichu
+    name: 14-raichu
+  15-venusaur:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/15-venusaur
+    name: 15-venusaur
+  16-zapdos:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/16-zapdos
+    name: 16-zapdos
+  17-beedrill:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/17-beedrill
+    name: 17-beedrill
+  18-dragonair:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/18-dragonair
+    name: 18-dragonair
+  19-dugtrio:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/19-dugtrio
+    name: 19-dugtrio
+  20-electrabuzz:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/20-electrabuzz
+    name: 20-electrabuzz
+  21-electrode:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/21-electrode
+    name: 21-electrode
+  22-pidgeotto:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/22-pidgeotto
+    name: 22-pidgeotto
+  23-arcanine:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/23-arcanine
+    name: 23-arcanine
+  24-charmeleon:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/24-charmeleon
+    name: 24-charmeleon
+  25-dewgong:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/25-dewgong
+    name: 25-dewgong
+  26-dratini:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/26-dratini
+    name: 26-dratini
+  27-farfetchd:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/27-farfetchd
+    name: 27-farfetchd
+  28-growlithe:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/28-growlithe
+    name: 28-growlithe
+  29-haunter:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/29-haunter
+    name: 29-haunter
+  30-ivysaur:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/30-ivysaur
+    name: 30-ivysaur
+  31-jynx:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/31-jynx
+    name: 31-jynx
+  32-kadabra:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/32-kadabra
+    name: 32-kadabra
+  33-kakuna:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/33-kakuna
+    name: 33-kakuna
+  34-machoke:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/34-machoke
+    name: 34-machoke
+  35-magikarp:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/35-magikarp
+    name: 35-magikarp
+  36-magmar:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/36-magmar
+    name: 36-magmar
+  37-nidorino:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/37-nidorino
+    name: 37-nidorino
+  38-poliwhirl:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/38-poliwhirl
+    name: 38-poliwhirl
+  39-porygon:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/39-porygon
+    name: 39-porygon
+  40-raticate:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/40-raticate
+    name: 40-raticate
+  41-seel:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/41-seel
+    name: 41-seel
+  42-wartortle:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/42-wartortle
+    name: 42-wartortle
+  43-abra:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/43-abra
+    name: 43-abra
+  44-bulbasaur:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/44-bulbasaur
+    name: 44-bulbasaur
+  45-caterpie:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/45-caterpie
+    name: 45-caterpie
+  46-charmander:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/46-charmander
+    name: 46-charmander
+  47-diglett:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/47-diglett
+    name: 47-diglett
+  48-doduo:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/48-doduo
+    name: 48-doduo
+  49-drowzee:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/49-drowzee
+    name: 49-drowzee
+  50-gastly:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/50-gastly
+    name: 50-gastly
+  51-koffing:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/51-koffing
+    name: 51-koffing
+  52-magemite:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/52-magemite
+    name: 52-magemite
+  53-machop:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/53-machop
+    name: 53-machop
+  54-metapod:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/54-metapod
+    name: 54-metapod
+  55-nidoran:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/55-nidoran
+    name: 55-nidoran
+  56-onix:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/56-onix
+    name: 56-onix
+  57-pidgey:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/57-pidgey
+    name: 57-pidgey
+  58-pikachu:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/58-pikachu
+    name: 58-pikachu
+  59-poliwag:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/59-poliwag
+    name: 59-poliwag
+  60-ponyta:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/60-ponyta
+    name: 60-ponyta
+  61-rattata:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/61-rattata
+    name: 61-rattata
+  62-sandshrew:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/62-sandshrew
+    name: 62-sandshrew
+  63-squirtle:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/63-squirtle
+    name: 63-squirtle
+  64-starmie:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/64-starmie
+    name: 64-starmie
+  65-staryu:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/65-staryu
+    name: 65-staryu
+  66-tangela:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/66-tangela
+    name: 66-tangela
+  67-voltorb:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/67-voltorb
+    name: 67-voltorb
+  68-vulpix:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/68-vulpix
+    name: 68-vulpix
+  69-weedle:
+    material: PAPER
+    item_model: minecraft:custom/overige/newpokemoncards/69-weedle
+    name: 69-weedle
+  oorkonde:
+    material: PAPER
+    item_model: minecraft:custom/overige/oorkonde/oorkonde
+    name: Oorkonde
+  stop_bord:
+    material: PAPER
+    item_model: minecraft:custom/overige/paaltjes_verkeer/stop_bord
+    name: Stop Bord
+  paasbags_bunnybackpack:
+    material: PAPER
+    item_model: minecraft:custom/overige/paasbags/bunnybackpack
+    name: Paasbags Bunnybackpack
+  paasbags_duckbackpack:
+    material: PAPER
+    item_model: minecraft:custom/overige/paasbags/duckbackpack
+    name: Paasbags Duckbackpack
+  paasbags_frogbackpack:
+    material: PAPER
+    item_model: minecraft:custom/overige/paasbags/frogbackpack
+    name: Paasbags Frogbackpack
+  paasbags_mousebackpack:
+    material: PAPER
+    item_model: minecraft:custom/overige/paasbags/mousebackpack
+    name: Paasbags Mousebackpack
+  paasbags_penguinbackpack:
+    material: PAPER
+    item_model: minecraft:custom/overige/paasbags/penguinbackpack
+    name: Paasbags Penguinbackpack
+  paasbags_pigbackpack:
+    material: PAPER
+    item_model: minecraft:custom/overige/paasbags/pigbackpack
+    name: Paasbags Pigbackpack
+  pas_stockmarket:
+    material: PAPER
+    item_model: minecraft:custom/overige/pas_stockmarket/pas_stockmarket
+    name: Pas Stockmarket
+  sanderdepinquinpiston:
+    material: PAPER
+    item_model: minecraft:custom/overige/pistonheads/sanderdepinquinpiston
+    name: Sanderdepinquinpiston
+  nm_plushie_alivepond:
+    material: PAPER
+    item_model: minecraft:custom/overige/plushies/nm_plushie_alivepond
+    name: Nm Plushie Alivepond
+  nm_plushie_alloy_boy:
+    material: PAPER
+    item_model: minecraft:custom/overige/plushies/nm_plushie_alloy_boy
+    name: Nm Plushie Alloy Boy
+  nm_plushie_awesome_guy:
+    material: PAPER
+    item_model: minecraft:custom/overige/plushies/nm_plushie_awesome_guy
+    name: Nm Plushie Awesome Guy
+  nm_plushie_bug_boy:
+    material: PAPER
+    item_model: minecraft:custom/overige/plushies/nm_plushie_bug_boy
+    name: Nm Plushie Bug Boy
+  nm_plushie_colonel_arkansas:
+    material: PAPER
+    item_model: minecraft:custom/overige/plushies/nm_plushie_colonel_arkansas
+    name: Nm Plushie Colonel Arkansas
+  nm_plushie_eeper:
+    material: PAPER
+    item_model: minecraft:custom/overige/plushies/nm_plushie_eeper
+    name: Nm Plushie Eeper
+  nm_plushie_glingo:
+    material: PAPER
+    item_model: minecraft:custom/overige/plushies/nm_plushie_glingo
+    name: Nm Plushie Glingo
+  nm_plushie_honey_badger:
+    material: PAPER
+    item_model: minecraft:custom/overige/plushies/nm_plushie_honey_badger
+    name: Nm Plushie Honey Badger
+  nm_plushie_lieu_carer:
+    material: PAPER
+    item_model: minecraft:custom/overige/plushies/nm_plushie_lieu_carer
+    name: Nm Plushie Lieu Carer
+  nm_plushie_lithgow:
+    material: PAPER
+    item_model: minecraft:custom/overige/plushies/nm_plushie_lithgow
+    name: Nm Plushie Lithgow
+  nm_plushie_low_velocity:
+    material: PAPER
+    item_model: minecraft:custom/overige/plushies/nm_plushie_low_velocity
+    name: Nm Plushie Low Velocity
+  nm_plushie_mild_salamander:
+    material: PAPER
+    item_model: minecraft:custom/overige/plushies/nm_plushie_mild_salamander
+    name: Nm Plushie Mild Salamander
+  nm_plushie_night_bat:
+    material: PAPER
+    item_model: minecraft:custom/overige/plushies/nm_plushie_night_bat
+    name: Nm Plushie Night Bat
+  nm_plushie_odin:
+    material: PAPER
+    item_model: minecraft:custom/overige/plushies/nm_plushie_odin
+    name: Nm Plushie Odin
+  nm_plushie_pulse:
+    material: PAPER
+    item_model: minecraft:custom/overige/plushies/nm_plushie_pulse
+    name: Nm Plushie Pulse
+  nm_plushie_rawrst:
+    material: PAPER
+    item_model: minecraft:custom/overige/plushies/nm_plushie_rawrst
+    name: Nm Plushie Rawrst
+  nm_plushie_spiriquack:
+    material: PAPER
+    item_model: minecraft:custom/overige/plushies/nm_plushie_spiriquack
+    name: Nm Plushie Spiriquack
+  nm_plushie_the_hunk:
+    material: PAPER
+    item_model: minecraft:custom/overige/plushies/nm_plushie_the_hunk
+    name: Nm Plushie The Hunk
+  nm_plushie_umbreller:
+    material: PAPER
+    item_model: minecraft:custom/overige/plushies/nm_plushie_umbreller
+    name: Nm Plushie Umbreller
+  nm_plushie_wof:
+    material: PAPER
+    item_model: minecraft:custom/overige/plushies/nm_plushie_wof
+    name: Nm Plushie Wof
+  plushies_plushie_angel:
+    material: PAPER
+    item_model: minecraft:custom/overige/plushies/plushie_angel
+    name: Plushies Plushie Angel
+  plushies_plushie_flamingo:
+    material: PAPER
+    item_model: minecraft:custom/overige/plushies/plushie_flamingo
+    name: Plushies Plushie Flamingo
+  plushies_plushie_kuiken:
+    material: PAPER
+    item_model: minecraft:custom/overige/plushies/plushie_kuiken
+    name: Plushies Plushie Kuiken
+  plushies_plushie_rodepanda:
+    material: PAPER
+    item_model: minecraft:custom/overige/plushies/plushie_rodepanda
+    name: Plushies Plushie Rodepanda
+  plushies_plushie_zebra:
+    material: PAPER
+    item_model: minecraft:custom/overige/plushies/plushie_zebra
+    name: Plushies Plushie Zebra
+  02-blastoise_silver:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/02-blastoise_silver
+    name: 02-blastoise Silver
+  04-charizard_goud:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/04-charizard_goud
+    name: 04-charizard Goud
+  06-gyarados_silver:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/06-gyarados_silver
+    name: 06-gyarados Silver
+  12-ninetales_silver:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/12-ninetales_silver
+    name: 12-ninetales Silver
+  13-poliwrath_silver:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/13-poliwrath_silver
+    name: 13-poliwrath Silver
+  31-jynx_goud:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/31-jynx_goud
+    name: 31-jynx Goud
+  36-magmar_silver:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/36-magmar_silver
+    name: 36-magmar Silver
+  44-bulbasaur_silver:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/44-bulbasaur_silver
+    name: 44-bulbasaur Silver
+  46-charmander_goud:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/46-charmander_goud
+    name: 46-charmander Goud
+  49-drowzee_goud:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/49-drowzee_goud
+    name: 49-drowzee Goud
+  50-gastly_goud:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/50-gastly_goud
+    name: 50-gastly Goud
+  51-koffing_goud:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/51-koffing_goud
+    name: 51-koffing Goud
+  52-magemite_silver:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/52-magemite_silver
+    name: 52-magemite Silver
+  53-machop_goud:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/53-machop_goud
+    name: 53-machop Goud
+  55-nidoran_silver:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/55-nidoran_silver
+    name: 55-nidoran Silver
+  56-onix_goud:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/56-onix_goud
+    name: 56-onix Goud
+  58-pikachu_goud:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/58-pikachu_goud
+    name: 58-pikachu Goud
+  60-ponyta_goud:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/60-ponyta_goud
+    name: 60-ponyta Goud
+  64-starmie_silver:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/64-starmie_silver
+    name: 64-starmie Silver
+  67-voltorb_silver:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/67-voltorb_silver
+    name: 67-voltorb Silver
+  68-vulpix_goud:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/68-vulpix_goud
+    name: 68-vulpix Goud
+  69-weedle_silver:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/69-weedle_silver
+    name: 69-weedle Silver
+  crafterjaydancard:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/crafterjaydancard
+    name: Crafterjaydancard
+  daanhollandcard:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/daanhollandcard
+    name: Daanhollandcard
+  dtclejcard:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/dtclejcard
+    name: Dtclejcard
+  dtclejcard_black:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/dtclejcard_black
+    name: Dtclejcard Black
+  duffy13card:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/duffy13card
+    name: Duffy13card
+  jvvideaytcard:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/jvvideaytcard
+    name: Jvvideaytcard
+  king-dusdavid:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/king-dusdavid
+    name: King-dusdavid
+  lacratuscard:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/lacratuscard
+    name: Lacratuscard
+  mamadepoescard:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/mamadepoescard
+    name: Mamadepoescard
+  maxnlgamercard:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/maxnlgamercard
+    name: Maxnlgamercard
+  melizrcard:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/melizrcard
+    name: Melizrcard
+  pokemonaarde:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/pokemonaarde
+    name: Pokemonaarde
+  pokemonalex1000gamer:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/pokemonalex1000gamer
+    name: Pokemonalex1000gamer
+  pokemoncardkennykipp:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/pokemoncardkennykipp
+    name: Pokemoncardkennykipp
+  pokemoncascomp:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/pokemoncascomp
+    name: Pokemoncascomp
+  pokemonclaudia17:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/pokemonclaudia17
+    name: Pokemonclaudia17
+  pokemondaphnetiger:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/pokemondaphnetiger
+    name: Pokemondaphnetiger
+  pokemonditisluuk:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/pokemonditisluuk
+    name: Pokemonditisluuk
+  pokemondyrenza:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/pokemondyrenza
+    name: Pokemondyrenza
+  pokemonexplorertje:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/pokemonexplorertje
+    name: Pokemonexplorertje
+  pokemonfairygirl1984:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/pokemonfairygirl1984
+    name: Pokemonfairygirl1984
+  pokemonfairygirl1984_black:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/pokemonfairygirl1984_black
+    name: Pokemonfairygirl1984 Black
+  pokemonkaart_crafterjaydan:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/pokemonkaart_crafterjaydan
+    name: Pokemonkaart Crafterjaydan
+  pokemonkaart_ivytjuh:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/pokemonkaart_ivytjuh
+    name: Pokemonkaart Ivytjuh
+  pokemonkaart_l1mburg3r:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/pokemonkaart_l1mburg3r
+    name: Pokemonkaart L1mburg3r
+  pokemonkaart_thijmentv:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/pokemonkaart_thijmentv
+    name: Pokemonkaart Thijmentv
+  pokemonkenny14000:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/pokemonkenny14000
+    name: Pokemonkenny14000
+  pokemonkenny14000_black:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/pokemonkenny14000_black
+    name: Pokemonkenny14000 Black
+  pokemonkenny14000_kerst:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/pokemonkenny14000_kerst
+    name: Pokemonkenny14000 Kerst
+  pokemonkobeva:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/pokemonkobeva
+    name: Pokemonkobeva
+  pokemonlarrsss:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/pokemonlarrsss
+    name: Pokemonlarrsss
+  pokemonmariska:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/pokemonmariska
+    name: Pokemonmariska
+  pokemonmeikeddg:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/pokemonmeikeddg
+    name: Pokemonmeikeddg
+  pokemonpizzabox:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/pokemonpizzabox
+    name: Pokemonpizzabox
+  pokemonpizzabox_kerst:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/pokemonpizzabox_kerst
+    name: Pokemonpizzabox Kerst
+  pokemonra4004:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/pokemonra4004
+    name: Pokemonra4004
+  pokemonschattebout:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/pokemonschattebout
+    name: Pokemonschattebout
+  pokemonstroopwafel:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/pokemonstroopwafel
+    name: Pokemonstroopwafel
+  pokemonthewiz:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/pokemonthewiz
+    name: Pokemonthewiz
+  pokemonthewiz_black:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/pokemonthewiz_black
+    name: Pokemonthewiz Black
+  pokemontibo16:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/pokemontibo16
+    name: Pokemontibo16
+  pokemonxhake:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/pokemonxhake
+    name: Pokemonxhake
+  r3lcard:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/r3lcard
+    name: R3lcard
+  redmaniaccard:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/redmaniaccard
+    name: Redmaniaccard
+  robertvdm7card:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/robertvdm7card
+    name: Robertvdm7card
+  stefan_076card:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/stefan_076card
+    name: Stefan 076card
+  tranxcard:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/tranxcard
+    name: Tranxcard
+  willembouwenscard:
+    material: PAPER
+    item_model: minecraft:custom/overige/pokemon_kaarten/willembouwenscard
+    name: Willembouwenscard
+  4_25raket:
+    material: PAPER
+    item_model: minecraft:custom/overige/raket/4_25raket
+    name: 4 25raket
+  painting_big_aurora:
+    material: PAPER
+    item_model: minecraft:custom/overige/schilderijen/bigpainting/painting_big_aurora
+    name: Painting Big Aurora
+  easelnew_painting-doggo:
+    material: PAPER
+    item_model: minecraft:custom/overige/schilderijen/easelnew/painting-doggo
+    name: Easelnew Painting-doggo
+  painting-wide-21:
+    material: PAPER
+    item_model: minecraft:custom/overige/schilderijen/easelnew/painting-wide-21
+    name: Painting-wide-21
+  painting-paard:
+    material: PAPER
+    item_model: minecraft:custom/overige/schilderijen/easeltall2/painting-paard
+    name: Painting-paard
+  painting-nft-1:
+    material: PAPER
+    item_model: minecraft:custom/overige/schilderijen/nftsquare/painting-nft-1
+    name: Painting-nft-1
+  painting-nft-4:
+    material: PAPER
+    item_model: minecraft:custom/overige/schilderijen/nfttall/painting-nft-4
+    name: Painting-nft-4
+  painting-nft-pokemon:
+    material: PAPER
+    item_model: minecraft:custom/overige/schilderijen/nftwide/painting-nft-pokemon
+    name: Painting-nft-pokemon
+  painting-tweeluik_-_copy:
+    material: PAPER
+    item_model: minecraft:custom/overige/schilderijen/paintingwide/painting-tweeluik_-_copy
+    name: Painting-tweeluik - Copy
+  nietvanzelf_sign:
+    material: PAPER
+    item_model: minecraft:custom/overige/sign/nietvanzelf_sign
+    name: Nietvanzelf Sign
+  schietop_sign:
+    material: PAPER
+    item_model: minecraft:custom/overige/sign/schietop_sign
+    name: Schietop Sign
+  wijwillen_sign:
+    material: PAPER
+    item_model: minecraft:custom/overige/sign/wijwillen_sign
+    name: Wijwillen Sign
+  sims_green:
+    material: PAPER
+    item_model: minecraft:custom/overige/sims/sims_green
+    name: Sims Green
+  sims_lightblue:
+    material: PAPER
+    item_model: minecraft:custom/overige/sims/sims_lightblue
+    name: Sims Lightblue
+  sims_orange:
+    material: PAPER
+    item_model: minecraft:custom/overige/sims/sims_orange
+    name: Sims Orange
+  sims_purple:
+    material: PAPER
+    item_model: minecraft:custom/overige/sims/sims_purple
+    name: Sims Purple
+  sims_red:
+    material: PAPER
+    item_model: minecraft:custom/overige/sims/sims_red
+    name: Sims Red
+  sims_roze:
+    material: PAPER
+    item_model: minecraft:custom/overige/sims/sims_roze
+    name: Sims Roze
+  sims_yellow:
+    material: PAPER
+    item_model: minecraft:custom/overige/sims/sims_yellow
+    name: Sims Yellow
+  specialitems_blikje_gunpowder:
+    material: PAPER
+    item_model: minecraft:custom/overige/specialitems/blikje_gunpowder
+    name: Specialitems Blikje Gunpowder
+  specialitems_blikje_spijkers:
+    material: PAPER
+    item_model: minecraft:custom/overige/specialitems/blikje_spijkers
+    name: Specialitems Blikje Spijkers
+  bolletjetouw:
+    material: PAPER
+    item_model: minecraft:custom/overige/specialitems/bolletjetouw
+    name: Bolletjetouw
+  specialitems_coal_klompje:
+    material: PAPER
+    item_model: minecraft:custom/overige/specialitems/coal_klompje
+    name: Specialitems Coal Klompje
+  specialitems_fruitschaal:
+    material: PAPER
+    item_model: minecraft:custom/overige/specialitems/fruitschaal
+    name: Specialitems Fruitschaal
+  gunpowder_item:
+    material: PAPER
+    item_model: minecraft:custom/overige/specialitems/gunpowder_item
+    name: Gunpowder Item
+  specialitems_houtenblok:
+    material: PAPER
+    item_model: minecraft:custom/overige/specialitems/houtenblok
+    name: Specialitems Houtenblok
+  specialitems_houtenplank:
+    material: PAPER
+    item_model: minecraft:custom/overige/specialitems/houtenplank
+    name: Specialitems Houtenplank
+  specialitems_ijzerklompje:
+    material: PAPER
+    item_model: minecraft:custom/overige/specialitems/ijzerklompje
+    name: Specialitems Ijzerklompje
+  specialitems_ijzerstaaf:
+    material: PAPER
+    item_model: minecraft:custom/overige/specialitems/ijzerstaaf
+    name: Specialitems Ijzerstaaf
+  specialitems_koperklompje:
+    material: PAPER
+    item_model: minecraft:custom/overige/specialitems/koperklompje
+    name: Specialitems Koperklompje
+  specialitems_koperstaaf:
+    material: PAPER
+    item_model: minecraft:custom/overige/specialitems/koperstaaf
+    name: Specialitems Koperstaaf
+  specialitems_normal_huls:
+    material: PAPER
+    item_model: minecraft:custom/overige/specialitems/normal_huls
+    name: Specialitems Normal Huls
+  papier_item:
+    material: PAPER
+    item_model: minecraft:custom/overige/specialitems/papier_item
+    name: Papier Item
+  specialitems_shotgun_huls:
+    material: PAPER
+    item_model: minecraft:custom/overige/specialitems/shotgun_huls
+    name: Specialitems Shotgun Huls
+  specialitems_sniper_huls:
+    material: PAPER
+    item_model: minecraft:custom/overige/specialitems/sniper_huls
+    name: Specialitems Sniper Huls
+  overige_staff:
+    material: PAPER
+    item_model: minecraft:custom/overige/staff/staff
+    name: Overige Staff
+  donald_strip:
+    material: PAPER
+    item_model: minecraft:custom/overige/texas/donald_strip
+    name: Donald Strip
+  luckyluke_strip:
+    material: PAPER
+    item_model: minecraft:custom/overige/texas/luckyluke_strip
+    name: Luckyluke Strip
+  suskeenwiske_strip:
+    material: PAPER
+    item_model: minecraft:custom/overige/texas/suskeenwiske_strip
+    name: Suskeenwiske Strip
+  cocaine_crystal:
+    material: PAPER
+    item_model: minecraft:custom/overige/tortuga/cocaine_crystal
+    name: Cocaine Crystal
+  medicijnspuit:
+    material: PAPER
+    item_model: minecraft:custom/overige/tortuga/medicijnspuit
+    name: Medicijnspuit
+  pirate_coin_bronze:
+    material: PAPER
+    item_model: minecraft:custom/overige/tortuga/pirate_coin_bronze
+    name: Pirate Coin Bronze
+  pirate_coin_diamond:
+    material: PAPER
+    item_model: minecraft:custom/overige/tortuga/pirate_coin_diamond
+    name: Pirate Coin Diamond
+  pirate_coin_gold:
+    material: PAPER
+    item_model: minecraft:custom/overige/tortuga/pirate_coin_gold
+    name: Pirate Coin Gold
+  pirate_coin_silver:
+    material: PAPER
+    item_model: minecraft:custom/overige/tortuga/pirate_coin_silver
+    name: Pirate Coin Silver
+  regenlaars:
+    material: PAPER
+    item_model: minecraft:custom/overige/tortuga/regenlaars
+    name: Regenlaars
+  tortuga_coin:
+    material: PAPER
+    item_model: minecraft:custom/overige/tortuga/tortuga_coin
+    name: Tortuga Coin
+  tortuga_coin_brons:
+    material: PAPER
+    item_model: minecraft:custom/overige/tortuga/tortuga_coin_brons
+    name: Tortuga Coin Brons
+  tortuga_coin_diamond:
+    material: PAPER
+    item_model: minecraft:custom/overige/tortuga/tortuga_coin_diamond
+    name: Tortuga Coin Diamond
+  tortuga_coin_gold:
+    material: PAPER
+    item_model: minecraft:custom/overige/tortuga/tortuga_coin_gold
+    name: Tortuga Coin Gold
+  triviantblauw:
+    material: PAPER
+    item_model: minecraft:custom/overige/triviant/triviantblauw
+    name: Triviantblauw
+  triviantgeel:
+    material: PAPER
+    item_model: minecraft:custom/overige/triviant/triviantgeel
+    name: Triviantgeel
+  triviantgreen:
+    material: PAPER
+    item_model: minecraft:custom/overige/triviant/triviantgreen
+    name: Triviantgreen
+  triviantoranje:
+    material: PAPER
+    item_model: minecraft:custom/overige/triviant/triviantoranje
+    name: Triviantoranje
+  triviantpaars:
+    material: PAPER
+    item_model: minecraft:custom/overige/triviant/triviantpaars
+    name: Triviantpaars
+  triviantpink:
+    material: PAPER
+    item_model: minecraft:custom/overige/triviant/triviantpink
+    name: Triviantpink
+  valentijn_sword:
+    material: GOLDEN_SWORD
+    item_model: minecraft:custom/overige/valentijnsword/valentijn_sword
+    name: Valentijn Sword
+  500euro_zilver:
+    material: PAPER
+    item_model: minecraft:custom/overige/vergulde_icons/500euro_zilver
+    name: 500euro Zilver
+  graycoin_zilver:
+    material: PAPER
+    item_model: minecraft:custom/overige/vergulde_icons/graycoin_zilver
+    name: Graycoin Zilver
+  supershard_zilver:
+    material: PAPER
+    item_model: minecraft:custom/overige/vergulde_icons/supershard_zilver
+    name: Supershard Zilver
+  vergulde_chestplate:
+    material: PAPER
+    item_model: minecraft:custom/overige/vergulde_icons/vergulde_chestplate
+    name: Vergulde Chestplate
+  vlag_antwerpen:
+    material: PAPER
+    item_model: minecraft:custom/overige/vlag_op_stok/vlag_antwerpen
+    name: Vlag Antwerpen
+  vlag_drenthe:
+    material: PAPER
+    item_model: minecraft:custom/overige/vlag_op_stok/vlag_drenthe
+    name: Vlag Drenthe
+  vlag_flevoland:
+    material: PAPER
+    item_model: minecraft:custom/overige/vlag_op_stok/vlag_flevoland
+    name: Vlag Flevoland
+  vlag_friesland:
+    material: PAPER
+    item_model: minecraft:custom/overige/vlag_op_stok/vlag_friesland
+    name: Vlag Friesland
+  vlag_gelderland:
+    material: PAPER
+    item_model: minecraft:custom/overige/vlag_op_stok/vlag_gelderland
+    name: Vlag Gelderland
+  vlag_groningen:
+    material: PAPER
+    item_model: minecraft:custom/overige/vlag_op_stok/vlag_groningen
+    name: Vlag Groningen
+  vlag_henegouwen:
+    material: PAPER
+    item_model: minecraft:custom/overige/vlag_op_stok/vlag_henegouwen
+    name: Vlag Henegouwen
+  vlag_limburg:
+    material: PAPER
+    item_model: minecraft:custom/overige/vlag_op_stok/vlag_limburg
+    name: Vlag Limburg
+  vlag_limburgbelgie:
+    material: PAPER
+    item_model: minecraft:custom/overige/vlag_op_stok/vlag_limburgbelgie
+    name: Vlag Limburgbelgie
+  vlag_luik:
+    material: PAPER
+    item_model: minecraft:custom/overige/vlag_op_stok/vlag_luik
+    name: Vlag Luik
+  vlag_luxemburg:
+    material: PAPER
+    item_model: minecraft:custom/overige/vlag_op_stok/vlag_luxemburg
+    name: Vlag Luxemburg
+  vlag_namen:
+    material: PAPER
+    item_model: minecraft:custom/overige/vlag_op_stok/vlag_namen
+    name: Vlag Namen
+  vlag_noordbrabant:
+    material: PAPER
+    item_model: minecraft:custom/overige/vlag_op_stok/vlag_noordbrabant
+    name: Vlag Noordbrabant
+  vlag_noordholland:
+    material: PAPER
+    item_model: minecraft:custom/overige/vlag_op_stok/vlag_noordholland
+    name: Vlag Noordholland
+  vlag_oostvlaanderen:
+    material: PAPER
+    item_model: minecraft:custom/overige/vlag_op_stok/vlag_oostvlaanderen
+    name: Vlag Oostvlaanderen
+  vlag_overijssel:
+    material: PAPER
+    item_model: minecraft:custom/overige/vlag_op_stok/vlag_overijssel
+    name: Vlag Overijssel
+  vlag_utrecht:
+    material: PAPER
+    item_model: minecraft:custom/overige/vlag_op_stok/vlag_utrecht
+    name: Vlag Utrecht
+  vlag_vlaamsbrabant:
+    material: PAPER
+    item_model: minecraft:custom/overige/vlag_op_stok/vlag_vlaamsbrabant
+    name: Vlag Vlaamsbrabant
+  vlag_waalsbrabant:
+    material: PAPER
+    item_model: minecraft:custom/overige/vlag_op_stok/vlag_waalsbrabant
+    name: Vlag Waalsbrabant
+  vlag_westvlaanderen:
+    material: PAPER
+    item_model: minecraft:custom/overige/vlag_op_stok/vlag_westvlaanderen
+    name: Vlag Westvlaanderen
+  vlag_zeeland:
+    material: PAPER
+    item_model: minecraft:custom/overige/vlag_op_stok/vlag_zeeland
+    name: Vlag Zeeland
+  vlag_zuidholland:
+    material: PAPER
+    item_model: minecraft:custom/overige/vlag_op_stok/vlag_zuidholland
+    name: Vlag Zuidholland
+  giraffehoofd:
+    material: PAPER
+    item_model: minecraft:custom/overige/wanddeco/giraffehoofd
+    name: Giraffehoofd
+  herthoofd:
+    material: PAPER
+    item_model: minecraft:custom/overige/wanddeco/herthoofd
+    name: Herthoofd
+  zebrahoofd:
+    material: PAPER
+    item_model: minecraft:custom/overige/wanddeco/zebrahoofd
+    name: Zebrahoofd
+  1_rolexpink:
+    material: PAPER
+    item_model: minecraft:custom/overige/watches/1/rolexpink
+    name: 1 Rolexpink
+  wheelcoin:
+    material: PAPER
+    item_model: minecraft:custom/overige/wheelcoin/wheelcoin
+    name: Wheelcoin
+  pokeball:
+    material: PAPER
+    item_model: minecraft:custom/overige/yoshi/pokeball
+    name: Pokeball
+  yoshiegg:
+    material: PAPER
+    item_model: minecraft:custom/overige/yoshi/yoshiegg
+    name: Yoshiegg
+  giel_chestplate_icon:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:custom/overige/youtube/giel_shirt/giel_chestplate_icon
+    name: Giel Chestplate Icon
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:giel

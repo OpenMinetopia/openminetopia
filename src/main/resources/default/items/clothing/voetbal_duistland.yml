@@ -1,0 +1,23 @@
+namespace: clothing
+items:
+  voetbal_duistland_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/voetbal_duistland/boots
+    name: Voetbal Duistland Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:voetbal_duitsland
+  voetbal_duistland_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/voetbal_duistland/chestplate
+    name: Voetbal Duistland Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:voetbal_duitsland
+  voetbal_duistland_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/voetbal_duistland/leggings
+    name: Voetbal Duistland Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:voetbal_duitsland

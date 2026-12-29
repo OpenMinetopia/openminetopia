@@ -1,0 +1,10 @@
+namespace: prison
+items:
+  bronze_prisoncoin:
+    material: PAPER
+    item_model: minecraft:custom/prison/bronze_prisoncoin
+    name: Bronze Prisoncoin
+  zilveren_prisoncoin:
+    material: PAPER
+    item_model: minecraft:custom/prison/zilveren_prisoncoin
+    name: Zilveren Prisoncoin

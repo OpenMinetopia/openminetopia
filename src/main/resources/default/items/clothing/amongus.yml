@@ -1,0 +1,254 @@
+namespace: clothing
+items:
+  amongus_geel_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/amongus/amongus_geel_boots
+    name: Amongus Geel Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:amongus_geel
+  amongus_geel_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/amongus/amongus_geel_chestplate
+    name: Amongus Geel Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:amongus_geel
+  amongus_geel_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/amongus/amongus_geel_helmet
+    name: Amongus Geel Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:amongus_geel
+  amongus_geel_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/amongus/amongus_geel_leggings
+    name: Amongus Geel Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:amongus_geel
+  amongus_groen_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/amongus/amongus_groen_boots
+    name: Amongus Groen Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:amongus_groen
+  amongus_groen_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/amongus/amongus_groen_chestplate
+    name: Amongus Groen Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:amongus_groen
+  amongus_groen_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/amongus/amongus_groen_helmet
+    name: Amongus Groen Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:amongus_groen
+  amongus_groen_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/amongus/amongus_groen_leggings
+    name: Amongus Groen Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:amongus_groen
+  amongus_lichtblauw_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/amongus/amongus_lichtblauw_boots
+    name: Amongus Lichtblauw Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:amongus_lichtblauw
+  amongus_lichtblauw_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/amongus/amongus_lichtblauw_chestplate
+    name: Amongus Lichtblauw Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:amongus_lichtblauw
+  amongus_lichtblauw_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/amongus/amongus_lichtblauw_helmet
+    name: Amongus Lichtblauw Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:amongus_lichtblauw
+  amongus_lichtblauw_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/amongus/amongus_lichtblauw_leggings
+    name: Amongus Lichtblauw Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:amongus_lichtblauw
+  amongus_oranje_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/amongus/amongus_oranje_boots
+    name: Amongus Oranje Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:amongus_oranje
+  amongus_oranje_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/amongus/amongus_oranje_chestplate
+    name: Amongus Oranje Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:amongus_oranje
+  amongus_oranje_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/amongus/amongus_oranje_helmet
+    name: Amongus Oranje Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:amongus_oranje
+  amongus_oranje_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/amongus/amongus_oranje_leggings
+    name: Amongus Oranje Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:amongus_oranje
+  amongus_rood_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/amongus/amongus_rood_boots
+    name: Amongus Rood Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:amongus_rood
+  amongus_rood_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/amongus/amongus_rood_chestplate
+    name: Amongus Rood Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:amongus_rood
+  amongus_rood_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/amongus/amongus_rood_helmet
+    name: Amongus Rood Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:amongus_rood
+  amongus_rood_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/amongus/amongus_rood_leggings
+    name: Amongus Rood Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:amongus_rood
+  amongus_roze_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/amongus/amongus_roze_boots
+    name: Amongus Roze Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:amongus_roze
+  amongus_roze_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/amongus/amongus_roze_chestplate
+    name: Amongus Roze Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:amongus_roze
+  amongus_roze_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/amongus/amongus_roze_helmet
+    name: Amongus Roze Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:amongus_roze
+  amongus_roze_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/amongus/amongus_roze_leggings
+    name: Amongus Roze Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:amongus_roze
+  amongus_shady_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/amongus/amongus_shady_boots
+    name: Amongus Shady Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:amongus_shady
+  amongus_shady_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/amongus/amongus_shady_chestplate
+    name: Amongus Shady Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:amongus_shady
+  amongus_shady_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/amongus/amongus_shady_helmet
+    name: Amongus Shady Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:amongus_shady
+  amongus_shady_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/amongus/amongus_shady_leggings
+    name: Amongus Shady Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:amongus_shady
+  amongus_wit_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/amongus/amongus_wit_boots
+    name: Amongus Wit Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:amongus_wit
+  amongus_wit_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/amongus/amongus_wit_chestplate
+    name: Amongus Wit Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:amongus_wit
+  amongus_wit_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/amongus/amongus_wit_helmet
+    name: Amongus Wit Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:amongus_wit
+  amongus_wit_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/amongus/amongus_wit_leggings
+    name: Amongus Wit Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:amongus_wit
+  amongus_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/amongus/boots
+    name: Amongus Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:amongus
+  amongus_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/amongus/chestplate
+    name: Amongus Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:amongus
+  amongus_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/amongus/helmet
+    name: Amongus Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:amongus
+  amongus_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/amongus/leggings
+    name: Amongus Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:amongus

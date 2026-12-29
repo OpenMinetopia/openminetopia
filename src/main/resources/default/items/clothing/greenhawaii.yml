@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  greenhawaii_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/greenhawaii/boots
+    name: Greenhawaii Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:greenhawaii
+  greenhawaii_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/greenhawaii/chestplate
+    name: Greenhawaii Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:greenhawaii
+  greenhawaii_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/greenhawaii/helmet
+    name: Greenhawaii Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:greenhawaii
+  greenhawaii_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/greenhawaii/leggings
+    name: Greenhawaii Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:greenhawaii

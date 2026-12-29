@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  woodgreendiamond_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/woodgreendiamond/boots
+    name: Woodgreendiamond Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:woodgreendiamond
+  woodgreendiamond_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/woodgreendiamond/chestplate
+    name: Woodgreendiamond Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:woodgreendiamond
+  woodgreendiamond_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/woodgreendiamond/helmet
+    name: Woodgreendiamond Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:woodgreendiamond
+  woodgreendiamond_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/woodgreendiamond/leggings
+    name: Woodgreendiamond Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:woodgreendiamond

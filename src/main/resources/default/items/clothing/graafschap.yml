@@ -1,0 +1,9 @@
+namespace: clothing
+items:
+  graafschap_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/graafschap/chestplate
+    name: Graafschap Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:graafschap

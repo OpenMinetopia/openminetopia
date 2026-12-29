@@ -1,0 +1,16 @@
+namespace: clothing
+items:
+  he_en_she_is_mine_shirt_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/he_en_she_is_mine_shirt/chestplate
+    name: He En She Is Mine Shirt Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:he_is_mine
+  she_is_mine_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/he_en_she_is_mine_shirt/she_is_mine_chestplate
+    name: She Is Mine Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:she_is_mine

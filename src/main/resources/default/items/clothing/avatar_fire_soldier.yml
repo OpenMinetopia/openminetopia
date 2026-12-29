@@ -21,3 +21,13 @@ items:
     equippable:
       slot: FEET
       asset_id: minecraft:avatar_fire_soldier
+  firenation_soldier_arms:
+    material: PAPER
+    item_model: minecraft:armor/avatar_fire_soldier/firenation_soldier_arms
+    name: Firenation Soldier Arms
+  firenation_soldier_helmet:
+    material: PAPER
+    item_model: minecraft:armor/avatar_fire_soldier/firenation_soldier_helmet
+    name: Firenation Soldier Helmet
+    equippable:
+      slot: HEAD

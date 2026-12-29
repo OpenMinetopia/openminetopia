@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  rusty_iron_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/rusty_iron/boots
+    name: Rusty Iron Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:rusty_iron
+  rusty_iron_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/rusty_iron/chestplate
+    name: Rusty Iron Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:rusty_iron
+  rusty_iron_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/rusty_iron/helmet
+    name: Rusty Iron Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:rusty_iron
+  rusty_iron_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/rusty_iron/leggings
+    name: Rusty Iron Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:rusty_iron

@@ -21,3 +21,7 @@ items:
     equippable:
       slot: FEET
       asset_id: minecraft:dipsy
+  mt_dipsy_head:
+    material: PAPER
+    item_model: minecraft:armor/dipsy/mt_dipsy_head
+    name: Mt Dipsy Head

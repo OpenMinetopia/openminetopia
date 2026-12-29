@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  redstonemtn_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/redstonemtn/boots
+    name: Redstonemtn Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:redstonemtn
+  redstonemtn_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/redstonemtn/chestplate
+    name: Redstonemtn Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:redstonemtn
+  redstonemtn_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/redstonemtn/helmet
+    name: Redstonemtn Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:redstonemtn
+  redstonemtn_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/redstonemtn/leggings
+    name: Redstonemtn Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:redstonemtn

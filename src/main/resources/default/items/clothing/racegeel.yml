@@ -1,0 +1,23 @@
+namespace: clothing
+items:
+  racegeel_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/racegeel/boots
+    name: Racegeel Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:racegeel
+  racegeel_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/racegeel/chestplate
+    name: Racegeel Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:racegeel
+  racegeel_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/racegeel/leggings
+    name: Racegeel Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:racegeel

@@ -1,0 +1,23 @@
+namespace: clothing
+items:
+  snowman_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/snowman/boots
+    name: Snowman Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:snowman
+  snowman_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/snowman/chestplate
+    name: Snowman Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:snowman
+  snowman_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/snowman/leggings
+    name: Snowman Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:snowman

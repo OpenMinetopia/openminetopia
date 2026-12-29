@@ -1,0 +1,114 @@
+namespace: clothing
+items:
+  pilot_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/pilot/dark/boots
+    name: Pilot Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:dark_pilot
+  pilot_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/pilot/dark/chestplate
+    name: Pilot Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:dark_pilot
+  pilot_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/pilot/dark/helmet
+    name: Pilot Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:dark_pilot
+  pilot_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/pilot/dark/leggings
+    name: Pilot Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:dark_pilot
+  marine_pilot_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/pilot/marine/boots
+    name: Marine Pilot Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:marine_pilot
+  marine_pilot_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/pilot/marine/chestplate
+    name: Marine Pilot Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:marine_pilot
+  marine_pilot_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/pilot/marine/helmet
+    name: Marine Pilot Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:marine_pilot
+  marine_pilot_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/pilot/marine/leggings
+    name: Marine Pilot Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:marine_pilot
+  regular_pilot_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/pilot/regular/boots
+    name: Regular Pilot Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:regular_pilot
+  regular_pilot_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/pilot/regular/chestplate
+    name: Regular Pilot Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:regular_pilot
+  regular_pilot_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/pilot/regular/helmet
+    name: Regular Pilot Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:regular_pilot
+  regular_pilot_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/pilot/regular/leggings
+    name: Regular Pilot Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:regular_pilot
+  sand_pilot_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/pilot/sand/boots
+    name: Sand Pilot Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:sand_pilot
+  sand_pilot_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/pilot/sand/chestplate
+    name: Sand Pilot Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:sand_pilot
+  sand_pilot_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/pilot/sand/helmet
+    name: Sand Pilot Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:sand_pilot
+  sand_pilot_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/pilot/sand/leggings
+    name: Sand Pilot Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:sand_pilot

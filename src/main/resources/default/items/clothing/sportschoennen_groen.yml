@@ -1,0 +1,9 @@
+namespace: clothing
+items:
+  sportschoennen_groen_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/sportschoennen_groen/boots
+    name: Sportschoennen Groen Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:sportschoennen_groen

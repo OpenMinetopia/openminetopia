@@ -21,3 +21,7 @@ items:
     equippable:
       slot: FEET
       asset_id: minecraft:piet_piraat
+  piet_piraat_hoed:
+    material: PAPER
+    item_model: minecraft:armor/piet_piraat/piet_piraat_hoed
+    name: Piet Piraat Hoed

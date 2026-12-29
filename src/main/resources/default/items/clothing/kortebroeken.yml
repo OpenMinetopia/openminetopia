@@ -1,0 +1,23 @@
+namespace: clothing
+items:
+  kortebroeken_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/kortebroeken/leggings
+    name: Kortebroeken Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:tommy_kortebroek_beige
+  tommy_kortebroek_blauw:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/kortebroeken/tommy_kortebroek_blauw
+    name: Tommy Kortebroek Blauw
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:tommy_kortebroek_blauw
+  tommy_kortebroek_grijs:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/kortebroeken/tommy_kortebroek_grijs
+    name: Tommy Kortebroek Grijs
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:tommy_kortebroek_grijs

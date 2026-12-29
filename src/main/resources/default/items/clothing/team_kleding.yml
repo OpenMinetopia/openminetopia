@@ -2,29 +2,113 @@ namespace: clothing
 items:
   team_clothing_leggings:
     material: LEATHER_LEGGINGS
-    item_model: minecraft:armor/team_clothing/leggings
+    item_model: minecraft:armor/team_kleding/leggings
     name: Team clothing Leggings
     equippable:
       slot: LEGS
-      asset_id: minecraft:team_clothing
+      asset_id: minecraft:team_kleding
   team_clothing_chestplate:
     material: LEATHER_CHESTPLATE
-    item_model: minecraft:armor/team_clothing/chestplate
+    item_model: minecraft:armor/team_kleding/chestplate
     name: Team clothing Chestplate
     equippable:
       slot: CHEST
-      asset_id: minecraft:team_clothing
+      asset_id: minecraft:team_kleding
   team_clothing_helmet:
     material: LEATHER_HELMET
-    item_model: minecraft:armor/team_clothing/helmet
+    item_model: minecraft:armor/team_kleding/helmet
     name: Team clothing Helmet
     equippable:
       slot: HEAD
-      asset_id: minecraft:team_clothing
+      asset_id: minecraft:team_nederland
   team_clothing_boots:
     material: LEATHER_BOOTS
-    item_model: minecraft:armor/team_clothing/boots
+    item_model: minecraft:armor/team_kleding/boots
     name: Team clothing Boots
     equippable:
       slot: FEET
-      asset_id: minecraft:team_clothing
+      asset_id: minecraft:team_kleding
+  team_belie_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/team_kleding/team_belie_boots
+    name: Team Belie Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:team_kleding
+  team_belie_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/team_kleding/team_belie_chestplate
+    name: Team Belie Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:team_kleding
+  team_belie_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/team_kleding/team_belie_leggings
+    name: Team Belie Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:team_kleding
+  team_china_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/team_kleding/team_china_boots
+    name: Team China Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:team_china
+  team_china_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/team_kleding/team_china_leggings
+    name: Team China Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:team_china
+  team_nederland_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/team_kleding/team_nederland_boots
+    name: Team Nederland Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:team_nederland
+  team_nederland_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/team_kleding/team_nederland_chestplate
+    name: Team Nederland Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:team_nederland
+  team_uk_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/team_kleding/team_uk_chestplate
+    name: Team Uk Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:team_uk
+  team_uk_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/team_kleding/team_uk_leggings
+    name: Team Uk Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:team_uk
+  team_usa_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/team_kleding/team_usa_boots
+    name: Team Usa Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:team_usa
+  team_usa_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/team_kleding/team_usa_chestplate
+    name: Team Usa Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:team_usa
+  team_usa_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/team_kleding/team_usa_leggings
+    name: Team Usa Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:team_usa

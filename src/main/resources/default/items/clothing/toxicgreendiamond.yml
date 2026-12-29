@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  toxicgreendiamond_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/toxicgreendiamond/boots
+    name: Toxicgreendiamond Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:toxicgreendiamond
+  toxicgreendiamond_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/toxicgreendiamond/chestplate
+    name: Toxicgreendiamond Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:toxicgreendiamond
+  toxicgreendiamond_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/toxicgreendiamond/helmet
+    name: Toxicgreendiamond Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:toxicgreendiamond
+  toxicgreendiamond_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/toxicgreendiamond/leggings
+    name: Toxicgreendiamond Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:toxicgreendiamond

@@ -64,3 +64,411 @@ items:
     material: PAPER
     item_model: minecraft:custom/food/update/goud_klompje
     name: Goud Klompje
+  aardbei:
+    material: PAPER
+    item_model: minecraft:custom/food/aardbei
+    name: Aardbei
+  aardbei_icon:
+    material: PAPER
+    item_model: minecraft:custom/food/aardbei_icon
+    name: Aardbei Icon
+  aardbeienijs:
+    material: PAPER
+    item_model: minecraft:custom/food/aardbeienijs
+    name: Aardbeienijs
+  aardbeitje:
+    material: PAPER
+    item_model: minecraft:custom/food/aardbeitje
+    name: Aardbeitje
+  advocado:
+    material: PAPER
+    item_model: minecraft:custom/food/advocado
+    name: Advocado
+  apfelstrudel:
+    material: PAPER
+    item_model: minecraft:custom/food/apfelstrudel
+    name: Apfelstrudel
+  appel:
+    material: PAPER
+    item_model: minecraft:custom/food/appel
+    name: Appel
+  banaan:
+    material: PAPER
+    item_model: minecraft:custom/food/banaan
+    name: Banaan
+  banaan_icon:
+    material: PAPER
+    item_model: minecraft:custom/food/banaan_icon
+    name: Banaan Icon
+  bitterballen:
+    material: PAPER
+    item_model: minecraft:custom/food/bitterballen
+    name: Bitterballen
+  bottle:
+    material: PAPER
+    item_model: minecraft:custom/food/bottle
+    name: Bottle
+  broodje_doner:
+    material: PAPER
+    item_model: minecraft:custom/food/broodje_doner
+    name: Broodje Doner
+  broodje_gezond:
+    material: PAPER
+    item_model: minecraft:custom/food/broodje_gezond
+    name: Broodje Gezond
+  cheeseburger:
+    material: PAPER
+    item_model: minecraft:custom/food/cheeseburger
+    name: Cheeseburger
+  chocolade:
+    material: PAPER
+    item_model: minecraft:custom/food/chocolade
+    name: Chocolade
+  chocoladeletter:
+    material: PAPER
+    item_model: minecraft:custom/food/chocoladeletter
+    name: Chocoladeletter
+  chocoladereep:
+    material: PAPER
+    item_model: minecraft:custom/food/chocoladereep
+    name: Chocoladereep
+  chocoletter:
+    material: PAPER
+    item_model: minecraft:custom/food/chocoletter
+    name: Chocoletter
+  coca_plant:
+    material: PAPER
+    item_model: minecraft:custom/food/coca_plant
+    name: Coca Plant
+  cocaine_bag:
+    material: PAPER
+    item_model: minecraft:custom/food/cocaine_bag
+    name: Cocaine Bag
+  cocaine_bag1:
+    material: PAPER
+    item_model: minecraft:custom/food/cocaine_bag1
+    name: Cocaine Bag1
+  cocaine_bag2:
+    material: PAPER
+    item_model: minecraft:custom/food/cocaine_bag2
+    name: Cocaine Bag2
+  cocaine_bag3:
+    material: PAPER
+    item_model: minecraft:custom/food/cocaine_bag3
+    name: Cocaine Bag3
+  cocaine_bag4:
+    material: PAPER
+    item_model: minecraft:custom/food/cocaine_bag4
+    name: Cocaine Bag4
+  cocaine_bag5:
+    material: PAPER
+    item_model: minecraft:custom/food/cocaine_bag5
+    name: Cocaine Bag5
+  cookies:
+    material: PAPER
+    item_model: minecraft:custom/food/cookies
+    name: Cookies
+  croissant:
+    material: PAPER
+    item_model: minecraft:custom/food/croissant
+    name: Croissant
+  cupcake:
+    material: PAPER
+    item_model: minecraft:custom/food/cupcake
+    name: Cupcake
+  donut_halloween:
+    material: PAPER
+    item_model: minecraft:custom/food/donut_halloween
+    name: Donut Halloween
+  donut_kerst:
+    material: PAPER
+    item_model: minecraft:custom/food/donut_kerst
+    name: Donut Kerst
+  donut_wit:
+    material: PAPER
+    item_model: minecraft:custom/food/donut_wit
+    name: Donut Wit
+  empty_bottle:
+    material: PAPER
+    item_model: minecraft:custom/food/empty_bottle
+    name: Empty Bottle
+  frikandelbroodje:
+    material: PAPER
+    item_model: minecraft:custom/food/frikandelbroodje
+    name: Frikandelbroodje
+  fruitsalade:
+    material: PAPER
+    item_model: minecraft:custom/food/fruitsalade
+    name: Fruitsalade
+  gele_wiet:
+    material: PAPER
+    item_model: minecraft:custom/food/gele_wiet
+    name: Gele Wiet
+  gouden_appel:
+    material: PAPER
+    item_model: minecraft:custom/food/gouden_appel
+    name: Gouden Appel
+  hamburger:
+    material: PAPER
+    item_model: minecraft:custom/food/hamburger
+    name: Hamburger
+  haring:
+    material: PAPER
+    item_model: minecraft:custom/food/haring
+    name: Haring
+  hotdog:
+    material: PAPER
+    item_model: minecraft:custom/food/hotdog
+    name: Hotdog
+  hotdog2:
+    material: PAPER
+    item_model: minecraft:custom/food/hotdog2
+    name: Hotdog2
+  jellybeans:
+    material: PAPER
+    item_model: minecraft:custom/food/jellybeans
+    name: Jellybeans
+  joint:
+    material: PAPER
+    item_model: minecraft:custom/food/joint
+    name: Joint
+  kaas:
+    material: PAPER
+    item_model: minecraft:custom/food/kaas
+    name: Kaas
+  kerstkoekje:
+    material: PAPER
+    item_model: minecraft:custom/food/kerstkoekje
+    name: Kerstkoekje
+  kip_nuggets:
+    material: PAPER
+    item_model: minecraft:custom/food/kip_nuggets
+    name: Kip Nuggets
+  kipbucket:
+    material: PAPER
+    item_model: minecraft:custom/food/kipbucket
+    name: Kipbucket
+  kippenpoot:
+    material: PAPER
+    item_model: minecraft:custom/food/kippenpoot
+    name: Kippenpoot
+  kiwi:
+    material: PAPER
+    item_model: minecraft:custom/food/kiwi
+    name: Kiwi
+  kreeft:
+    material: PAPER
+    item_model: minecraft:custom/food/kreeft
+    name: Kreeft
+  kreeft_icon:
+    material: PAPER
+    item_model: minecraft:custom/food/kreeft_icon
+    name: Kreeft Icon
+  luiksewafel:
+    material: PAPER
+    item_model: minecraft:custom/food/luiksewafel
+    name: Luiksewafel
+  mais_icon:
+    material: PAPER
+    item_model: minecraft:custom/food/mais_icon
+    name: Mais Icon
+  mango:
+    material: PAPER
+    item_model: minecraft:custom/food/mango
+    name: Mango
+  meloen:
+    material: PAPER
+    item_model: minecraft:custom/food/meloen
+    name: Meloen
+  mosselen:
+    material: PAPER
+    item_model: minecraft:custom/food/mosselen
+    name: Mosselen
+  oester_icon:
+    material: PAPER
+    item_model: minecraft:custom/food/oester_icon
+    name: Oester Icon
+  oesters:
+    material: PAPER
+    item_model: minecraft:custom/food/oesters
+    name: Oesters
+  oliebol:
+    material: PAPER
+    item_model: minecraft:custom/food/oliebol
+    name: Oliebol
+  oliebollen:
+    material: PAPER
+    item_model: minecraft:custom/food/oliebollen
+    name: Oliebollen
+  paarse_wiet:
+    material: PAPER
+    item_model: minecraft:custom/food/paarse_wiet
+    name: Paarse Wiet
+  pannenkoeken:
+    material: PAPER
+    item_model: minecraft:custom/food/pannenkoeken
+    name: Pannenkoeken
+  papaya:
+    material: PAPER
+    item_model: minecraft:custom/food/papaya
+    name: Papaya
+  passievrucht:
+    material: PAPER
+    item_model: minecraft:custom/food/passievrucht
+    name: Passievrucht
+  patatje_mayo:
+    material: PAPER
+    item_model: minecraft:custom/food/patatje_mayo
+    name: Patatje Mayo
+  pepernoot_icon:
+    material: PAPER
+    item_model: minecraft:custom/food/pepernoot_icon
+    name: Pepernoot Icon
+  pepernootnew:
+    material: PAPER
+    item_model: minecraft:custom/food/pepernootnew
+    name: Pepernootnew
+  pizzapunt:
+    material: PAPER
+    item_model: minecraft:custom/food/pizzapunt
+    name: Pizzapunt
+  pizzapunt_hawaii:
+    material: PAPER
+    item_model: minecraft:custom/food/pizzapunt_hawaii
+    name: Pizzapunt Hawaii
+  pretzel:
+    material: PAPER
+    item_model: minecraft:custom/food/pretzel
+    name: Pretzel
+  rode_druiven:
+    material: PAPER
+    item_model: minecraft:custom/food/rode_druiven
+    name: Rode Druiven
+  rode_wiet:
+    material: PAPER
+    item_model: minecraft:custom/food/rode_wiet
+    name: Rode Wiet
+  spareribs:
+    material: PAPER
+    item_model: minecraft:custom/food/spareribs
+    name: Spareribs
+  stroopwafel:
+    material: PAPER
+    item_model: minecraft:custom/food/stroopwafel
+    name: Stroopwafel
+  suikerbiet:
+    material: PAPER
+    item_model: minecraft:custom/food/suikerbiet
+    name: Suikerbiet
+  sushi:
+    material: PAPER
+    item_model: minecraft:custom/food/sushi
+    name: Sushi
+  sushi2:
+    material: PAPER
+    item_model: minecraft:custom/food/sushi2
+    name: Sushi2
+  taaitaai:
+    material: PAPER
+    item_model: minecraft:custom/food/taaitaai
+    name: Taaitaai
+  tbonesteak:
+    material: PAPER
+    item_model: minecraft:custom/food/tbonesteak
+    name: Tbonesteak
+  tomaat:
+    material: PAPER
+    item_model: minecraft:custom/food/tomaat
+    name: Tomaat
+  tomaat_icon:
+    material: PAPER
+    item_model: minecraft:custom/food/tomaat_icon
+    name: Tomaat Icon
+  tompouce:
+    material: PAPER
+    item_model: minecraft:custom/food/tompouce
+    name: Tompouce
+  tompouce11jaar:
+    material: PAPER
+    item_model: minecraft:custom/food/tompouce11jaar
+    name: Tompouce11jaar
+  turkse_pizza:
+    material: PAPER
+    item_model: minecraft:custom/food/turkse_pizza
+    name: Turkse Pizza
+  aardappel:
+    material: PAPER
+    item_model: minecraft:custom/food/update/aardappel
+    name: Aardappel
+  zak_bloem:
+    material: PAPER
+    item_model: minecraft:custom/food/update/zak_bloem
+    name: Zak Bloem
+  vanille:
+    material: PAPER
+    item_model: minecraft:custom/food/vanille
+    name: Vanille
+  vitamine_a:
+    material: PAPER
+    item_model: minecraft:custom/food/vitamine_a
+    name: Vitamine A
+  vitamine_b:
+    material: PAPER
+    item_model: minecraft:custom/food/vitamine_b
+    name: Vitamine B
+  vitamine_c:
+    material: PAPER
+    item_model: minecraft:custom/food/vitamine_c
+    name: Vitamine C
+  vitamine_d:
+    material: PAPER
+    item_model: minecraft:custom/food/vitamine_d
+    name: Vitamine D
+  vitamine_e:
+    material: PAPER
+    item_model: minecraft:custom/food/vitamine_e
+    name: Vitamine E
+  vitamine_f:
+    material: PAPER
+    item_model: minecraft:custom/food/vitamine_f
+    name: Vitamine F
+  vlaamse_frites:
+    material: PAPER
+    item_model: minecraft:custom/food/vlaamse_frites
+    name: Vlaamse Frites
+  wafel:
+    material: PAPER
+    item_model: minecraft:custom/food/wafel
+    name: Wafel
+  watermeloen:
+    material: PAPER
+    item_model: minecraft:custom/food/watermeloen
+    name: Watermeloen
+  wiet:
+    material: PAPER
+    item_model: minecraft:custom/food/wiet
+    name: Wiet
+  witte_druiven:
+    material: PAPER
+    item_model: minecraft:custom/food/witte_druiven
+    name: Witte Druiven
+  worstenbroodje:
+    material: PAPER
+    item_model: minecraft:custom/food/worstenbroodje
+    name: Worstenbroodje
+  wortel:
+    material: PAPER
+    item_model: minecraft:custom/food/wortel
+    name: Wortel
+  zoute_vis:
+    material: PAPER
+    item_model: minecraft:custom/food/zoute_vis
+    name: Zoute Vis
+  zuurstok:
+    material: PAPER
+    item_model: minecraft:custom/food/zuurstok
+    name: Zuurstok
+  zwarte_wiet:
+    material: PAPER
+    item_model: minecraft:custom/food/zwarte_wiet
+    name: Zwarte Wiet

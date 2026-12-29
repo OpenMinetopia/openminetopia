@@ -1174,7 +1174,7 @@ items:
     name: Funko Pop Big Squid
   funko_doos__stroopwafel:
     material: PAPER
-    item_model: minecraft:custom/funko/20-_stroopwafel_2021/funko_doos__stroopwafel
+    item_model: minecraft:custom/funko/20-_stroopwafel_2021/funko_doos_stroopwafel
     name: Funko Doos Stroopwafel
   funko_doos_ditisluuk:
     material: PAPER
@@ -1472,3 +1472,39 @@ items:
     material: PAPER
     item_model: minecraft:custom/funko/901-1000special_edition/913-zombie_zilver/funko_doos_zombie_zilver
     name: Funko Doos Zombie Zilver
+  211-pikachu_kerst_funko_doos_pikachu:
+    material: PAPER
+    item_model: minecraft:custom/funko/211-pikachu_kerst/funko_doos_pikachu
+    name: 211-pikachu Kerst Funko Doos Pikachu
+  304-donald_funko_doos_donald:
+    material: PAPER
+    item_model: minecraft:custom/funko/304-donald/funko_doos_donald
+    name: 304-donald Funko Doos Donald
+  407-415-gameboy_funko_doos_mario:
+    material: PAPER
+    item_model: minecraft:custom/funko/407-415-gameboy/funko_doos_mario
+    name: 407-415-gameboy Funko Doos Mario
+  417-424-fortnite_funko_doos_beef_burger:
+    material: PAPER
+    item_model: minecraft:custom/funko/417-424-fortnite/funko_doos_beef_burger
+    name: 417-424-fortnite Funko Doos Beef Burger
+  funko_doos_ps5_spiderman:
+    material: PAPER
+    item_model: minecraft:custom/funko/425-428-playstation/funko_doos_ps5_spiderman
+    name: Funko Doos Ps5 Spiderman
+  425-428-playstation_funko_doos_spiderman:
+    material: PAPER
+    item_model: minecraft:custom/funko/425-428-playstation/funko_doos_spiderman
+    name: 425-428-playstation Funko Doos Spiderman
+  501-spiderman_funko_doos_spiderman:
+    material: PAPER
+    item_model: minecraft:custom/funko/501-spiderman/funko_doos_spiderman
+    name: 501-spiderman Funko Doos Spiderman
+  playstation_funko_doos_ps5_spiderman:
+    material: PAPER
+    item_model: minecraft:custom/funko/playstation/funko_doos_ps5_spiderman
+    name: Playstation Funko Doos Ps5 Spiderman
+  playstation_funko_doos_spiderman:
+    material: PAPER
+    item_model: minecraft:custom/funko/playstation/funko_doos_spiderman
+    name: Playstation Funko Doos Spiderman

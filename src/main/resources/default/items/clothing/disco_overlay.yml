@@ -21,3 +21,24 @@ items:
     equippable:
       slot: FEET
       asset_id: minecraft:disco_overlay
+  disco_gat_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/disco_overlay/disco_gat_boots
+    name: Disco Gat Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:disco_gat_overlay
+  disco_gat_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/disco_overlay/disco_gat_helmet
+    name: Disco Gat Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:disco_gat_overlay
+  disco_overlay_chestplate_2:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/disco_overlay/disco_overlay_chestplate
+    name: Disco Overlay Chestplate 2
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:disco_overlay

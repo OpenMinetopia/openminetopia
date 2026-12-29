@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  commandant_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/commandant/boots
+    name: Commandant Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:commandant
+  commandant_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/commandant/chestplate
+    name: Commandant Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:commandant
+  commandant_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/commandant/helmet
+    name: Commandant Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:commandant
+  commandant_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/commandant/leggings
+    name: Commandant Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:commandant

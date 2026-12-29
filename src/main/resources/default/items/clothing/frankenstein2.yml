@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  frankenstein2_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/frankenstein2/boots
+    name: Frankenstein2 Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:frankenstein2
+  frankenstein2_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/frankenstein2/chestplate
+    name: Frankenstein2 Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:frankenstein2
+  frankenstein2_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/frankenstein2/helmet
+    name: Frankenstein2 Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:frankenstein2
+  frankenstein2_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/frankenstein2/leggings
+    name: Frankenstein2 Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:frankenstein2

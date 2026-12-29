@@ -1,0 +1,51 @@
+namespace: clothing
+items:
+  kevlar_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/kevlar/kevlar/chestplate
+    name: Kevlar Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:kevlar
+  kevlarblue_kevlar_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/kevlar/kevlarblue/chestplate
+    name: Kevlarblue Kevlar Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:kevlarblue
+  kevlarfullblack_kevlar_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/kevlar/kevlarfullblack/chestplate
+    name: Kevlarfullblack Kevlar Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:kevlarfullblack
+  kevlargeel_kevlar_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/kevlar/kevlargeel/chestplate
+    name: Kevlargeel Kevlar Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:kevlargeel
+  kevlargreen_kevlar_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/kevlar/kevlargreen/chestplate
+    name: Kevlargreen Kevlar Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:kevlargreen
+  kevlarpurple_kevlar_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/kevlar/kevlarpurple/chestplate
+    name: Kevlarpurple Kevlar Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:kevlarpurple
+  kevlarred_kevlar_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/kevlar/kevlarred/chestplate
+    name: Kevlarred Kevlar Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:kevlarred

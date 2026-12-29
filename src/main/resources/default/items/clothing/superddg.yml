@@ -21,3 +21,10 @@ items:
     equippable:
       slot: FEET
       asset_id: minecraft:superddg
+  superddg_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/superddg/leggings
+    name: Superddg Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:superddg

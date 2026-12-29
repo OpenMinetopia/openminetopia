@@ -21,3 +21,7 @@ items:
     equippable:
       slot: FEET
       asset_id: minecraft:pumba
+  pumba_head:
+    material: PAPER
+    item_model: minecraft:armor/pumba/pumba_head
+    name: Pumba Head

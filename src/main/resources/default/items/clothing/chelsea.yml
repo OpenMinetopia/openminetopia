@@ -1,0 +1,23 @@
+namespace: clothing
+items:
+  chelsea_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/chelsea/boots
+    name: Chelsea Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:chelsea
+  chelsea_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/chelsea/chestplate
+    name: Chelsea Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:chelsea
+  chelsea_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/chelsea/leggings
+    name: Chelsea Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:chelsea

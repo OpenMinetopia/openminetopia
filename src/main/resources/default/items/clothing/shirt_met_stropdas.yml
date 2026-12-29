@@ -1,0 +1,16 @@
+namespace: clothing
+items:
+  shirt_met_stropdas_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/shirt_met_stropdas/chestplate
+    name: Shirt Met Stropdas Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:shirt_met_stropdas
+  shirt_met_zwarte_stropdas_icon_overlay:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/shirt_met_stropdas/shirt_met_zwarte_stropdas_icon_overlay
+    name: Shirt Met Zwarte Stropdas Icon Overlay
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:shirt_met_stropdas_shirt_met_stropdas

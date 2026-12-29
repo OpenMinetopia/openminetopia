@@ -1,0 +1,23 @@
+namespace: clothing
+items:
+  slytherin_outfit_full_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/slytherin_outfit_full/boots
+    name: Slytherin Outfit Full Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:slytherin_outfit_full
+  slytherin_outfit_full_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/slytherin_outfit_full/chestplate
+    name: Slytherin Outfit Full Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:slytherin_outfit_full
+  slytherin_outfit_full_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/slytherin_outfit_full/leggings
+    name: Slytherin Outfit Full Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:slytherin_outfit_full

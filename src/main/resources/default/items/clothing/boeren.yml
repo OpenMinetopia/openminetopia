@@ -1,0 +1,93 @@
+namespace: clothing
+items:
+  boeren_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/boeren/bouw/boots
+    name: Boeren Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:bouwer
+  boeren_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/boeren/bouw/chestplate
+    name: Boeren Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:bouwer
+  boeren_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/boeren/bouw/helmet
+    name: Boeren Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:bouwer
+  boeren_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/boeren/bouw/leggings
+    name: Boeren Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:bouwer
+  bouw_2_boeren_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/boeren/bouw_2/chestplate
+    name: Bouw 2 Boeren Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:bouwer_2
+  farmer_boeren_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/boeren/farmer/boots
+    name: Farmer Boeren Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:farmer
+  farmer_boeren_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/boeren/farmer/chestplate
+    name: Farmer Boeren Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:farmer
+  farmer_boeren_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/boeren/farmer/helmet
+    name: Farmer Boeren Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:farmer
+  farmer_boeren_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/boeren/farmer/leggings
+    name: Farmer Boeren Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:farmer
+  miner_boeren_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/boeren/miner/boots
+    name: Miner Boeren Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:miner
+  miner_boeren_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/boeren/miner/chestplate
+    name: Miner Boeren Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:miner
+  miner_boeren_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/boeren/miner/helmet
+    name: Miner Boeren Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:miner
+  miner_boeren_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/boeren/miner/leggings
+    name: Miner Boeren Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:miner

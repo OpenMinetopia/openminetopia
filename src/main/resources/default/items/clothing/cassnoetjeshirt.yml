@@ -1,0 +1,9 @@
+namespace: clothing
+items:
+  cassnoetjeshirt_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/cassnoetjeshirt/chestplate
+    name: Cassnoetjeshirt Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:cassnoetjeshirt

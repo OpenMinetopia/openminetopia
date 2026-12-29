@@ -1,0 +1,23 @@
+namespace: clothing
+items:
+  voetbal_frankrijk_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/voetbal_frankrijk/boots
+    name: Voetbal Frankrijk Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:voetbal_frankrijk
+  voetbal_frankrijk_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/voetbal_frankrijk/chestplate
+    name: Voetbal Frankrijk Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:shirt1
+  voetbal_frankrijk_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/voetbal_frankrijk/leggings
+    name: Voetbal Frankrijk Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:voetbal_frankrijk

@@ -21,3 +21,7 @@ items:
     equippable:
       slot: FEET
       asset_id: minecraft:genie
+  genie_head:
+    material: PAPER
+    item_model: minecraft:armor/genie/genie_head
+    name: Genie Head

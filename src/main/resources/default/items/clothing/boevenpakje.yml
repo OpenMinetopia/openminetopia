@@ -1,0 +1,86 @@
+namespace: clothing
+items:
+  boevenpakje_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/boevenpakje/black/boots
+    name: Boevenpakje Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:crooks_suit
+  boevenpakje_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/boevenpakje/black/chestplate
+    name: Boevenpakje Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:crooks_suit
+  boevenpakje_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/boevenpakje/black/helmet
+    name: Boevenpakje Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:crooks_suit
+  boevenpakje_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/boevenpakje/black/leggings
+    name: Boevenpakje Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:crooks_suit
+  dark_gray_boevenpakje_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/boevenpakje/dark_gray/boots
+    name: Dark Gray Boevenpakje Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:dark_gray_crooks_suit
+  dark_gray_boevenpakje_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/boevenpakje/dark_gray/chestplate
+    name: Dark Gray Boevenpakje Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:dark_gray_crooks_suit
+  dark_gray_boevenpakje_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/boevenpakje/dark_gray/helmet
+    name: Dark Gray Boevenpakje Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:dark_gray_crooks_suit
+  dark_gray_boevenpakje_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/boevenpakje/dark_gray/leggings
+    name: Dark Gray Boevenpakje Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:dark_gray_crooks_suit
+  orange_boevenpakje_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/boevenpakje/orange/boots
+    name: Orange Boevenpakje Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:orange_crooks_suit
+  orange_boevenpakje_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/boevenpakje/orange/chestplate
+    name: Orange Boevenpakje Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:orange_crooks_suit
+  orange_boevenpakje_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/boevenpakje/orange/helmet
+    name: Orange Boevenpakje Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:orange_crooks_suit
+  orange_boevenpakje_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/boevenpakje/orange/leggings
+    name: Orange Boevenpakje Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:orange_crooks_suit

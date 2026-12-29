@@ -1,0 +1,23 @@
+namespace: clothing
+items:
+  manchester_united_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/manchester_united/boots
+    name: Manchester United Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:manchester_united
+  manchester_united_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/manchester_united/chestplate
+    name: Manchester United Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:manchester_united
+  manchester_united_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/manchester_united/leggings
+    name: Manchester United Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:manchester_united

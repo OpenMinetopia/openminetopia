@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  agentsmith_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/agentsmith/boots
+    name: Agentsmith Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:agentsmith
+  agentsmith_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/agentsmith/chestplate
+    name: Agentsmith Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:agentsmith
+  agentsmith_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/agentsmith/helmet
+    name: Agentsmith Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:agentsmith
+  agentsmith_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/agentsmith/leggings
+    name: Agentsmith Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:agentsmith

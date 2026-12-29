@@ -1,0 +1,250 @@
+namespace: chatcolor
+items:
+  chatcolor_bold_aqua:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/bold/chatcolor_bold_aqua
+    name: Chatcolor Bold Aqua
+  chatcolor_bold_barbiepink:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/bold/chatcolor_bold_barbiepink
+    name: Chatcolor Bold Barbiepink
+  chatcolor_bold_black:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/bold/chatcolor_bold_black
+    name: Chatcolor Bold Black
+  chatcolor_bold_blue:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/bold/chatcolor_bold_blue
+    name: Chatcolor Bold Blue
+  chatcolor_bold_darkaqua:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/bold/chatcolor_bold_darkaqua
+    name: Chatcolor Bold Darkaqua
+  chatcolor_bold_darkblue:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/bold/chatcolor_bold_darkblue
+    name: Chatcolor Bold Darkblue
+  chatcolor_bold_darkgray:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/bold/chatcolor_bold_darkgray
+    name: Chatcolor Bold Darkgray
+  chatcolor_bold_darkgreen:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/bold/chatcolor_bold_darkgreen
+    name: Chatcolor Bold Darkgreen
+  chatcolor_bold_darkpurple:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/bold/chatcolor_bold_darkpurple
+    name: Chatcolor Bold Darkpurple
+  chatcolor_bold_darkred:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/bold/chatcolor_bold_darkred
+    name: Chatcolor Bold Darkred
+  chatcolor_bold_deepblue:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/bold/chatcolor_bold_deepblue
+    name: Chatcolor Bold Deepblue
+  chatcolor_bold_donkergeel:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/bold/chatcolor_bold_donkergeel
+    name: Chatcolor Bold Donkergeel
+  chatcolor_bold_donkergroen:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/bold/chatcolor_bold_donkergroen
+    name: Chatcolor Bold Donkergroen
+  chatcolor_bold_ferrarirood:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/bold/chatcolor_bold_ferrarirood
+    name: Chatcolor Bold Ferrarirood
+  chatcolor_bold_gold:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/bold/chatcolor_bold_gold
+    name: Chatcolor Bold Gold
+  chatcolor_bold_gray:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/bold/chatcolor_bold_gray
+    name: Chatcolor Bold Gray
+  chatcolor_bold_green:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/bold/chatcolor_bold_green
+    name: Chatcolor Bold Green
+  chatcolor_bold_lightpurple:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/bold/chatcolor_bold_lightpurple
+    name: Chatcolor Bold Lightpurple
+  chatcolor_bold_limegroen:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/bold/chatcolor_bold_limegroen
+    name: Chatcolor Bold Limegroen
+  chatcolor_bold_oranje:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/bold/chatcolor_bold_oranje
+    name: Chatcolor Bold Oranje
+  chatcolor_bold_paasroze:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/bold/chatcolor_bold_paasroze
+    name: Chatcolor Bold Paasroze
+  chatcolor_bold_red:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/bold/chatcolor_bold_red
+    name: Chatcolor Bold Red
+  chatcolor_bold_romig:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/bold/chatcolor_bold_romig
+    name: Chatcolor Bold Romig
+  chatcolor_bold_skyblue:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/bold/chatcolor_bold_skyblue
+    name: Chatcolor Bold Skyblue
+  chatcolor_bold_suikerspin:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/bold/chatcolor_bold_suikerspin
+    name: Chatcolor Bold Suikerspin
+  chatcolor_bold_violet:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/bold/chatcolor_bold_violet
+    name: Chatcolor Bold Violet
+  chatcolor_bold_vuurrood:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/bold/chatcolor_bold_vuurrood
+    name: Chatcolor Bold Vuurrood
+  chatcolor_bold_white:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/bold/chatcolor_bold_white
+    name: Chatcolor Bold White
+  chatcolor_bold_windows:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/bold/chatcolor_bold_windows
+    name: Chatcolor Bold Windows
+  chatcolor_bold_yellow:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/bold/chatcolor_bold_yellow
+    name: Chatcolor Bold Yellow
+  chatcolor_bold_zalm:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/bold/chatcolor_bold_zalm
+    name: Chatcolor Bold Zalm
+  chatcolor_normal_aqua:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/normal/chatcolor_normal_aqua
+    name: Chatcolor Normal Aqua
+  chatcolor_normal_barbiepink:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/normal/chatcolor_normal_barbiepink
+    name: Chatcolor Normal Barbiepink
+  chatcolor_normal_black:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/normal/chatcolor_normal_black
+    name: Chatcolor Normal Black
+  chatcolor_normal_blue:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/normal/chatcolor_normal_blue
+    name: Chatcolor Normal Blue
+  chatcolor_normal_darkaqua:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/normal/chatcolor_normal_darkaqua
+    name: Chatcolor Normal Darkaqua
+  chatcolor_normal_darkblue:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/normal/chatcolor_normal_darkblue
+    name: Chatcolor Normal Darkblue
+  chatcolor_normal_darkgray:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/normal/chatcolor_normal_darkgray
+    name: Chatcolor Normal Darkgray
+  chatcolor_normal_darkgreen:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/normal/chatcolor_normal_darkgreen
+    name: Chatcolor Normal Darkgreen
+  chatcolor_normal_darkpurple:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/normal/chatcolor_normal_darkpurple
+    name: Chatcolor Normal Darkpurple
+  chatcolor_normal_darkred:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/normal/chatcolor_normal_darkred
+    name: Chatcolor Normal Darkred
+  chatcolor_normal_deepblue:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/normal/chatcolor_normal_deepblue
+    name: Chatcolor Normal Deepblue
+  chatcolor_normal_donkergeel:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/normal/chatcolor_normal_donkergeel
+    name: Chatcolor Normal Donkergeel
+  chatcolor_normal_donkergroen:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/normal/chatcolor_normal_donkergroen
+    name: Chatcolor Normal Donkergroen
+  chatcolor_normal_ferrarirood:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/normal/chatcolor_normal_ferrarirood
+    name: Chatcolor Normal Ferrarirood
+  chatcolor_normal_gold:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/normal/chatcolor_normal_gold
+    name: Chatcolor Normal Gold
+  chatcolor_normal_gray:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/normal/chatcolor_normal_gray
+    name: Chatcolor Normal Gray
+  chatcolor_normal_green:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/normal/chatcolor_normal_green
+    name: Chatcolor Normal Green
+  chatcolor_normal_lightpurple:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/normal/chatcolor_normal_lightpurple
+    name: Chatcolor Normal Lightpurple
+  chatcolor_normal_limegroen:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/normal/chatcolor_normal_limegroen
+    name: Chatcolor Normal Limegroen
+  chatcolor_normal_oranje:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/normal/chatcolor_normal_oranje
+    name: Chatcolor Normal Oranje
+  chatcolor_normal_paasroze:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/normal/chatcolor_normal_paasroze
+    name: Chatcolor Normal Paasroze
+  chatcolor_normal_red:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/normal/chatcolor_normal_red
+    name: Chatcolor Normal Red
+  chatcolor_normal_romig:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/normal/chatcolor_normal_romig
+    name: Chatcolor Normal Romig
+  chatcolor_normal_skyblue:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/normal/chatcolor_normal_skyblue
+    name: Chatcolor Normal Skyblue
+  chatcolor_normal_suikerspin:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/normal/chatcolor_normal_suikerspin
+    name: Chatcolor Normal Suikerspin
+  chatcolor_normal_violet:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/normal/chatcolor_normal_violet
+    name: Chatcolor Normal Violet
+  chatcolor_normal_vuurrood:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/normal/chatcolor_normal_vuurrood
+    name: Chatcolor Normal Vuurrood
+  chatcolor_normal_white:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/normal/chatcolor_normal_white
+    name: Chatcolor Normal White
+  chatcolor_normal_windows:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/normal/chatcolor_normal_windows
+    name: Chatcolor Normal Windows
+  chatcolor_normal_yellow:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/normal/chatcolor_normal_yellow
+    name: Chatcolor Normal Yellow
+  chatcolor_normal_zalm:
+    material: PAPER
+    item_model: minecraft:custom/chatcolor/normal/chatcolor_normal_zalm
+    name: Chatcolor Normal Zalm

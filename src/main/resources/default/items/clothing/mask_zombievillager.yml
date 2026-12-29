@@ -1,0 +1,9 @@
+namespace: clothing
+items:
+  mask_zombievillager_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/mask_zombievillager/helmet
+    name: Mask Zombievillager Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:mask_zombievillager

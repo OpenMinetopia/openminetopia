@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  pinkchrome_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/pinkchrome/boots
+    name: Pinkchrome Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:pinkchrome
+  pinkchrome_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/pinkchrome/chestplate
+    name: Pinkchrome Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:pinkchrome
+  pinkchrome_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/pinkchrome/helmet
+    name: Pinkchrome Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:pinkchrome
+  pinkchrome_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/pinkchrome/leggings
+    name: Pinkchrome Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:pinkchrome

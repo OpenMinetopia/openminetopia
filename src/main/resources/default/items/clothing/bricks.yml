@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  bricks_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/bricks/boots
+    name: Bricks Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:bricks
+  bricks_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/bricks/chestplate
+    name: Bricks Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:bricks
+  bricks_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/bricks/helmet
+    name: Bricks Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:bricks
+  bricks_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/bricks/leggings
+    name: Bricks Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:bricks

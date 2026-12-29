@@ -1,0 +1,9 @@
+namespace: clothing
+items:
+  sportschoennen_rood_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/sportschoennen_rood/boots
+    name: Sportschoennen Rood Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:sportschoennen_rood

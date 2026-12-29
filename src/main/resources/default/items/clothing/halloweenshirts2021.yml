@@ -1,0 +1,51 @@
+namespace: clothing
+items:
+  halloweenshirts2021_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/halloweenshirts2021/chestplate
+    name: Halloweenshirts2021 Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:halloweenshirts2021
+  halloweenqueen:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/halloweenshirts2021/halloweenqueen
+    name: Halloweenqueen
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:halloweenqueen
+  halloweenqueen_halloweenshirts2021_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/halloweenshirts2021/halloweenqueen/chestplate
+    name: Halloweenqueen Halloweenshirts2021 Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:halloweenqueen
+  pacmanhalloween:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/halloweenshirts2021/pacmanhalloween
+    name: Pacmanhalloween
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:pacmanhalloween
+  pacmanhalloween_halloweenshirts2021_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/halloweenshirts2021/pacmanhalloween/chestplate
+    name: Pacmanhalloween Halloweenshirts2021 Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:pacmanhalloween
+  pompoenhead:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/halloweenshirts2021/pompoenhead
+    name: Pompoenhead
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:pompoenhead
+  pompoenhead_halloweenshirts2021_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/halloweenshirts2021/pompoenhead/chestplate
+    name: Pompoenhead Halloweenshirts2021 Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:pompoenhead

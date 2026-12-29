@@ -1,0 +1,142 @@
+namespace: clothing
+items:
+  uniform_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/uniform/dark/boots
+    name: Uniform Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:uniform_dark
+  uniform_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/uniform/dark/chestplate
+    name: Uniform Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:uniform_dark
+  uniform_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/uniform/dark/helmet
+    name: Uniform Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:uniform_dark
+  uniform_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/uniform/dark/leggings
+    name: Uniform Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:uniform_dark
+  marine_uniform_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/uniform/marine/boots
+    name: Marine Uniform Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:uniform_marine
+  marine_uniform_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/uniform/marine/chestplate
+    name: Marine Uniform Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:uniform_marine
+  marine_uniform_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/uniform/marine/helmet
+    name: Marine Uniform Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:uniform_marine
+  marine_uniform_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/uniform/marine/leggings
+    name: Marine Uniform Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:uniform_marine
+  regular_uniform_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/uniform/regular/boots
+    name: Regular Uniform Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:uniform_regular
+  regular_uniform_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/uniform/regular/chestplate
+    name: Regular Uniform Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:uniform_regular
+  regular_uniform_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/uniform/regular/helmet
+    name: Regular Uniform Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:uniform_regular
+  regular_uniform_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/uniform/regular/leggings
+    name: Regular Uniform Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:uniform_regular
+  sand_uniform_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/uniform/sand/boots
+    name: Sand Uniform Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:uniform_sand
+  sand_uniform_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/uniform/sand/chestplate
+    name: Sand Uniform Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:uniform_sand
+  sand_uniform_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/uniform/sand/helmet
+    name: Sand Uniform Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:uniform_sand
+  sand_uniform_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/uniform/sand/leggings
+    name: Sand Uniform Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:uniform_sand
+  snow_uniform_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/uniform/snow/boots
+    name: Snow Uniform Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:uniform_snow
+  snow_uniform_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/uniform/snow/chestplate
+    name: Snow Uniform Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:uniform_snow
+  snow_uniform_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/uniform/snow/helmet
+    name: Snow Uniform Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:uniform_snow
+  snow_uniform_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/uniform/snow/leggings
+    name: Snow Uniform Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:uniform_snow

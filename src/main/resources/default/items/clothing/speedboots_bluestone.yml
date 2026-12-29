@@ -1,0 +1,9 @@
+namespace: clothing
+items:
+  speedboots_bluestone_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/speedboots_bluestone/boots
+    name: Speedboots Bluestone Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:speedboots_bluestone

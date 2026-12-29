@@ -1,0 +1,9 @@
+namespace: clothing
+items:
+  boeven_masker_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/boeven_masker/helmet
+    name: Boeven Masker Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:boeven_masker

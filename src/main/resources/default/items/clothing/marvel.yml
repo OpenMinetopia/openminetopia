@@ -1,0 +1,170 @@
+namespace: clothing
+items:
+  marvel_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/marvel/aquaman/boots
+    name: Marvel Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:aquaman
+  marvel_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/marvel/aquaman/chestplate
+    name: Marvel Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:aquaman
+  marvel_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/marvel/aquaman/helmet
+    name: Marvel Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:aquaman
+  marvel_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/marvel/aquaman/leggings
+    name: Marvel Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:aquaman
+  batman_marvel_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/marvel/batman/boots
+    name: Batman Marvel Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:batman02
+  batman_marvel_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/marvel/batman/chestplate
+    name: Batman Marvel Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:batman02
+  batman_marvel_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/marvel/batman/helmet
+    name: Batman Marvel Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:batman02
+  batman_marvel_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/marvel/batman/leggings
+    name: Batman Marvel Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:batman02
+  flash_marvel_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/marvel/flash/boots
+    name: Flash Marvel Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:flash
+  flash_marvel_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/marvel/flash/chestplate
+    name: Flash Marvel Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:flash
+  flash_marvel_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/marvel/flash/helmet
+    name: Flash Marvel Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:flash
+  flash_marvel_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/marvel/flash/leggings
+    name: Flash Marvel Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:flash
+  joker_marvel_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/marvel/joker/boots
+    name: Joker Marvel Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:joker
+  joker_marvel_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/marvel/joker/chestplate
+    name: Joker Marvel Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:joker
+  joker_marvel_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/marvel/joker/helmet
+    name: Joker Marvel Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:joker
+  joker_marvel_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/marvel/joker/leggings
+    name: Joker Marvel Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:joker
+  robin_marvel_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/marvel/robin/boots
+    name: Robin Marvel Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:robin
+  robin_marvel_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/marvel/robin/chestplate
+    name: Robin Marvel Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:robin
+  robin_marvel_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/marvel/robin/helmet
+    name: Robin Marvel Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:robin
+  robin_marvel_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/marvel/robin/leggings
+    name: Robin Marvel Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:robin
+  superman_marvel_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/marvel/superman/boots
+    name: Superman Marvel Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:superman02
+  superman_marvel_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/marvel/superman/chestplate
+    name: Superman Marvel Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:superman02
+  superman_marvel_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/marvel/superman/helmet
+    name: Superman Marvel Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:superman02
+  superman_marvel_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/marvel/superman/leggings
+    name: Superman Marvel Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:superman02

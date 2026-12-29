@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  henchmanpumpblack_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/henchmanpumpblack/boots
+    name: Henchmanpumpblack Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:henchmanpumpblack
+  henchmanpumpblack_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/henchmanpumpblack/chestplate
+    name: Henchmanpumpblack Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:henchmanpumpblack
+  henchmanpumpblack_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/henchmanpumpblack/helmet
+    name: Henchmanpumpblack Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:henchmanpumpblack
+  henchmanpumpblack_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/henchmanpumpblack/leggings
+    name: Henchmanpumpblack Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:henchmanpumpblack

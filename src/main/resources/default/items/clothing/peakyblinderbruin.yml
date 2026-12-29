@@ -1,0 +1,27 @@
+namespace: clothing
+items:
+  peakyblinderbruin_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/peakyblinderbruin/boots
+    name: Peakyblinderbruin Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:peakyblindersbrown
+  peakyblinderbruin_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/peakyblinderbruin/chestplate
+    name: Peakyblinderbruin Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:peakyblindersbrown
+  peakyblinderbruin_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/peakyblinderbruin/leggings
+    name: Peakyblinderbruin Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:peakyblindersbrown
+  peakyblinders_brown_pet:
+    material: PAPER
+    item_model: minecraft:armor/peakyblinderbruin/peakyblinders_brown_pet
+    name: Peakyblinders Brown Pet

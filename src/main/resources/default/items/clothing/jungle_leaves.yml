@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  jungle_leaves_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/jungle_leaves/boots
+    name: Jungle Leaves Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:jungle_leaves
+  jungle_leaves_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/jungle_leaves/chestplate
+    name: Jungle Leaves Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:jungle_leaves
+  jungle_leaves_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/jungle_leaves/helmet
+    name: Jungle Leaves Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:jungle_leaves
+  jungle_leaves_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/jungle_leaves/leggings
+    name: Jungle Leaves Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:jungle_leaves

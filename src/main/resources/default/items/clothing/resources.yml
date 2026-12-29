@@ -1,0 +1,86 @@
+namespace: clothing
+items:
+  resources_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/resources/brick/boots
+    name: Resources Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:brick
+  resources_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/resources/brick/chestplate
+    name: Resources Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:brick
+  resources_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/resources/brick/helmet
+    name: Resources Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:brick
+  resources_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/resources/brick/leggings
+    name: Resources Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:brick
+  dirt_resources_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/resources/dirt/boots
+    name: Dirt Resources Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:dirt_dirt
+  dirt_resources_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/resources/dirt/chestplate
+    name: Dirt Resources Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:dirt_dirt
+  dirt_resources_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/resources/dirt/helmet
+    name: Dirt Resources Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:dirt_dirt
+  dirt_resources_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/resources/dirt/leggings
+    name: Dirt Resources Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:dirt_dirt
+  gravel_resources_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/resources/gravel/boots
+    name: Gravel Resources Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:gravel
+  gravel_resources_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/resources/gravel/chestplate
+    name: Gravel Resources Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:gravel
+  gravel_resources_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/resources/gravel/helmet
+    name: Gravel Resources Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:gravel
+  gravel_resources_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/resources/gravel/leggings
+    name: Gravel Resources Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:gravel

@@ -1,0 +1,23 @@
+namespace: clothing
+items:
+  racerood_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/racerood/boots
+    name: Racerood Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:racerood
+  racerood_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/racerood/chestplate
+    name: Racerood Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:racerood
+  racerood_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/racerood/leggings
+    name: Racerood Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:racerood

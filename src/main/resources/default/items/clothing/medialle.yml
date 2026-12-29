@@ -1,0 +1,9 @@
+namespace: clothing
+items:
+  medialle_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/medialle/chestplate
+    name: Medialle Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:medialle

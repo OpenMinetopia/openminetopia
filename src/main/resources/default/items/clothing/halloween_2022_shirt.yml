@@ -1,0 +1,9 @@
+namespace: clothing
+items:
+  halloween_2022_shirt_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/halloween_2022_shirt/chestplate
+    name: Halloween 2022 Shirt Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:halloween_2022_shirt

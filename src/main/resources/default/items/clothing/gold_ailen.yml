@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  gold_ailen_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/gold_ailen/boots
+    name: Gold Ailen Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:gold_ailen
+  gold_ailen_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/gold_ailen/chestplate
+    name: Gold Ailen Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:gold_ailen
+  gold_ailen_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/gold_ailen/helmet
+    name: Gold Ailen Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:gold_ailen
+  gold_ailen_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/gold_ailen/leggings
+    name: Gold Ailen Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:gold_ailen

@@ -1,0 +1,23 @@
+namespace: clothing
+items:
+  army_armor_normal_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/army_armor_normal/chestplate
+    name: Army Armor Normal Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:army_armor_normal
+  army_armor_normal_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/army_armor_normal/helmet
+    name: Army Armor Normal Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:army_armor_normal
+  army_armor_normal_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/army_armor_normal/leggings
+    name: Army Armor Normal Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:army_armor_normal

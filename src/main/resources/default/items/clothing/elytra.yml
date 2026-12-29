@@ -1,0 +1,401 @@
+namespace: clothing
+items:
+  elytra_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/bat_elytra/elytra
+    name: Elytra Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:bat_elytra
+  black_eather_elytra_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/black_eather/elytra
+    name: Black Eather Elytra Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:black_eather
+  black_elytra_elytra_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/black_elytra/elytra
+    name: Black Elytra Elytra Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:black_elytra
+  blackdragon_elytra_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/blackdragon/elytra
+    name: Blackdragon Elytra Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:blackdragon
+  blackelytrawings_elytra_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/blackelytrawings/elytra
+    name: Blackelytrawings Elytra Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:darkwingelytra
+  blue_beetle_elytra_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/blue_beetle/elytra
+    name: Blue Beetle Elytra Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:blue_beetle
+  blue_eather_elytra_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/blue_eather/elytra
+    name: Blue Eather Elytra Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:blue_eather
+  blue_elytra_elytra_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/blue_elytra/elytra
+    name: Blue Elytra Elytra Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:blue_elytra
+  blue_phoenix_elytra_elytra_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/blue_phoenix_elytra/elytra
+    name: Blue Phoenix Elytra Elytra Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:blue_phoenix_elytra
+  bluedragon_elytra_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/bluedragon/elytra
+    name: Bluedragon Elytra Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:bluedragon
+  bluegreen_future_elytra_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/bluegreen_future/elytra
+    name: Bluegreen Future Elytra Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:bluegreen_future
+  charizardwings_elytra_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/charizardwings/elytra
+    name: Charizardwings Elytra Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:charizard_wings
+  cyber_sky_elytra_elytra_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/cyber_sky_elytra/elytra
+    name: Cyber Sky Elytra Elytra Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:cyber_sky_elytra
+  diamond_elytra_elytra_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/diamond_elytra/elytra
+    name: Diamond Elytra Elytra Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:diamond_elytra
+  diamond_elytra2_elytra_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/diamond_elytra2/elytra
+    name: Diamond Elytra2 Elytra Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:diamond_elytra2
+  diamond_future_elytra_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/diamond_future/elytra
+    name: Diamond Future Elytra Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:diamond_future
+  elytra_elytra_2:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/elytra
+    name: Elytra Elytra 2
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:elytra_blue_pink_fade
+  elytra_ice_elytra_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/elytra_ice/elytra
+    name: Elytra Ice Elytra Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:ice_elytra
+  elytra_joker:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/elytra_joker
+    name: Elytra Joker
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:elytra_joker
+  elytra_mango:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/elytra_mango
+    name: Elytra Mango
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:elytra_mango
+  elytra_tinkerbel:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/elytra_tinkerbel
+    name: Elytra Tinkerbel
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:elytra_tinkerbel
+  engelen_vleugels_elytra_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/engelen_vleugels/elytra
+    name: Engelen Vleugels Elytra Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:engelen_vleugels
+  fading_elytra_elytra_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/fading_elytra/elytra
+    name: Fading Elytra Elytra Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:elytra_fading_geel
+  elytra_fading_groen:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/fading_elytra/elytra_fading_groen
+    name: Elytra Fading Groen
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:elytra_fading_geel
+  elytra_fading_rgb:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/fading_elytra/elytra_fading_rgb
+    name: Elytra Fading Rgb
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:elytra_fading_geel
+  fence_elytra_elytra_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/fence_elytra/elytra
+    name: Fence Elytra Elytra Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:fence_elytra
+  gold_beetle_elytra_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/gold_beetle/elytra
+    name: Gold Beetle Elytra Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:gold_beetle
+  gold_elytra_elytra_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/gold_elytra/elytra
+    name: Gold Elytra Elytra Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:gold_elytra
+  golddragon_elytra_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/golddragon/elytra
+    name: Golddragon Elytra Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:golddragon
+  goldenelytrawings_elytra_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/goldenelytrawings/elytra
+    name: Goldenelytrawings Elytra Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:darkwingelytragold
+  green_beetle_elytra_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/green_beetle/elytra
+    name: Green Beetle Elytra Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:green_beetle
+  green_elytra_elytra_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/green_elytra/elytra
+    name: Green Elytra Elytra Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:green_elytra
+  greendragon_elytra_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/greendragon/elytra
+    name: Greendragon Elytra Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:greendragon
+  ironman_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/ironman_elytra
+    name: Ironman Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:ironman_elytra
+  jungle_wings_elytra_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/jungle_wings/elytra
+    name: Jungle Wings Elytra Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:jungle_wings
+  kingsday_elytra_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/kingsday/elytra
+    name: Kingsday Elytra Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:orange
+  kingsday2022_elytra_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/kingsday2022/elytra
+    name: Kingsday2022 Elytra Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:orangekd
+  lightblue_elytra_elytra_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/lightblue_elytra/elytra
+    name: Lightblue Elytra Elytra Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:lightblue_elytra
+  minecraftmovie_elytra_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/minecraftmovie/elytra
+    name: Minecraftmovie Elytra Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:elytra_minecraftmovie
+  nederland_elytra_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/nederland/elytra
+    name: Nederland Elytra Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:netherlands
+  oak_wings_elytra_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/oak_wings/elytra
+    name: Oak Wings Elytra Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:oak_wings
+  orange_eather_elytra_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/orange_eather/elytra
+    name: Orange Eather Elytra Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:orange_eather
+  pink_beetle_elytra_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/pink_beetle/elytra
+    name: Pink Beetle Elytra Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:pink_beetle
+  pink_elytra_elytra_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/pink_elytra/elytra
+    name: Pink Elytra Elytra Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:pink_elytra
+  pinkblue_future_elytra_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/pinkblue_future/elytra
+    name: Pinkblue Future Elytra Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:pinkblue_future
+  purple_eather_elytra_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/purple_eather/elytra
+    name: Purple Eather Elytra Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:purple_eather
+  purple_elytra_elytra_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/purple_elytra/elytra
+    name: Purple Elytra Elytra Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:purple_elytra
+  purplegreen_future_elytra_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/purplegreen_future/elytra
+    name: Purplegreen Future Elytra Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:purplegreen_future
+  rainbow_elytra_elytra_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/rainbow_elytra/elytra
+    name: Rainbow Elytra Elytra Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:rainbow_elytra
+  raven_wings_elytra_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/raven_wings/elytra
+    name: Raven Wings Elytra Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:raven_wings
+  red_elytra_elytra_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/red_elytra/elytra
+    name: Red Elytra Elytra Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:red_elytra
+  red_phoenix_elytra_elytra_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/red_phoenix_elytra/elytra
+    name: Red Phoenix Elytra Elytra Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:red_phoenix_elytra
+  reddragon_elytra_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/reddragon/elytra
+    name: Reddragon Elytra Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:reddragon
+  trippy_elytra_elytra_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/trippy_elytra/elytra
+    name: Trippy Elytra Elytra Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:trippy_elytra
+  whiteelytrawings_elytra_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/whiteelytrawings/elytra
+    name: Whiteelytrawings Elytra Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:darkwingelytrawhite
+  yellow_elytra_elytra_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/yellow_elytra/elytra
+    name: Yellow Elytra Elytra Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:yellow_elytra
+  yellowpurple_future_elytra_elytra:
+    material: ELYTRA
+    item_model: minecraft:armor/elytra/yellowpurple_future/elytra
+    name: Yellowpurple Future Elytra Elytra
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:yellowpurple_future

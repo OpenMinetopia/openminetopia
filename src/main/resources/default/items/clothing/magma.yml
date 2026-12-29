@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  magma_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/magma/boots
+    name: Magma Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:magma
+  magma_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/magma/chestplate
+    name: Magma Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:magma
+  magma_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/magma/helmet
+    name: Magma Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:magma
+  magma_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/magma/leggings
+    name: Magma Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:magma

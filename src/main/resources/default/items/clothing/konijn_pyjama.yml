@@ -1,0 +1,9 @@
+namespace: clothing
+items:
+  konijn_pyjama_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/konijn_pyjama/boots
+    name: Konijn Pyjama Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:konijn_pyjama

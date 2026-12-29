@@ -1,0 +1,23 @@
+namespace: clothing
+items:
+  army_armor_yellow_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/army_armor_yellow/chestplate
+    name: Army Armor Yellow Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:army_armor_yellow
+  army_armor_yellow_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/army_armor_yellow/helmet
+    name: Army Armor Yellow Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:army_armor_yellow
+  army_armor_yellow_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/army_armor_yellow/leggings
+    name: Army Armor Yellow Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:army_armor_yellow

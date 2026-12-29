@@ -1,0 +1,9 @@
+namespace: clothing
+items:
+  speedboots_redstone_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/speedboots_redstone/boots
+    name: Speedboots Redstone Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:speedboots_redstone

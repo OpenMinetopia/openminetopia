@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  fire_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/fire/boots
+    name: Fire Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:fire
+  fire_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/fire/chestplate
+    name: Fire Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:fire
+  fire_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/fire/helmet
+    name: Fire Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:fire
+  fire_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/fire/leggings
+    name: Fire Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:fire

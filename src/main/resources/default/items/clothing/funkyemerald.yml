@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  funkyemerald_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/funkyemerald/boots
+    name: Funkyemerald Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:funkyemerald
+  funkyemerald_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/funkyemerald/chestplate
+    name: Funkyemerald Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:funkyemerald
+  funkyemerald_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/funkyemerald/helmet
+    name: Funkyemerald Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:funkyemerald
+  funkyemerald_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/funkyemerald/leggings
+    name: Funkyemerald Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:funkyemerald

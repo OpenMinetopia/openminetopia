@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  endstone_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/endstone/boots
+    name: Endstone Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:endstone
+  endstone_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/endstone/chestplate
+    name: Endstone Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:endstone
+  endstone_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/endstone/helmet
+    name: Endstone Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:endstone
+  endstone_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/endstone/leggings
+    name: Endstone Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:endstone

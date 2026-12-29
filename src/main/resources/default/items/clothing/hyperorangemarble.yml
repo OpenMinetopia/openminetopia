@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  hyperorangemarble_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/hyperorangemarble/boots
+    name: Hyperorangemarble Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:hyperorangemarble
+  hyperorangemarble_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/hyperorangemarble/chestplate
+    name: Hyperorangemarble Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:hyperorangemarble
+  hyperorangemarble_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/hyperorangemarble/helmet
+    name: Hyperorangemarble Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:hyperorangemarble
+  hyperorangemarble_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/hyperorangemarble/leggings
+    name: Hyperorangemarble Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:hyperorangemarble

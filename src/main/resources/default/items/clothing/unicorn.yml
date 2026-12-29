@@ -21,3 +21,36 @@ items:
     equippable:
       slot: FEET
       asset_id: minecraft:unicorn
+  unicorn_black_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/unicorn/unicorn_black_boots
+    name: Unicorn Black Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:unicorn
+  unicorn_black_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/unicorn/unicorn_black_chestplate
+    name: Unicorn Black Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:unicorn
+  unicorn_black_helmet:
+    material: PAPER
+    item_model: minecraft:armor/unicorn/unicorn_black_helmet
+    name: Unicorn Black Helmet
+    equippable:
+      slot: HEAD
+  unicorn_helmet:
+    material: PAPER
+    item_model: minecraft:armor/unicorn/unicorn_helmet
+    name: Unicorn Helmet
+    equippable:
+      slot: HEAD
+  unicorn_leggings_2:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/unicorn/unicorn_leggings
+    name: Unicorn Leggings 2
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:unicorn_unicorn

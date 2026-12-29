@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  olafhd_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/olafhd/boots
+    name: Olafhd Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:olafhd
+  olafhd_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/olafhd/chestplate
+    name: Olafhd Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:olafhd
+  olafhd_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/olafhd/helmet
+    name: Olafhd Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:olafhd
+  olafhd_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/olafhd/leggings
+    name: Olafhd Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:olafhd

@@ -1,0 +1,226 @@
+namespace: clothing
+items:
+  steden_sets_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/steden_sets/dekaap/boots
+    name: Steden Sets Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:stedenset_dekaap
+  steden_sets_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/steden_sets/dekaap/chestplate
+    name: Steden Sets Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:stedenset_dekaap
+  steden_sets_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/steden_sets/dekaap/helmet
+    name: Steden Sets Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:stedenset_dekaap
+  steden_sets_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/steden_sets/dekaap/leggings
+    name: Steden Sets Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:stedenset_dekaap
+  graydale_steden_sets_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/steden_sets/graydale/boots
+    name: Graydale Steden Sets Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:stedenset_graydale
+  graydale_steden_sets_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/steden_sets/graydale/chestplate
+    name: Graydale Steden Sets Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:stedenset_graydale
+  graydale_steden_sets_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/steden_sets/graydale/helmet
+    name: Graydale Steden Sets Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:stedenset_graydale
+  graydale_steden_sets_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/steden_sets/graydale/leggings
+    name: Graydale Steden Sets Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:stedenset_graydale
+  hollandia_steden_sets_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/steden_sets/hollandia/boots
+    name: Hollandia Steden Sets Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:stedenset_hollandia
+  hollandia_steden_sets_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/steden_sets/hollandia/chestplate
+    name: Hollandia Steden Sets Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:stedenset_hollandia
+  hollandia_steden_sets_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/steden_sets/hollandia/helmet
+    name: Hollandia Steden Sets Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:stedenset_hollandia
+  hollandia_steden_sets_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/steden_sets/hollandia/leggings
+    name: Hollandia Steden Sets Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:stedenset_hollandia
+  malibu_steden_sets_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/steden_sets/malibu/boots
+    name: Malibu Steden Sets Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:stedenset_malibu
+  malibu_steden_sets_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/steden_sets/malibu/chestplate
+    name: Malibu Steden Sets Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:stedenset_malibu
+  malibu_steden_sets_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/steden_sets/malibu/helmet
+    name: Malibu Steden Sets Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:stedenset_malibu
+  malibu_steden_sets_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/steden_sets/malibu/leggings
+    name: Malibu Steden Sets Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:stedenset_malibu
+  mtstad_steden_sets_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/steden_sets/mtstad/boots
+    name: Mtstad Steden Sets Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:stedenset_mt
+  mtstad_steden_sets_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/steden_sets/mtstad/chestplate
+    name: Mtstad Steden Sets Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:stedenset_mt
+  mtstad_steden_sets_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/steden_sets/mtstad/helmet
+    name: Mtstad Steden Sets Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:stedenset_mt
+  mtstad_steden_sets_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/steden_sets/mtstad/leggings
+    name: Mtstad Steden Sets Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:stedenset_mt
+  newport_steden_sets_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/steden_sets/newport/boots
+    name: Newport Steden Sets Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:stedenset_newport
+  newport_steden_sets_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/steden_sets/newport/chestplate
+    name: Newport Steden Sets Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:stedenset_newport
+  newport_steden_sets_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/steden_sets/newport/helmet
+    name: Newport Steden Sets Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:stedenset_newport
+  newport_steden_sets_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/steden_sets/newport/leggings
+    name: Newport Steden Sets Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:stedenset_newport
+  qtraxia_steden_sets_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/steden_sets/qtraxia/boots
+    name: Qtraxia Steden Sets Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:stedenset_qtraxia
+  qtraxia_steden_sets_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/steden_sets/qtraxia/chestplate
+    name: Qtraxia Steden Sets Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:stedenset_qtraxia
+  qtraxia_steden_sets_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/steden_sets/qtraxia/helmet
+    name: Qtraxia Steden Sets Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:stedenset_qtraxia
+  qtraxia_steden_sets_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/steden_sets/qtraxia/leggings
+    name: Qtraxia Steden Sets Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:stedenset_qtraxia
+  thebai_steden_sets_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/steden_sets/thebai/boots
+    name: Thebai Steden Sets Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:stedenset_thebai
+  thebai_steden_sets_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/steden_sets/thebai/chestplate
+    name: Thebai Steden Sets Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:stedenset_thebai
+  thebai_steden_sets_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/steden_sets/thebai/helmet
+    name: Thebai Steden Sets Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:stedenset_thebai
+  thebai_steden_sets_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/steden_sets/thebai/leggings
+    name: Thebai Steden Sets Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:stedenset_thebai

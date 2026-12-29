@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  stone_slab_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/stone_slab/boots
+    name: Stone Slab Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:stone_slab
+  stone_slab_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/stone_slab/chestplate
+    name: Stone Slab Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:stone_slab
+  stone_slab_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/stone_slab/helmet
+    name: Stone Slab Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:stone_slab
+  stone_slab_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/stone_slab/leggings
+    name: Stone Slab Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:stone_slab

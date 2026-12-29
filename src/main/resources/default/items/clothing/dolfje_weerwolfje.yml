@@ -1,0 +1,27 @@
+namespace: clothing
+items:
+  dolfje_weerwolfje_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/dolfje_weerwolfje/boots
+    name: Dolfje Weerwolfje Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:dolfje_weerwolfje
+  dolfje_weerwolfje_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/dolfje_weerwolfje/chestplate
+    name: Dolfje Weerwolfje Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:dolfje_weerwolfje
+  dolfje_head:
+    material: PAPER
+    item_model: minecraft:armor/dolfje_weerwolfje/dolfje_head
+    name: Dolfje Head
+  dolfje_weerwolfje_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/dolfje_weerwolfje/leggings
+    name: Dolfje Weerwolfje Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:dolfje_weerwolfje

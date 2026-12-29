@@ -1,0 +1,464 @@
+namespace: clothing
+items:
+  pc_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/pc/agnes_verschrikkelijke_ikke/boots
+    name: Pc Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:agnes_verschrikkelijke_ikke
+  pc_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/pc/agnes_verschrikkelijke_ikke/chestplate
+    name: Pc Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:agnes_verschrikkelijke_ikke
+  pc_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/pc/agnes_verschrikkelijke_ikke/helmet
+    name: Pc Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:agnes_verschrikkelijke_ikke
+  pc_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/pc/agnes_verschrikkelijke_ikke/leggings
+    name: Pc Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:agnes_verschrikkelijke_ikke
+  antman_pc_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/pc/antman/boots
+    name: Antman Pc Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:pc_antman
+  antman_pc_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/pc/antman/chestplate
+    name: Antman Pc Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:pc_antman
+  antman_pc_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/pc/antman/helmet
+    name: Antman Pc Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:pc_antman
+  antman_pc_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/pc/antman/leggings
+    name: Antman Pc Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:pc_antman
+  blackpanter_pc_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/pc/blackpanter/boots
+    name: Blackpanter Pc Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:pc_black_panter
+  blackpanter_pc_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/pc/blackpanter/chestplate
+    name: Blackpanter Pc Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:pc_black_panter
+  blackpanter_pc_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/pc/blackpanter/helmet
+    name: Blackpanter Pc Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:pc_black_panter
+  blackpanter_pc_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/pc/blackpanter/leggings
+    name: Blackpanter Pc Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:pc_black_panter
+  boba_fett_pc_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/pc/boba_fett/boots
+    name: Boba Fett Pc Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:boba_fett
+  boba_fett_pc_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/pc/boba_fett/chestplate
+    name: Boba Fett Pc Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:boba_fett
+  boba_fett_pc_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/pc/boba_fett/helmet
+    name: Boba Fett Pc Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:boba_fett
+  boba_fett_pc_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/pc/boba_fett/leggings
+    name: Boba Fett Pc Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:boba_fett
+  chewbecca_pc_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/pc/chewbecca/boots
+    name: Chewbecca Pc Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:chewbecca
+  chewbecca_pc_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/pc/chewbecca/chestplate
+    name: Chewbecca Pc Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:chewbecca
+  chewbecca_pc_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/pc/chewbecca/helmet
+    name: Chewbecca Pc Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:chewbecca
+  chewbecca_pc_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/pc/chewbecca/leggings
+    name: Chewbecca Pc Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:chewbecca
+  dr_strange_pc_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/pc/dr_strange/boots
+    name: Dr Strange Pc Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:pc_dr_strange
+  dr_strange_pc_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/pc/dr_strange/chestplate
+    name: Dr Strange Pc Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:pc_dr_strange
+  dr_strange_pc_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/pc/dr_strange/leggings
+    name: Dr Strange Pc Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:pc_dr_strange
+  edith_verschrikkelijke_ikke_pc_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/pc/edith_verschrikkelijke_ikke/boots
+    name: Edith Verschrikkelijke Ikke Pc Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:edith_verschrikkelijke_ikke
+  edith_verschrikkelijke_ikke_pc_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/pc/edith_verschrikkelijke_ikke/chestplate
+    name: Edith Verschrikkelijke Ikke Pc Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:edith_verschrikkelijke_ikke
+  edith_verschrikkelijke_ikke_pc_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/pc/edith_verschrikkelijke_ikke/helmet
+    name: Edith Verschrikkelijke Ikke Pc Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:edith_verschrikkelijke_ikke
+  edith_verschrikkelijke_ikke_pc_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/pc/edith_verschrikkelijke_ikke/leggings
+    name: Edith Verschrikkelijke Ikke Pc Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:edith_verschrikkelijke_ikke
+  gru_verschrikkelijke_ikke_pc_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/pc/gru_verschrikkelijke_ikke/boots
+    name: Gru Verschrikkelijke Ikke Pc Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:gru_verschrikkelijke_ikke
+  gru_verschrikkelijke_ikke_pc_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/pc/gru_verschrikkelijke_ikke/chestplate
+    name: Gru Verschrikkelijke Ikke Pc Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:gru_verschrikkelijke_ikke
+  gru_verschrikkelijke_ikke_pc_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/pc/gru_verschrikkelijke_ikke/helmet
+    name: Gru Verschrikkelijke Ikke Pc Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:gru_verschrikkelijke_ikke
+  gru_verschrikkelijke_ikke_pc_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/pc/gru_verschrikkelijke_ikke/leggings
+    name: Gru Verschrikkelijke Ikke Pc Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:gru_verschrikkelijke_ikke
+  hawkeye_pc_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/pc/hawkeye/boots
+    name: Hawkeye Pc Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:pc_hawkeye
+  hawkeye_pc_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/pc/hawkeye/chestplate
+    name: Hawkeye Pc Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:pc_hawkeye
+  hawkeye_pc_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/pc/hawkeye/helmet
+    name: Hawkeye Pc Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:pc_hawkeye
+  hawkeye_pc_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/pc/hawkeye/leggings
+    name: Hawkeye Pc Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:pc_hawkeye
+  hulk_pc_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/pc/hulk/boots
+    name: Hulk Pc Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:pc_hulk
+  hulk_pc_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/pc/hulk/chestplate
+    name: Hulk Pc Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:pc_hulk
+  hulk_pc_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/pc/hulk/helmet
+    name: Hulk Pc Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:pc_hulk
+  hulk_pc_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/pc/hulk/leggings
+    name: Hulk Pc Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:pc_hulk
+  mandalorian_pc_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/pc/mandalorian/boots
+    name: Mandalorian Pc Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:mandalorian
+  mandalorian_pc_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/pc/mandalorian/chestplate
+    name: Mandalorian Pc Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:mandalorian
+  mandalorian_pc_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/pc/mandalorian/helmet
+    name: Mandalorian Pc Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:mandalorian
+  mandalorian_pc_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/pc/mandalorian/leggings
+    name: Mandalorian Pc Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:mandalorian
+  margo_verschrikkelijke_ikke_pc_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/pc/margo_verschrikkelijke_ikke/boots
+    name: Margo Verschrikkelijke Ikke Pc Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:margo_verschrikkelijke_ikke
+  margo_verschrikkelijke_ikke_pc_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/pc/margo_verschrikkelijke_ikke/chestplate
+    name: Margo Verschrikkelijke Ikke Pc Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:margo_verschrikkelijke_ikke
+  margo_verschrikkelijke_ikke_pc_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/pc/margo_verschrikkelijke_ikke/helmet
+    name: Margo Verschrikkelijke Ikke Pc Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:margo_verschrikkelijke_ikke
+  margo_verschrikkelijke_ikke_pc_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/pc/margo_verschrikkelijke_ikke/leggings
+    name: Margo Verschrikkelijke Ikke Pc Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:margo_verschrikkelijke_ikke
+  mario_pc_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/pc/mario/boots
+    name: Mario Pc Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:pc_mario
+  mario_pc_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/pc/mario/chestplate
+    name: Mario Pc Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:pc_mario
+  mario_pc_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/pc/mario/helmet
+    name: Mario Pc Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:pc_mario
+  mario_pc_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/pc/mario/leggings
+    name: Mario Pc Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:pc_mario
+  opa_pc_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/pc/opa/boots
+    name: Opa Pc Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:opa
+  opa_pc_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/pc/opa/chestplate
+    name: Opa Pc Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:opa
+  opa_pc_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/pc/opa/helmet
+    name: Opa Pc Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:opa
+  opa_pc_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/pc/opa/leggings
+    name: Opa Pc Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:opa
+  scarlet_witch_pc_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/pc/scarlet_witch/boots
+    name: Scarlet Witch Pc Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:scarlet_witch
+  scarlet_witch_pc_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/pc/scarlet_witch/chestplate
+    name: Scarlet Witch Pc Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:scarlet_witch
+  scarlet_witch_pc_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/pc/scarlet_witch/helmet
+    name: Scarlet Witch Pc Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:scarlet_witch
+  scarlet_witch_pc_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/pc/scarlet_witch/leggings
+    name: Scarlet Witch Pc Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:scarlet_witch
+  starwars_pilot_pc_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/pc/starwars_pilot/boots
+    name: Starwars Pilot Pc Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:starwars_pilot
+  starwars_pilot_pc_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/pc/starwars_pilot/chestplate
+    name: Starwars Pilot Pc Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:starwars_pilot
+  starwars_pilot_pc_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/pc/starwars_pilot/helmet
+    name: Starwars Pilot Pc Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:starwars_pilot
+  starwars_pilot_pc_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/pc/starwars_pilot/leggings
+    name: Starwars Pilot Pc Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:starwars_pilot
+  thor_pc_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/pc/thor/boots
+    name: Thor Pc Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:pc_thor
+  thor_pc_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/pc/thor/chestplate
+    name: Thor Pc Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:pc_thor
+  thor_pc_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/pc/thor/leggings
+    name: Thor Pc Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:pc_thor

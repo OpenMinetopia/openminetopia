@@ -1,0 +1,9 @@
+namespace: clothing
+items:
+  sportschoennen_lichtblauw_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/sportschoennen_lichtblauw/boots
+    name: Sportschoennen Lichtblauw Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:sportschoennen_lichtblauw

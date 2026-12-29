@@ -1,0 +1,23 @@
+namespace: clothing
+items:
+  manchester_city_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/manchester_city/boots
+    name: Manchester City Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:manchester_city
+  manchester_city_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/manchester_city/chestplate
+    name: Manchester City Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:manchester_city
+  manchester_city_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/manchester_city/leggings
+    name: Manchester City Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:manchester_city

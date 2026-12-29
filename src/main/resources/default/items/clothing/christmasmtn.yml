@@ -1,0 +1,100 @@
+namespace: clothing
+items:
+  christmasmtn_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/christmasmtn/christmas_boots/boots
+    name: Christmasmtn Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:christmas_black_boots
+  christmas_red_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/christmasmtn/christmas_boots/christmas_red_boots
+    name: Christmas Red Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:christmas_red_boots
+  christmasmtn_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/christmasmtn/christmas_chestplate/chestplate
+    name: Christmasmtn Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:christmas_black_chestplate
+  christmas_red_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/christmasmtn/christmas_chestplate/christmas_red_chestplate
+    name: Christmas Red Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:christmas_red_chestplate
+  christmas_red_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/christmasmtn/christmas_helmet/christmas_red_helmet
+    name: Christmas Red Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:christmas_red_helmet
+  christmasmtn_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/christmasmtn/christmas_helmet/helmet
+    name: Christmasmtn Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:christmas_black_helmet
+  christmas_red_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/christmasmtn/christmas_leggings/christmas_red_leggings
+    name: Christmas Red Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:christmas_red_leggings
+  christmasmtn_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/christmasmtn/christmas_leggings/leggings
+    name: Christmasmtn Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:christmas_black_leggings
+  christmas_reindeer_christmasmtn_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/christmasmtn/christmas_reindeer/chestplate
+    name: Christmas Reindeer Christmasmtn Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:christmas_reindeer_black_chestplate
+  christmas_reindeer_red_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/christmasmtn/christmas_reindeer/christmas_reindeer_red_chestplate
+    name: Christmas Reindeer Red Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:christmas_reindeer_red_chestplate
+  christmas_snowman_christmasmtn_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/christmasmtn/christmas_snowman/chestplate
+    name: Christmas Snowman Christmasmtn Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:christmas_snowman_black_chestplate
+  christmas_snowman_red_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/christmasmtn/christmas_snowman/christmas_snowman_red_chestplate
+    name: Christmas Snowman Red Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:christmas_snowman_red_chestplate
+  christmas_tree_christmasmtn_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/christmasmtn/christmas_tree/chestplate
+    name: Christmas Tree Christmasmtn Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:christmastree_white_on_black_chestplate
+  christmastree_white_on_red_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/christmasmtn/christmas_tree/christmastree_white_on_red_chestplate
+    name: Christmastree White On Red Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:christmastree_white_on_red_chestplate

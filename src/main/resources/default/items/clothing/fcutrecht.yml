@@ -1,0 +1,16 @@
+namespace: clothing
+items:
+  fcutrecht_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/fcutrecht/boots
+    name: Fcutrecht Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:fcutrecht
+  fcutrecht_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/fcutrecht/chestplate
+    name: Fcutrecht Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:fcutrecht

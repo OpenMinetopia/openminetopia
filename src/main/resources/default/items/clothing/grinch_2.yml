@@ -1,0 +1,27 @@
+namespace: clothing
+items:
+  grinch_2_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/grinch_2/boots
+    name: Grinch 2 Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:grinch2
+  grinch_2_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/grinch_2/chestplate
+    name: Grinch 2 Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:grinch2
+  grinch2_head:
+    material: PAPER
+    item_model: minecraft:armor/grinch_2/grinch2_head
+    name: Grinch2 Head
+  grinch_2_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/grinch_2/leggings
+    name: Grinch 2 Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:grinch2

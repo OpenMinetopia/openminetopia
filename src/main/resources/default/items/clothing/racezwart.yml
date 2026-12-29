@@ -1,0 +1,23 @@
+namespace: clothing
+items:
+  racezwart_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/racezwart/boots
+    name: Racezwart Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:racezwart
+  racezwart_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/racezwart/chestplate
+    name: Racezwart Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:racezwart
+  racezwart_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/racezwart/leggings
+    name: Racezwart Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:racezwart

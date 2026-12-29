@@ -1,0 +1,23 @@
+namespace: clothing
+items:
+  heks_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/heks/boots
+    name: Heks Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:heksen
+  heks_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/heks/chestplate
+    name: Heks Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:heksen
+  heks_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/heks/leggings
+    name: Heks Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:heksen

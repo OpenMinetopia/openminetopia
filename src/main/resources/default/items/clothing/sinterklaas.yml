@@ -1,0 +1,65 @@
+namespace: clothing
+items:
+  sinterklaas_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/sinterklaas/sinterklaas/boots
+    name: Sinterklaas Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:sint
+  sinterklaas_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/sinterklaas/sinterklaas/chestplate
+    name: Sinterklaas Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:sint
+  sinterklaas_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/sinterklaas/sinterklaas/leggings
+    name: Sinterklaas Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:sint
+  truien_sinterklaas_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/sinterklaas/truien/chestplate
+    name: Truien Sinterklaas Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:kersttrui2
+  kersttrui3:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/sinterklaas/truien/kersttrui3
+    name: Kersttrui3
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:kersttrui3
+  kersttrui4:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/sinterklaas/truien/kersttrui4
+    name: Kersttrui4
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:kersttrui4
+  kersttrui5:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/sinterklaas/truien/kersttrui5
+    name: Kersttrui5
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:kersttrui5
+  kersttrui6:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/sinterklaas/truien/kersttrui6
+    name: Kersttrui6
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:kersttrui6
+  klaasje:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/sinterklaas/truien/klaasje
+    name: Klaasje
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:klaasje

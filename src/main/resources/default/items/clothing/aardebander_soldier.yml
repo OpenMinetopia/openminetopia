@@ -21,3 +21,13 @@ items:
     equippable:
       slot: FEET
       asset_id: minecraft:aardebander_soldier
+  aardebander_soldier_armpet:
+    material: PAPER
+    item_model: minecraft:armor/aardebander_soldier/aardebander_soldier_armpet
+    name: Aardebander Soldier Armpet
+  aardebander_soldier_helmet:
+    material: PAPER
+    item_model: minecraft:armor/aardebander_soldier/aardebander_soldier_helmet
+    name: Aardebander Soldier Helmet
+    equippable:
+      slot: HEAD

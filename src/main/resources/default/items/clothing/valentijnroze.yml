@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  valentijnroze_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/valentijnroze/boots
+    name: Valentijnroze Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:valentijnroze
+  valentijnroze_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/valentijnroze/chestplate
+    name: Valentijnroze Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:valentijnroze
+  valentijnroze_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/valentijnroze/helmet
+    name: Valentijnroze Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:valentijnroze
+  valentijnroze_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/valentijnroze/leggings
+    name: Valentijnroze Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:valentijnroze

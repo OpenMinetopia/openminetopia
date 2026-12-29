@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  nether2022_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/nether2022/boots
+    name: Nether2022 Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:nether2022
+  nether2022_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/nether2022/chestplate
+    name: Nether2022 Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:nether2022
+  nether2022_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/nether2022/helmet
+    name: Nether2022 Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:nether2022
+  nether2022_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/nether2022/leggings
+    name: Nether2022 Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:nether2022

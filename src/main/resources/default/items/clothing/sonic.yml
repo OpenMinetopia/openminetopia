@@ -1,0 +1,27 @@
+namespace: clothing
+items:
+  sonic_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/sonic/boots
+    name: Sonic Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:sonic
+  sonic_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/sonic/chestplate
+    name: Sonic Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:sonic
+  sonic_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/sonic/leggings
+    name: Sonic Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:sonic
+  sonic_head:
+    material: PAPER
+    item_model: minecraft:armor/sonic/sonic_head
+    name: Sonic Head

@@ -48,3 +48,10 @@ items:
     material: PAPER
     item_model: minecraft:custom/merchandise/potgrond_sword/potgrond_sword
     name: Potgrond Sword
+  shirt_dinoland_icon:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:custom/merchandise/dinoland_merch/shirt_dinoland_icon
+    name: Shirt Dinoland Icon
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:shirt_dinoland

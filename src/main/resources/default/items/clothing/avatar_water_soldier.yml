@@ -21,3 +21,13 @@ items:
     equippable:
       slot: FEET
       asset_id: minecraft:avatar_water_soldier
+  waternation_soldier_arms:
+    material: PAPER
+    item_model: minecraft:armor/avatar_water_soldier/waternation_soldier_arms
+    name: Waternation Soldier Arms
+  waternation_soldier_helmet:
+    material: PAPER
+    item_model: minecraft:armor/avatar_water_soldier/waternation_soldier_helmet
+    name: Waternation Soldier Helmet
+    equippable:
+      slot: HEAD

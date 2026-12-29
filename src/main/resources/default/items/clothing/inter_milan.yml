@@ -1,0 +1,23 @@
+namespace: clothing
+items:
+  inter_milan_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/inter_milan/boots
+    name: Inter Milan Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:inter_milan
+  inter_milan_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/inter_milan/chestplate
+    name: Inter Milan Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:inter_milan
+  inter_milan_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/inter_milan/leggings
+    name: Inter Milan Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:inter_milan

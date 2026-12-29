@@ -1,0 +1,114 @@
+namespace: new_pokemonkaarten
+items:
+  bee:
+    material: PAPER
+    item_model: minecraft:custom/new_pokemonkaarten/bee
+    name: Bee
+  blaze:
+    material: PAPER
+    item_model: minecraft:custom/new_pokemonkaarten/blaze
+    name: Blaze
+  brute:
+    material: PAPER
+    item_model: minecraft:custom/new_pokemonkaarten/brute
+    name: Brute
+  chicken:
+    material: PAPER
+    item_model: minecraft:custom/new_pokemonkaarten/chicken
+    name: Chicken
+  cow:
+    material: PAPER
+    item_model: minecraft:custom/new_pokemonkaarten/cow
+    name: Cow
+  creeper:
+    material: PAPER
+    item_model: minecraft:custom/new_pokemonkaarten/creeper
+    name: Creeper
+  enderdragon:
+    material: PAPER
+    item_model: minecraft:custom/new_pokemonkaarten/enderdragon
+    name: Enderdragon
+  endermen:
+    material: PAPER
+    item_model: minecraft:custom/new_pokemonkaarten/endermen
+    name: Endermen
+  fox:
+    material: PAPER
+    item_model: minecraft:custom/new_pokemonkaarten/fox
+    name: Fox
+  goat:
+    material: PAPER
+    item_model: minecraft:custom/new_pokemonkaarten/goat
+    name: Goat
+  guardian:
+    material: PAPER
+    item_model: minecraft:custom/new_pokemonkaarten/guardian
+    name: Guardian
+  horse:
+    material: PAPER
+    item_model: minecraft:custom/new_pokemonkaarten/horse
+    name: Horse
+  llama:
+    material: PAPER
+    item_model: minecraft:custom/new_pokemonkaarten/llama
+    name: Llama
+  parrot:
+    material: PAPER
+    item_model: minecraft:custom/new_pokemonkaarten/parrot
+    name: Parrot
+  pig:
+    material: PAPER
+    item_model: minecraft:custom/new_pokemonkaarten/pig
+    name: Pig
+  pokemonalwaysmelvinn:
+    material: PAPER
+    item_model: minecraft:custom/new_pokemonkaarten/pokemonalwaysmelvinn
+    name: Pokemonalwaysmelvinn
+  pokemonbaasbas320:
+    material: PAPER
+    item_model: minecraft:custom/new_pokemonkaarten/pokemonbaasbas320
+    name: Pokemonbaasbas320
+  pokemoncuzo:
+    material: PAPER
+    item_model: minecraft:custom/new_pokemonkaarten/pokemoncuzo
+    name: Pokemoncuzo
+  pokemonjarigamezz:
+    material: PAPER
+    item_model: minecraft:custom/new_pokemonkaarten/pokemonjarigamezz
+    name: Pokemonjarigamezz
+  pokemonkarsv48:
+    material: PAPER
+    item_model: minecraft:custom/new_pokemonkaarten/pokemonkarsv48
+    name: Pokemonkarsv48
+  pokemonliepie08:
+    material: PAPER
+    item_model: minecraft:custom/new_pokemonkaarten/pokemonliepie08
+    name: Pokemonliepie08
+  pokemonnietmeerleuk:
+    material: PAPER
+    item_model: minecraft:custom/new_pokemonkaarten/pokemonnietmeerleuk
+    name: Pokemonnietmeerleuk
+  pokemonrefluxxxxx:
+    material: PAPER
+    item_model: minecraft:custom/new_pokemonkaarten/pokemonrefluxxxxx
+    name: Pokemonrefluxxxxx
+  skeleton:
+    material: PAPER
+    item_model: minecraft:custom/new_pokemonkaarten/skeleton
+    name: Skeleton
+  spider:
+    material: PAPER
+    item_model: minecraft:custom/new_pokemonkaarten/spider
+    name: Spider
+  warden:
+    material: PAPER
+    item_model: minecraft:custom/new_pokemonkaarten/warden
+    name: Warden
+  wolf:
+    material: PAPER
+    item_model: minecraft:custom/new_pokemonkaarten/wolf
+    name: Wolf
+  zombie:
+    material: PAPER
+    item_model: minecraft:custom/new_pokemonkaarten/zombie
+    name: Zombie

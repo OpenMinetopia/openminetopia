@@ -1,0 +1,9 @@
+namespace: clothing
+items:
+  mask_spider_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/mask_spider/helmet
+    name: Mask Spider Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:mask_spider

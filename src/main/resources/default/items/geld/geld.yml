@@ -1,0 +1,42 @@
+namespace: geld
+items:
+  100_euro:
+    material: PAPER
+    item_model: minecraft:custom/geld/100_euro
+    name: 100 Euro
+  10_euro:
+    material: PAPER
+    item_model: minecraft:custom/geld/10_euro
+    name: 10 Euro
+  200_euro:
+    material: PAPER
+    item_model: minecraft:custom/geld/200_euro
+    name: 200 Euro
+  20_euro:
+    material: PAPER
+    item_model: minecraft:custom/geld/20_euro
+    name: 20 Euro
+  500_euro:
+    material: PAPER
+    item_model: minecraft:custom/geld/500_euro
+    name: 500 Euro
+  50_euro:
+    material: PAPER
+    item_model: minecraft:custom/geld/50_euro
+    name: 50 Euro
+  5_euro:
+    material: PAPER
+    item_model: minecraft:custom/geld/5_euro
+    name: 5 Euro
+  ddg_geld_1000:
+    material: PAPER
+    item_model: minecraft:custom/geld/ddg_geld_1000
+    name: Ddg Geld 1000
+  ddg_geld_5000:
+    material: PAPER
+    item_model: minecraft:custom/geld/ddg_geld_5000
+    name: Ddg Geld 5000
+  ddg_geld_5000_nether:
+    material: PAPER
+    item_model: minecraft:custom/geld/ddg_geld_5000_nether
+    name: Ddg Geld 5000 Nether

@@ -1,0 +1,23 @@
+namespace: clothing
+items:
+  fcgroningen_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/fcgroningen/boots
+    name: Fcgroningen Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:fcgroningen
+  fcgroningen_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/fcgroningen/chestplate
+    name: Fcgroningen Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:fcgroningen
+  fcgroningen_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/fcgroningen/leggings
+    name: Fcgroningen Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:fcgroningen

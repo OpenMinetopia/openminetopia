@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  thanos_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/thanos/boots
+    name: Thanos Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:thanos
+  thanos_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/thanos/chestplate
+    name: Thanos Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:thanos
+  thanos_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/thanos/helmet
+    name: Thanos Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:thanos
+  thanos_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/thanos/leggings
+    name: Thanos Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:thanos

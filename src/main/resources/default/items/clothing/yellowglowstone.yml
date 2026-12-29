@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  yellowglowstone_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/yellowglowstone/boots
+    name: Yellowglowstone Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:yellowglowstone
+  yellowglowstone_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/yellowglowstone/chestplate
+    name: Yellowglowstone Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:yellowglowstone
+  yellowglowstone_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/yellowglowstone/helmet
+    name: Yellowglowstone Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:yellowglowstone
+  yellowglowstone_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/yellowglowstone/leggings
+    name: Yellowglowstone Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:yellowglowstone

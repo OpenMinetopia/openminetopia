@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  eyoor_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/eyoor/boots
+    name: Eyoor Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:eyoor
+  eyoor_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/eyoor/chestplate
+    name: Eyoor Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:eyoor
+  eyoor_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/eyoor/helmet
+    name: Eyoor Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:eyoor
+  eyoor_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/eyoor/leggings
+    name: Eyoor Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:eyoor

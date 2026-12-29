@@ -1,0 +1,9 @@
+namespace: clothing
+items:
+  rudolph_nose_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/rudolph_nose/helmet
+    name: Rudolph Nose Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:rudolph_nose

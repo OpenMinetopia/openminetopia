@@ -1,0 +1,37 @@
+namespace: clothing
+items:
+  socials_shirts_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/socials_shirts/insta/chestplate
+    name: Socials Shirts Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:shirt_instagram
+  tiktok_socials_shirts_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/socials_shirts/tiktok/chestplate
+    name: Tiktok Socials Shirts Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:shirt_tiktok
+  twitch_socials_shirts_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/socials_shirts/twitch/chestplate
+    name: Twitch Socials Shirts Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:shirt_twitch
+  x_socials_shirts_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/socials_shirts/x/chestplate
+    name: X Socials Shirts Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:shirt_x
+  youtube_socials_shirts_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/socials_shirts/youtube/chestplate
+    name: Youtube Socials Shirts Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:shirt_youtube

@@ -21,3 +21,35 @@ items:
     equippable:
       slot: FEET
       asset_id: minecraft:panter
+  panter_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/panter/helmet
+    name: Panter Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:panter_panter
+  panter_boots_2:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/panter/panter_boots
+    name: Panter Boots 2
+    equippable:
+      slot: FEET
+      asset_id: minecraft:panter_panter
+  panter_chestplate_2:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/panter/panter_chestplate
+    name: Panter Chestplate 2
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:panter_panter
+  panter_head:
+    material: PAPER
+    item_model: minecraft:armor/panter/panter_head
+    name: Panter Head
+  panter_leggings_2:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/panter/panter_leggings
+    name: Panter Leggings 2
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:panter_panter

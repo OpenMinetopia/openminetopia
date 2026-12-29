@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  orangematrix_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/orangematrix/boots
+    name: Orangematrix Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:orangematrix
+  orangematrix_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/orangematrix/chestplate
+    name: Orangematrix Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:orangematrix
+  orangematrix_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/orangematrix/helmet
+    name: Orangematrix Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:orangematrix
+  orangematrix_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/orangematrix/leggings
+    name: Orangematrix Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:orangematrix

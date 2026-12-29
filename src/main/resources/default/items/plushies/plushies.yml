@@ -176,3 +176,11 @@ items:
     material: PAPER
     item_model: minecraft:custom/plushies/plushie_base_mjaartenn
     name: Plushie Base Mjaartenn
+  plushie_homersimpsons_new:
+    material: PAPER
+    item_model: minecraft:custom/plushies/plushie_homersimpsons_new
+    name: Plushie Homersimpsons New
+  plushie_maggie:
+    material: PAPER
+    item_model: minecraft:custom/plushies/plushie_maggie
+    name: Plushie Maggie

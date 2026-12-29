@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  moonknight_marc_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/moonknight_marc/boots
+    name: Moonknight Marc Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:moonknight_marc
+  moonknight_marc_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/moonknight_marc/chestplate
+    name: Moonknight Marc Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:moonknight_marc
+  moonknight_marc_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/moonknight_marc/helmet
+    name: Moonknight Marc Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:moonknight_marc
+  moonknight_marc_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/moonknight_marc/leggings
+    name: Moonknight Marc Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:moonknight_marc

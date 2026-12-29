@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  relicdiamondblue_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/relicdiamondblue/boots
+    name: Relicdiamondblue Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:relicdiamondblue
+  relicdiamondblue_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/relicdiamondblue/chestplate
+    name: Relicdiamondblue Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:relicdiamondblue
+  relicdiamondblue_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/relicdiamondblue/helmet
+    name: Relicdiamondblue Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:relicdiamondblue
+  relicdiamondblue_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/relicdiamondblue/leggings
+    name: Relicdiamondblue Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:relicdiamondblue

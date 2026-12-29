@@ -21,3 +21,7 @@ items:
     equippable:
       slot: FEET
       asset_id: minecraft:sinterklaas_2024
+  sinterklaas_2024_meiter:
+    material: PAPER
+    item_model: minecraft:armor/sinterklaas_2024/sinterklaas_2024_meiter
+    name: Sinterklaas 2024 Meiter

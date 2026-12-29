@@ -1,0 +1,282 @@
+namespace: clothing
+items:
+  116gear_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/116gear/bronze/boots
+    name: 116gear Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:bronze16
+  116gear_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/116gear/bronze/chestplate
+    name: 116gear Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:bronze16
+  116gear_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/116gear/bronze/helmet
+    name: 116gear Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:bronze16
+  116gear_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/116gear/bronze/leggings
+    name: 116gear Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:bronze16
+  charcoal_116gear_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/116gear/charcoal/boots
+    name: Charcoal 116gear Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:charcoal16
+  charcoal_116gear_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/116gear/charcoal/chestplate
+    name: Charcoal 116gear Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:charcoal16
+  charcoal_116gear_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/116gear/charcoal/helmet
+    name: Charcoal 116gear Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:charcoal16
+  charcoal_116gear_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/116gear/charcoal/leggings
+    name: Charcoal 116gear Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:charcoal16
+  coal_116gear_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/116gear/coal/boots
+    name: Coal 116gear Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:coal16
+  coal_116gear_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/116gear/coal/chestplate
+    name: Coal 116gear Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:coal16
+  coal_116gear_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/116gear/coal/helmet
+    name: Coal 116gear Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:coal16
+  coal_116gear_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/116gear/coal/leggings
+    name: Coal 116gear Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:coal16
+  diamond_116gear_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/116gear/diamond/boots
+    name: Diamond 116gear Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:diamond_diamond16
+  diamond_116gear_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/116gear/diamond/chestplate
+    name: Diamond 116gear Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:diamond_diamond16
+  diamond_116gear_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/116gear/diamond/helmet
+    name: Diamond 116gear Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:diamond_diamond16
+  diamond_116gear_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/116gear/diamond/leggings
+    name: Diamond 116gear Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:diamond_diamond16
+  emerald_116gear_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/116gear/emerald/boots
+    name: Emerald 116gear Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:emerald16
+  emerald_116gear_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/116gear/emerald/chestplate
+    name: Emerald 116gear Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:emerald16
+  emerald_116gear_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/116gear/emerald/helmet
+    name: Emerald 116gear Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:emerald16
+  emerald_116gear_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/116gear/emerald/leggings
+    name: Emerald 116gear Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:emerald16
+  gold_116gear_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/116gear/gold/boots
+    name: Gold 116gear Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:gold_gold16
+  gold_116gear_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/116gear/gold/chestplate
+    name: Gold 116gear Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:gold_gold16
+  gold_116gear_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/116gear/gold/helmet
+    name: Gold 116gear Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:gold_gold16
+  gold_116gear_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/116gear/gold/leggings
+    name: Gold 116gear Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:gold_gold16
+  iron_116gear_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/116gear/iron/boots
+    name: Iron 116gear Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:iron_iron16
+  iron_116gear_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/116gear/iron/chestplate
+    name: Iron 116gear Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:iron_iron16
+  iron_116gear_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/116gear/iron/helmet
+    name: Iron 116gear Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:iron_iron16
+  iron_116gear_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/116gear/iron/leggings
+    name: Iron 116gear Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:iron_iron16
+  lapiz_116gear_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/116gear/lapiz/boots
+    name: Lapiz 116gear Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:lapiz16
+  lapiz_116gear_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/116gear/lapiz/chestplate
+    name: Lapiz 116gear Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:lapiz16
+  lapiz_116gear_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/116gear/lapiz/helmet
+    name: Lapiz 116gear Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:lapiz16
+  lapiz_116gear_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/116gear/lapiz/leggings
+    name: Lapiz 116gear Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:lapiz16
+  netherrite_116gear_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/116gear/netherrite/boots
+    name: Netherrite 116gear Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:netherrite_netherite16
+  netherrite_116gear_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/116gear/netherrite/chestplate
+    name: Netherrite 116gear Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:netherrite_netherite16
+  netherrite_116gear_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/116gear/netherrite/helmet
+    name: Netherrite 116gear Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:netherrite_netherite16
+  netherrite_116gear_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/116gear/netherrite/leggings
+    name: Netherrite 116gear Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:netherrite_netherite16
+  redstone_116gear_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/116gear/redstone/boots
+    name: Redstone 116gear Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:redstone16
+  redstone_116gear_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/116gear/redstone/chestplate
+    name: Redstone 116gear Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:redstone16
+  redstone_116gear_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/116gear/redstone/helmet
+    name: Redstone 116gear Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:redstone16
+  redstone_116gear_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/116gear/redstone/leggings
+    name: Redstone 116gear Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:redstone16

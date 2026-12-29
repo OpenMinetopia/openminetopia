@@ -21,3 +21,24 @@ items:
     equippable:
       slot: FEET
       asset_id: minecraft:katara
+  katara_boots_2:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/katara/katara_boots
+    name: Katara Boots 2
+    equippable:
+      slot: FEET
+      asset_id: minecraft:katara
+  katara_chestplate_2:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/katara/katara_chestplate
+    name: Katara Chestplate 2
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:katara
+  katara_leggings_2:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/katara/katara_leggings
+    name: Katara Leggings 2
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:katara

@@ -6,25 +6,109 @@ items:
     name: Intergalactic Leggings
     equippable:
       slot: LEGS
-      asset_id: minecraft:intergalactic
+      asset_id: minecraft:intergalactic_pink_leggings
   intergalactic_chestplate:
     material: LEATHER_CHESTPLATE
     item_model: minecraft:armor/intergalactic/chestplate
     name: Intergalactic Chestplate
     equippable:
       slot: CHEST
-      asset_id: minecraft:intergalactic
+      asset_id: minecraft:intergalactic_mars_chestplate
   intergalactic_helmet:
     material: LEATHER_HELMET
     item_model: minecraft:armor/intergalactic/helmet
     name: Intergalactic Helmet
     equippable:
       slot: HEAD
-      asset_id: minecraft:intergalactic
+      asset_id: minecraft:intergalactic_venus_helmet
   intergalactic_boots:
     material: LEATHER_BOOTS
     item_model: minecraft:armor/intergalactic/boots
     name: Intergalactic Boots
     equippable:
       slot: FEET
-      asset_id: minecraft:intergalactic
+      asset_id: minecraft:intergalactic_mars_2_boots
+  intergalactic_mars_2_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/intergalactic/intergalactic_mars_2_chestplate
+    name: Intergalactic Mars 2 Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:intergalactic_mars_2_chestplate
+  intergalactic_mars_2_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/intergalactic/intergalactic_mars_2_helmet
+    name: Intergalactic Mars 2 Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:intergalactic_mars_2_helmet
+  intergalactic_mars_2_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/intergalactic/intergalactic_mars_2_leggings
+    name: Intergalactic Mars 2 Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:intergalactic_mars_2_leggings
+  intergalactic_mars_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/intergalactic/intergalactic_mars_boots
+    name: Intergalactic Mars Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:intergalactic_mars_boots
+  intergalactic_mars_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/intergalactic/intergalactic_mars_helmet
+    name: Intergalactic Mars Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:intergalactic_mars_helmet
+  intergalactic_mars_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/intergalactic/intergalactic_mars_leggings
+    name: Intergalactic Mars Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:intergalactic_mars_leggings
+  intergalactic_pink_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/intergalactic/intergalactic_pink_boots
+    name: Intergalactic Pink Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:intergalactic_pink_boots
+  intergalactic_pink_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/intergalactic/intergalactic_pink_chestplate
+    name: Intergalactic Pink Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:intergalactic_pink_chestplate
+  intergalactic_pink_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/intergalactic/intergalactic_pink_helmet
+    name: Intergalactic Pink Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:intergalactic_pink_helmet
+  intergalactic_venus_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/intergalactic/intergalactic_venus_boots
+    name: Intergalactic Venus Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:intergalactic_venus_boots
+  intergalactic_venus_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/intergalactic/intergalactic_venus_chestplate
+    name: Intergalactic Venus Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:intergalactic_venus_chestplate
+  intergalactic_venus_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/intergalactic/intergalactic_venus_leggings
+    name: Intergalactic Venus Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:intergalactic_venus_leggings

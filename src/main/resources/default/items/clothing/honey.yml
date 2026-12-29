@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  honey_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/honey/boots
+    name: Honey Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:honey
+  honey_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/honey/chestplate
+    name: Honey Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:honey
+  honey_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/honey/helmet
+    name: Honey Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:honey
+  honey_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/honey/leggings
+    name: Honey Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:honey

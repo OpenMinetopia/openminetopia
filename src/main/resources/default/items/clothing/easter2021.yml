@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  easter2021_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/easter2021/boots
+    name: Easter2021 Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:easter2021
+  easter2021_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/easter2021/chestplate
+    name: Easter2021 Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:easter2021
+  easter2021_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/easter2021/helmet
+    name: Easter2021 Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:easter2021
+  easter2021_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/easter2021/leggings
+    name: Easter2021 Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:easter2021

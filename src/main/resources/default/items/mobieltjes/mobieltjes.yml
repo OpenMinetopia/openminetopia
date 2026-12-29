@@ -28,3 +28,23 @@ items:
     material: PAPER
     item_model: minecraft:custom/mobieltjes/mobiel1
     name: Mobiel1
+  blauw:
+    material: PAPER
+    item_model: minecraft:custom/mobieltjes/blauw
+    name: Blauw
+  geel:
+    material: PAPER
+    item_model: minecraft:custom/mobieltjes/geel
+    name: Geel
+  groen:
+    material: PAPER
+    item_model: minecraft:custom/mobieltjes/groen
+    name: Groen
+  rood:
+    material: PAPER
+    item_model: minecraft:custom/mobieltjes/rood
+    name: Rood
+  roze:
+    material: PAPER
+    item_model: minecraft:custom/mobieltjes/roze
+    name: Roze

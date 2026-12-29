@@ -1,0 +1,9 @@
+namespace: clothing
+items:
+  mask_skeleton_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/mask_skeleton/helmet
+    name: Mask Skeleton Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:mask_skeleton

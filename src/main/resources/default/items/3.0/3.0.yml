@@ -1,0 +1,286 @@
+namespace: '3.0'
+items:
+  christmas_axe:
+    material: IRON_AXE
+    item_model: minecraft:custom/3.0/axes/christmas_axe
+    name: Christmas Axe
+  copper_axe:
+    material: IRON_AXE
+    item_model: minecraft:custom/3.0/axes/copper_axe
+    name: Copper Axe
+  emerald_axe:
+    material: IRON_AXE
+    item_model: minecraft:custom/3.0/axes/emerald_axe
+    name: Emerald Axe
+  lapis_axe:
+    material: IRON_AXE
+    item_model: minecraft:custom/3.0/axes/lapis_axe
+    name: Lapis Axe
+  magma_axe:
+    material: IRON_AXE
+    item_model: minecraft:custom/3.0/axes/magma_axe
+    name: Magma Axe
+  obsidian_axe:
+    material: IRON_AXE
+    item_model: minecraft:custom/3.0/axes/obsidian_axe
+    name: Obsidian Axe
+  redstone_axe:
+    material: IRON_AXE
+    item_model: minecraft:custom/3.0/axes/redstone_axe
+    name: Redstone Axe
+  crocodilefish:
+    material: PAPER
+    item_model: minecraft:custom/3.0/fishes/crocodilefish
+    name: Crocodilefish
+  goudvis:
+    material: PAPER
+    item_model: minecraft:custom/3.0/fishes/goudvis
+    name: Goudvis
+  karper:
+    material: PAPER
+    item_model: minecraft:custom/3.0/fishes/karper
+    name: Karper
+  roodbaars:
+    material: PAPER
+    item_model: minecraft:custom/3.0/fishes/roodbaars
+    name: Roodbaars
+  snoek:
+    material: PAPER
+    item_model: minecraft:custom/3.0/fishes/snoek
+    name: Snoek
+  steur:
+    material: PAPER
+    item_model: minecraft:custom/3.0/fishes/steur
+    name: Steur
+  christmas_fishing_rod:
+    material: FISHING_ROD
+    item_model: minecraft:custom/3.0/fishingrods/christmas_fishing_rod
+    name: Christmas Fishing Rod
+  emerald_fishing_rod:
+    material: FISHING_ROD
+    item_model: minecraft:custom/3.0/fishingrods/emerald_fishing_rod
+    name: Emerald Fishing Rod
+  fishing_rod_blue:
+    material: FISHING_ROD
+    item_model: minecraft:custom/3.0/fishingrods/fishing_rod_blue
+    name: Fishing Rod Blue
+  fishing_rod_cactus:
+    material: FISHING_ROD
+    item_model: minecraft:custom/3.0/fishingrods/fishing_rod_cactus
+    name: Fishing Rod Cactus
+  fishing_rod_lime:
+    material: FISHING_ROD
+    item_model: minecraft:custom/3.0/fishingrods/fishing_rod_lime
+    name: Fishing Rod Lime
+  fishing_rod_magma:
+    material: FISHING_ROD
+    item_model: minecraft:custom/3.0/fishingrods/fishing_rod_magma
+    name: Fishing Rod Magma
+  fishing_rod_mondriaan:
+    material: FISHING_ROD
+    item_model: minecraft:custom/3.0/fishingrods/fishing_rod_mondriaan
+    name: Fishing Rod Mondriaan
+  fishing_rod_nether:
+    material: FISHING_ROD
+    item_model: minecraft:custom/3.0/fishingrods/fishing_rod_nether
+    name: Fishing Rod Nether
+  ice_fishing_rod:
+    material: FISHING_ROD
+    item_model: minecraft:custom/3.0/fishingrods/ice_fishing_rod
+    name: Ice Fishing Rod
+  lapis_fishing_rod:
+    material: FISHING_ROD
+    item_model: minecraft:custom/3.0/fishingrods/lapis_fishing_rod
+    name: Lapis Fishing Rod
+  magma_fishing_rod:
+    material: FISHING_ROD
+    item_model: minecraft:custom/3.0/fishingrods/magma_fishing_rod
+    name: Magma Fishing Rod
+  obsidian_fishing_rod:
+    material: FISHING_ROD
+    item_model: minecraft:custom/3.0/fishingrods/obsidian_fishing_rod
+    name: Obsidian Fishing Rod
+  redstone_fishing_rod:
+    material: FISHING_ROD
+    item_model: minecraft:custom/3.0/fishingrods/redstone_fishing_rod
+    name: Redstone Fishing Rod
+  christmas_pickaxe:
+    material: GOLDEN_PICKAXE
+    item_model: minecraft:custom/3.0/pickaxes/christmas_pickaxe
+    name: Christmas Pickaxe
+  emerald_pickaxe:
+    material: GOLDEN_PICKAXE
+    item_model: minecraft:custom/3.0/pickaxes/emerald_pickaxe
+    name: Emerald Pickaxe
+  ice_pickaxe:
+    material: GOLDEN_PICKAXE
+    item_model: minecraft:custom/3.0/pickaxes/ice_pickaxe
+    name: Ice Pickaxe
+  lapis_lazuli_pickaxe:
+    material: GOLDEN_PICKAXE
+    item_model: minecraft:custom/3.0/pickaxes/lapis_lazuli_pickaxe
+    name: Lapis Lazuli Pickaxe
+  magma_pickaxe:
+    material: GOLDEN_PICKAXE
+    item_model: minecraft:custom/3.0/pickaxes/magma_pickaxe
+    name: Magma Pickaxe
+  moon_pickaxe:
+    material: DIAMOND_PICKAXE
+    item_model: minecraft:custom/3.0/pickaxes/moon_pickaxe
+    name: Moon Pickaxe
+  obsidian_pickaxe:
+    material: GOLDEN_PICKAXE
+    item_model: minecraft:custom/3.0/pickaxes/obsidian_pickaxe
+    name: Obsidian Pickaxe
+  redstone_pickaxe:
+    material: GOLDEN_PICKAXE
+    item_model: minecraft:custom/3.0/pickaxes/redstone_pickaxe
+    name: Redstone Pickaxe
+  valentijnroze_pickaxe:
+    material: GOLDEN_PICKAXE
+    item_model: minecraft:custom/3.0/pickaxes/valentijnroze_pickaxe
+    name: Valentijnroze Pickaxe
+  cactus_pickaxe:
+    material: STONE_PICKAXE
+    item_model: minecraft:custom/3.0/pickaxes2/cactus_pickaxe
+    name: Cactus Pickaxe
+  cactus_pickaxe_refined:
+    material: STONE_PICKAXE
+    item_model: minecraft:custom/3.0/pickaxes2/cactus_pickaxe_refined
+    name: Cactus Pickaxe Refined
+  copper_pickaxe:
+    material: STONE_PICKAXE
+    item_model: minecraft:custom/3.0/pickaxes2/copper_pickaxe
+    name: Copper Pickaxe
+  copper_pickaxe_refined:
+    material: STONE_PICKAXE
+    item_model: minecraft:custom/3.0/pickaxes2/copper_pickaxe_refined
+    name: Copper Pickaxe Refined
+  darkprismarine_pickaxe:
+    material: STONE_PICKAXE
+    item_model: minecraft:custom/3.0/pickaxes2/darkprismarine_pickaxe
+    name: Darkprismarine Pickaxe
+  darkprismarine_pickaxe_refined:
+    material: STONE_PICKAXE
+    item_model: minecraft:custom/3.0/pickaxes2/darkprismarine_pickaxe_refined
+    name: Darkprismarine Pickaxe Refined
+  diamond_pickaxe_refined:
+    material: STONE_PICKAXE
+    item_model: minecraft:custom/3.0/pickaxes2/diamond_pickaxe_refined
+    name: Diamond Pickaxe Refined
+  pickaxes2_emerald_pickaxe:
+    material: STONE_PICKAXE
+    item_model: minecraft:custom/3.0/pickaxes2/emerald_pickaxe
+    name: Pickaxes2 Emerald Pickaxe
+  emerald_pickaxe_refined:
+    material: STONE_PICKAXE
+    item_model: minecraft:custom/3.0/pickaxes2/emerald_pickaxe_refined
+    name: Emerald Pickaxe Refined
+  gold_pickaxe_refined:
+    material: STONE_PICKAXE
+    item_model: minecraft:custom/3.0/pickaxes2/gold_pickaxe_refined
+    name: Gold Pickaxe Refined
+  halloween_pickaxe:
+    material: STONE_PICKAXE
+    item_model: minecraft:custom/3.0/pickaxes2/halloween_pickaxe
+    name: Halloween Pickaxe
+  iron_pickaxe_refined:
+    material: STONE_PICKAXE
+    item_model: minecraft:custom/3.0/pickaxes2/iron_pickaxe_refined
+    name: Iron Pickaxe Refined
+  lava_pickaxe:
+    material: STONE_PICKAXE
+    item_model: minecraft:custom/3.0/pickaxes2/lava_pickaxe
+    name: Lava Pickaxe
+  lava_pickaxe_refined:
+    material: STONE_PICKAXE
+    item_model: minecraft:custom/3.0/pickaxes2/lava_pickaxe_refined
+    name: Lava Pickaxe Refined
+  pickaxes2_magma_pickaxe:
+    material: STONE_PICKAXE
+    item_model: minecraft:custom/3.0/pickaxes2/magma_pickaxe
+    name: Pickaxes2 Magma Pickaxe
+  magma_pickaxe_refined:
+    material: STONE_PICKAXE
+    item_model: minecraft:custom/3.0/pickaxes2/magma_pickaxe_refined
+    name: Magma Pickaxe Refined
+  mondriaan_pickaxe:
+    material: STONE_PICKAXE
+    item_model: minecraft:custom/3.0/pickaxes2/mondriaan_pickaxe
+    name: Mondriaan Pickaxe
+  mondriaan_pickaxe_refined:
+    material: STONE_PICKAXE
+    item_model: minecraft:custom/3.0/pickaxes2/mondriaan_pickaxe_refined
+    name: Mondriaan Pickaxe Refined
+  morganite_pickaxe:
+    material: STONE_PICKAXE
+    item_model: minecraft:custom/3.0/pickaxes2/morganite_pickaxe
+    name: Morganite Pickaxe
+  morganite_pickaxe_refined:
+    material: STONE_PICKAXE
+    item_model: minecraft:custom/3.0/pickaxes2/morganite_pickaxe_refined
+    name: Morganite Pickaxe Refined
+  netherportal_pickaxe:
+    material: STONE_PICKAXE
+    item_model: minecraft:custom/3.0/pickaxes2/netherportal_pickaxe
+    name: Netherportal Pickaxe
+  netherportal_pickaxe_refined:
+    material: STONE_PICKAXE
+    item_model: minecraft:custom/3.0/pickaxes2/netherportal_pickaxe_refined
+    name: Netherportal Pickaxe Refined
+  pickaxes2_obsidian_pickaxe:
+    material: STONE_PICKAXE
+    item_model: minecraft:custom/3.0/pickaxes2/obsidian_pickaxe
+    name: Pickaxes2 Obsidian Pickaxe
+  obsidian_pickaxe_refined:
+    material: STONE_PICKAXE
+    item_model: minecraft:custom/3.0/pickaxes2/obsidian_pickaxe_refined
+    name: Obsidian Pickaxe Refined
+  real_diamond_pickaxe:
+    material: STONE_PICKAXE
+    item_model: minecraft:custom/3.0/pickaxes2/real_diamond_pickaxe
+    name: Real Diamond Pickaxe
+  real_diamond_pickaxe_refined:
+    material: STONE_PICKAXE
+    item_model: minecraft:custom/3.0/pickaxes2/real_diamond_pickaxe_refined
+    name: Real Diamond Pickaxe Refined
+  ruby_pickaxe:
+    material: STONE_PICKAXE
+    item_model: minecraft:custom/3.0/pickaxes2/ruby_pickaxe
+    name: Ruby Pickaxe
+  ruby_pickaxe_refined:
+    material: STONE_PICKAXE
+    item_model: minecraft:custom/3.0/pickaxes2/ruby_pickaxe_refined
+    name: Ruby Pickaxe Refined
+  sapphire_pickaxe:
+    material: STONE_PICKAXE
+    item_model: minecraft:custom/3.0/pickaxes2/sapphire_pickaxe
+    name: Sapphire Pickaxe
+  sapphire_pickaxe_refined:
+    material: STONE_PICKAXE
+    item_model: minecraft:custom/3.0/pickaxes2/sapphire_pickaxe_refined
+    name: Sapphire Pickaxe Refined
+  silver_pickaxe:
+    material: STONE_PICKAXE
+    item_model: minecraft:custom/3.0/pickaxes2/silver_pickaxe
+    name: Silver Pickaxe
+  silver_pickaxe_refined:
+    material: STONE_PICKAXE
+    item_model: minecraft:custom/3.0/pickaxes2/silver_pickaxe_refined
+    name: Silver Pickaxe Refined
+  stone_pickaxe_refined:
+    material: STONE_PICKAXE
+    item_model: minecraft:custom/3.0/pickaxes2/stone_pickaxe_refined
+    name: Stone Pickaxe Refined
+  water_pickaxe:
+    material: STONE_PICKAXE
+    item_model: minecraft:custom/3.0/pickaxes2/water_pickaxe
+    name: Water Pickaxe
+  water_pickaxe_refined:
+    material: STONE_PICKAXE
+    item_model: minecraft:custom/3.0/pickaxes2/water_pickaxe_refined
+    name: Water Pickaxe Refined
+  wood_pickaxe_refined:
+    material: STONE_PICKAXE
+    item_model: minecraft:custom/3.0/pickaxes2/wood_pickaxe_refined
+    name: Wood Pickaxe Refined

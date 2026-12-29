@@ -1,0 +1,9 @@
+namespace: clothing
+items:
+  speedboots_gold_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/speedboots_gold/boots
+    name: Speedboots Gold Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:speedboots_gold

@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  dirtydarkemerald_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/dirtydarkemerald/boots
+    name: Dirtydarkemerald Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:dirtydarkemerald
+  dirtydarkemerald_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/dirtydarkemerald/chestplate
+    name: Dirtydarkemerald Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:dirtydarkemerald
+  dirtydarkemerald_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/dirtydarkemerald/helmet
+    name: Dirtydarkemerald Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:dirtydarkemerald
+  dirtydarkemerald_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/dirtydarkemerald/leggings
+    name: Dirtydarkemerald Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:dirtydarkemerald

@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  dora_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/dora/boots
+    name: Dora Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:dora
+  dora_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/dora/chestplate
+    name: Dora Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:dora
+  dora_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/dora/helmet
+    name: Dora Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:dora
+  dora_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/dora/leggings
+    name: Dora Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:dora

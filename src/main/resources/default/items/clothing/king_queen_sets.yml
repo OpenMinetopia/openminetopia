@@ -1,0 +1,44 @@
+namespace: clothing
+items:
+  king_queen_sets_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/king_queen_sets/boots
+    name: King Queen Sets Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:angelqueen
+  king_queen_sets_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/king_queen_sets/chestplate
+    name: King Queen Sets Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:angelqueen
+  king25_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/king_queen_sets/king25_boots
+    name: King25 Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:king25
+  king25_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/king_queen_sets/king25_chestplate
+    name: King25 Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:king25
+  king25_leggins:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/king_queen_sets/king25_leggins
+    name: King25 Leggins
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:king25
+  king_queen_sets_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/king_queen_sets/leggings
+    name: King Queen Sets Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:angelqueen

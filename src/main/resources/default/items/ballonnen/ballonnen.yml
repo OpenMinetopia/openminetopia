@@ -1,0 +1,58 @@
+namespace: ballonnen
+items:
+  bs_balloon_bee:
+    material: PAPER
+    item_model: minecraft:custom/ballonnen/bs_balloon_bee
+    name: Bs Balloon Bee
+  bs_balloon_cheetah:
+    material: PAPER
+    item_model: minecraft:custom/ballonnen/bs_balloon_cheetah
+    name: Bs Balloon Cheetah
+  bs_balloon_donkey:
+    material: PAPER
+    item_model: minecraft:custom/ballonnen/bs_balloon_donkey
+    name: Bs Balloon Donkey
+  bs_balloon_duck:
+    material: PAPER
+    item_model: minecraft:custom/ballonnen/bs_balloon_duck
+    name: Bs Balloon Duck
+  bs_balloon_elephant:
+    material: PAPER
+    item_model: minecraft:custom/ballonnen/bs_balloon_elephant
+    name: Bs Balloon Elephant
+  bs_balloon_giraffe:
+    material: PAPER
+    item_model: minecraft:custom/ballonnen/bs_balloon_giraffe
+    name: Bs Balloon Giraffe
+  bs_balloon_koala:
+    material: PAPER
+    item_model: minecraft:custom/ballonnen/bs_balloon_koala
+    name: Bs Balloon Koala
+  bs_balloon_llama:
+    material: PAPER
+    item_model: minecraft:custom/ballonnen/bs_balloon_llama
+    name: Bs Balloon Llama
+  bs_balloon_monkey:
+    material: PAPER
+    item_model: minecraft:custom/ballonnen/bs_balloon_monkey
+    name: Bs Balloon Monkey
+  bs_balloon_mooshroom:
+    material: PAPER
+    item_model: minecraft:custom/ballonnen/bs_balloon_mooshroom
+    name: Bs Balloon Mooshroom
+  bs_balloon_parrot:
+    material: PAPER
+    item_model: minecraft:custom/ballonnen/bs_balloon_parrot
+    name: Bs Balloon Parrot
+  bs_balloon_rooster:
+    material: PAPER
+    item_model: minecraft:custom/ballonnen/bs_balloon_rooster
+    name: Bs Balloon Rooster
+  bs_balloon_turkey:
+    material: PAPER
+    item_model: minecraft:custom/ballonnen/bs_balloon_turkey
+    name: Bs Balloon Turkey
+  bs_balloon_zebra:
+    material: PAPER
+    item_model: minecraft:custom/ballonnen/bs_balloon_zebra
+    name: Bs Balloon Zebra

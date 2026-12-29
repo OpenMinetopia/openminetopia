@@ -1,0 +1,114 @@
+namespace: clothing
+items:
+  mox_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/mox/moxblack/boots
+    name: Mox Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:moxblack_leather
+  mox_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/mox/moxblack/chestplate
+    name: Mox Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:moxblack_leather
+  mox_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/mox/moxblack/helmet
+    name: Mox Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:moxblack_leather
+  mox_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/mox/moxblack/leggings
+    name: Mox Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:moxblack_leather
+  moxdiamond_mox_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/mox/moxdiamond/boots
+    name: Moxdiamond Mox Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:moxdiamond_leather
+  moxdiamond_mox_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/mox/moxdiamond/chestplate
+    name: Moxdiamond Mox Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:moxdiamond_leather
+  moxdiamond_mox_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/mox/moxdiamond/helmet
+    name: Moxdiamond Mox Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:moxdiamond_leather
+  moxdiamond_mox_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/mox/moxdiamond/leggings
+    name: Moxdiamond Mox Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:moxdiamond_leather
+  moxgold_mox_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/mox/moxgold/boots
+    name: Moxgold Mox Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:moxgold_leather
+  moxgold_mox_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/mox/moxgold/chestplate
+    name: Moxgold Mox Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:moxgold_leather
+  moxgold_mox_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/mox/moxgold/helmet
+    name: Moxgold Mox Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:moxgold_leather
+  moxgold_mox_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/mox/moxgold/leggings
+    name: Moxgold Mox Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:moxgold_leather
+  moxpink_mox_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/mox/moxpink/boots
+    name: Moxpink Mox Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:moxpink_leather
+  moxpink_mox_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/mox/moxpink/chestplate
+    name: Moxpink Mox Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:moxpink_leather
+  moxpink_mox_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/mox/moxpink/helmet
+    name: Moxpink Mox Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:moxpink_leather
+  moxpink_mox_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/mox/moxpink/leggings
+    name: Moxpink Mox Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:moxpink_leather

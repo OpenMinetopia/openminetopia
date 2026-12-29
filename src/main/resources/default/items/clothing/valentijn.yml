@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  valentijn_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/valentijn/boots
+    name: Valentijn Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:valentijn
+  valentijn_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/valentijn/chestplate
+    name: Valentijn Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:valentijn
+  valentijn_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/valentijn/helmet
+    name: Valentijn Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:valentijn
+  valentijn_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/valentijn/leggings
+    name: Valentijn Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:valentijn

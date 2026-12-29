@@ -468,3 +468,91 @@ items:
     material: PAPER
     item_model: minecraft:custom/accessoires/maskers/clown/masker
     name: Masker
+  ballon_blue:
+    material: PAPER
+    item_model: minecraft:custom/accessoires/ballon/ballon_blue
+    name: Ballon Blue
+  ballon_heart:
+    material: PAPER
+    item_model: minecraft:custom/accessoires/ballon/ballon_heart
+    name: Ballon Heart
+  ballon_orange:
+    material: PAPER
+    item_model: minecraft:custom/accessoires/ballon/ballon_orange
+    name: Ballon Orange
+  mandrake_scream:
+    material: PAPER
+    item_model: minecraft:custom/accessoires/harry_potter/mandrake/scream/mandrake_scream
+    name: Mandrake Scream
+  clown:
+    material: PAPER
+    item_model: minecraft:custom/accessoires/maskers/clown/clown
+    name: Clown
+  demoon:
+    material: PAPER
+    item_model: minecraft:custom/accessoires/maskers/demoon/demoon
+    name: Demoon
+  demoon_masker:
+    material: PAPER
+    item_model: minecraft:custom/accessoires/maskers/demoon/masker
+    name: Demoon Masker
+  freddy:
+    material: PAPER
+    item_model: minecraft:custom/accessoires/maskers/freddy/freddy
+    name: Freddy
+  freddy_masker:
+    material: PAPER
+    item_model: minecraft:custom/accessoires/maskers/freddy/masker
+    name: Freddy Masker
+  scream_masker:
+    material: PAPER
+    item_model: minecraft:custom/accessoires/maskers/scream/masker
+    name: Scream Masker
+  scream:
+    material: PAPER
+    item_model: minecraft:custom/accessoires/maskers/scream/scream
+    name: Scream
+  rolex:
+    material: PAPER
+    item_model: minecraft:custom/accessoires/rolex/rolex
+    name: Rolex
+  sign_belgie:
+    material: PAPER
+    item_model: minecraft:custom/accessoires/signs/sign_belgie
+    name: Sign Belgie
+  sign_fish:
+    material: PAPER
+    item_model: minecraft:custom/accessoires/signs/sign_fish
+    name: Sign Fish
+  sign_kaasje:
+    material: PAPER
+    item_model: minecraft:custom/accessoires/signs/sign_kaasje
+    name: Sign Kaasje
+  sign_karper:
+    material: PAPER
+    item_model: minecraft:custom/accessoires/signs/sign_karper
+    name: Sign Karper
+  sign_nederland:
+    material: PAPER
+    item_model: minecraft:custom/accessoires/signs/sign_nederland
+    name: Sign Nederland
+  sign_notstonks:
+    material: PAPER
+    item_model: minecraft:custom/accessoires/signs/sign_notstonks
+    name: Sign Notstonks
+  sign_ram:
+    material: PAPER
+    item_model: minecraft:custom/accessoires/signs/sign_ram
+    name: Sign Ram
+  sign_stonks:
+    material: PAPER
+    item_model: minecraft:custom/accessoires/signs/sign_stonks
+    name: Sign Stonks
+  sign_victoryroyale:
+    material: PAPER
+    item_model: minecraft:custom/accessoires/signs/sign_victoryroyale
+    name: Sign Victoryroyale
+  sign_zaltgaanja:
+    material: PAPER
+    item_model: minecraft:custom/accessoires/signs/sign_zaltgaanja
+    name: Sign Zaltgaanja

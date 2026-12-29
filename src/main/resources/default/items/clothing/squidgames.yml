@@ -1,0 +1,65 @@
+namespace: clothing
+items:
+  squidgames_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/squidgames/squidgames/boots
+    name: Squidgames Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:squidgames
+  squidgames_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/squidgames/squidgames/chestplate
+    name: Squidgames Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:squidgames
+  squidgames_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/squidgames/squidgames/leggings
+    name: Squidgames Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:squidgames
+  squidgamescircle_squidgames_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/squidgames/squidgamescircle/boots
+    name: Squidgamescircle Squidgames Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:squidgamescircle
+  squidgamescircle_squidgames_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/squidgames/squidgamescircle/chestplate
+    name: Squidgamescircle Squidgames Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:squidgamescircle
+  squidgames_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/squidgames/squidgamescircle/helmet
+    name: Squidgames Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:squidgamescircle
+  squidgamescircle_squidgames_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/squidgames/squidgamescircle/leggings
+    name: Squidgamescircle Squidgames Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:squidgamescircle
+  squidgamessquare_squidgames_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/squidgames/squidgamessquare/helmet
+    name: Squidgamessquare Squidgames Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:squidgamessquare
+  squidgamestriangle_squidgames_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/squidgames/squidgamestriangle/helmet
+    name: Squidgamestriangle Squidgames Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:squidgamestriangle

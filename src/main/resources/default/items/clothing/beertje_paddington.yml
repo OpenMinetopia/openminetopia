@@ -1,0 +1,27 @@
+namespace: clothing
+items:
+  beertje_paddington_head:
+    material: PAPER
+    item_model: minecraft:armor/beertje_paddington/beertje_paddington_head
+    name: Beertje Paddington Head
+  beertje_paddington_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/beertje_paddington/boots
+    name: Beertje Paddington Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:beertje_paddington
+  beertje_paddington_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/beertje_paddington/chestplate
+    name: Beertje Paddington Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:beertje_paddington
+  beertje_paddington_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/beertje_paddington/leggings
+    name: Beertje Paddington Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:beertje_paddington

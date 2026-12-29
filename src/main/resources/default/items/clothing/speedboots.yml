@@ -7,3 +7,31 @@ items:
     equippable:
       slot: FEET
       asset_id: minecraft:speedboots
+  speedboots_3_galaxy_boots_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/speedboots/speedboots_3_galaxy_boots_boots
+    name: Speedboots 3 Galaxy Boots Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:speedboots_3_galaxy
+  speedboots_5_black_nike_boots_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/speedboots/speedboots_5_black_nike_boots_boots
+    name: Speedboots 5 Black Nike Boots Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:speedboots_5_black_nike
+  speedboots_5_pink_nike_boots_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/speedboots/speedboots_5_pink_nike_boots_boots
+    name: Speedboots 5 Pink Nike Boots Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:speedboots_5_pink_nike
+  speedboots_white_boots_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/speedboots/speedboots_white_boots_boots
+    name: Speedboots White Boots Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:speedboots_white

@@ -1,0 +1,107 @@
+namespace: clothing
+items:
+  police_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/police/america/chestplate
+    name: Police Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:politie_america
+  police_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/police/america/helmet
+    name: Police Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:politie_america
+  police_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/police/america/leggings
+    name: Police Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:politie_america
+  police_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/police/england/boots
+    name: Police Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:politie_england
+  england_police_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/police/england/chestplate
+    name: England Police Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:politie_england
+  england_police_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/police/england/helmet
+    name: England Police Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:politie_england
+  england_police_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/police/england/leggings
+    name: England Police Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:politie_england
+  indo_police_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/police/indo/chestplate
+    name: Indo Police Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:politie_indonesie
+  indo_police_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/police/indo/helmet
+    name: Indo Police Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:politie_indonesie
+  italie_police_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/police/italie/chestplate
+    name: Italie Police Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:politie_italie
+  italie_police_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/police/italie/helmet
+    name: Italie Police Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:politie_italie
+  italie_police_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/police/italie/leggings
+    name: Italie Police Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:politie_italie
+  spanje_police_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/police/spanje/chestplate
+    name: Spanje Police Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:politie_spanje
+  spanje_police_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/police/spanje/helmet
+    name: Spanje Police Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:politie_spanje
+  spanje_police_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/police/spanje/leggings
+    name: Spanje Police Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:politie_spanje

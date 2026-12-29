@@ -21,3 +21,9 @@ items:
     equippable:
       slot: FEET
       asset_id: minecraft:piet
+  pieten_muts:
+    material: PAPER
+    item_model: minecraft:armor/piet/pieten_muts
+    name: Pieten Muts
+    equippable:
+      slot: HEAD

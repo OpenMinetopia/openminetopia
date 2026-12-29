@@ -1,0 +1,23 @@
+namespace: clothing
+items:
+  voetbal_spanje_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/voetbal_spanje/boots
+    name: Voetbal Spanje Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:voetbal_spanje
+  voetbal_spanje_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/voetbal_spanje/chestplate
+    name: Voetbal Spanje Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:voetbal_spanje_shirt
+  voetbal_spanje_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/voetbal_spanje/leggings
+    name: Voetbal Spanje Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:voetbal_spanje

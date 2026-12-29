@@ -1,0 +1,9 @@
+namespace: clothing
+items:
+  speedboots_0.04_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/speedboots_0.04/boots
+    name: Speedboots 0.04 Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:speedboots_0.04

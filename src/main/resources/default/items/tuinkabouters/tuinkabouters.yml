@@ -1,0 +1,26 @@
+namespace: tuinkabouters
+items:
+  tuinkabouter_blauw:
+    material: PAPER
+    item_model: minecraft:custom/tuinkabouters/tuinkabouter_blauw
+    name: Tuinkabouter Blauw
+  tuinkabouter_groen:
+    material: PAPER
+    item_model: minecraft:custom/tuinkabouters/tuinkabouter_groen
+    name: Tuinkabouter Groen
+  tuinkabouter_lichtblauw:
+    material: PAPER
+    item_model: minecraft:custom/tuinkabouters/tuinkabouter_lichtblauw
+    name: Tuinkabouter Lichtblauw
+  tuinkabouter_oranje:
+    material: PAPER
+    item_model: minecraft:custom/tuinkabouters/tuinkabouter_oranje
+    name: Tuinkabouter Oranje
+  tuinkabouter_rood:
+    material: PAPER
+    item_model: minecraft:custom/tuinkabouters/tuinkabouter_rood
+    name: Tuinkabouter Rood
+  tuinkabouter_roze:
+    material: PAPER
+    item_model: minecraft:custom/tuinkabouters/tuinkabouter_roze
+    name: Tuinkabouter Roze

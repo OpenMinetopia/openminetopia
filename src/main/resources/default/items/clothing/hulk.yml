@@ -1,0 +1,9 @@
+namespace: clothing
+items:
+  hulk_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/hulk/helmet
+    name: Hulk Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:hulk

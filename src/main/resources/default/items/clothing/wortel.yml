@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  wortel_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/wortel/boots
+    name: Wortel Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:wortel
+  wortel_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/wortel/chestplate
+    name: Wortel Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:wortel
+  wortel_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/wortel/helmet
+    name: Wortel Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:wortel
+  wortel_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/wortel/leggings
+    name: Wortel Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:wortel

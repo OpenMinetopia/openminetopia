@@ -1,0 +1,30 @@
+namespace: clothing
+items:
+  konijntje_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/konijntje/boots
+    name: Konijntje Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:konijntje
+  konijntje_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/konijntje/chestplate
+    name: Konijntje Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:konijntje
+  konijntje_helmet:
+    material: LEATHER_HELMET
+    item_model: minecraft:armor/konijntje/helmet
+    name: Konijntje Helmet
+    equippable:
+      slot: HEAD
+      asset_id: minecraft:konijntje
+  konijntje_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/konijntje/leggings
+    name: Konijntje Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:konijntje

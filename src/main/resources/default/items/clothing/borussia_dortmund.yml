@@ -1,0 +1,23 @@
+namespace: clothing
+items:
+  borussia_dortmund_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/borussia_dortmund/boots
+    name: Borussia Dortmund Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:borussia_dortmund
+  borussia_dortmund_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/borussia_dortmund/chestplate
+    name: Borussia Dortmund Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:borussia_dortmund
+  borussia_dortmund_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/borussia_dortmund/leggings
+    name: Borussia Dortmund Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:borussia_dortmund

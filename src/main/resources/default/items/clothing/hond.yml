@@ -1,0 +1,27 @@
+namespace: clothing
+items:
+  hond_boots:
+    material: LEATHER_BOOTS
+    item_model: minecraft:armor/hond/boots
+    name: Hond Boots
+    equippable:
+      slot: FEET
+      asset_id: minecraft:hond
+  hond_chestplate:
+    material: LEATHER_CHESTPLATE
+    item_model: minecraft:armor/hond/chestplate
+    name: Hond Chestplate
+    equippable:
+      slot: CHEST
+      asset_id: minecraft:hond
+  hond_head3d:
+    material: PAPER
+    item_model: minecraft:armor/hond/hond_head3d
+    name: Hond Head3d
+  hond_leggings:
+    material: LEATHER_LEGGINGS
+    item_model: minecraft:armor/hond/leggings
+    name: Hond Leggings
+    equippable:
+      slot: LEGS
+      asset_id: minecraft:hond
